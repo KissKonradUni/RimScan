@@ -134,7 +134,9 @@ Reflection is the main way to hide from static analysis, but Harmony mods use it
 
 An unresolved target is raised to Suspicious when the same method, or a method it calls directly, also decodes strings or bytes, loads assemblies, or uses the network.
 
-**Trusted targets are matched against the files of the installed game**, not by assembly name. Anyone can name a DLL `Assembly-CSharp`.
+**The assembly name in a reflection target is ignored.** Only the type and the member are compared with the rules, so a DLL that calls itself `Assembly-CSharp` gains nothing.
+
+**Only paths are trusted by assembly name.** To know that a path comes from the game (Section 7), the scanner checks that the call goes to an assembly such as `Assembly-CSharp`, and not to a class with the same name inside the mod. The name is enough here, because the game has its own copy loaded before any mod, and a DLL in a mod does not replace it.
 
 **Trusted does not mean harmless.** Game assemblies also expose dangerous operations, such as wrappers for Workshop upload or opening a URL. These members need their own rules.
 
@@ -369,7 +371,7 @@ Required cases:
 - Networking alone is Notable, but together with a credential path it is Critical.
 - A pattern split across two DLLs of one mod is still detected.
 - Reflection with a constant target gives the same result as a direct call.
-- Reflection into a fake `Assembly-CSharp.dll` is not trusted.
+- A class in a mod that is named like one of the game, such as `Verse.GenFilePaths`, is not trusted.
 - A PE file named `.png` is found.
 - An XML edit does not change the code key, but a `LoadFolders.xml` that loads a folder outside of the mod is a finding.
 - A DLL for an old version does not count, unless the mod can load it by itself.

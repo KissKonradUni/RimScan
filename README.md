@@ -14,6 +14,9 @@ Designed and reviewed by [Konrád](https://github.com/KissKonradUni), written by
 rules and the translations are from Claude. The design, the decisions, the review and the testing with
 a list of 400 mods are mine.
 
+**Why is the whole mod in the first commit?** Because I was a dumbass and forgot to tell Claude to use git.
+Again. So there is no history of how it came to be, only the result. I did read all of the source, at least.
+
 ## Contributing: read this first
 
 You are welcome here. Wrong flags, missed patterns, translations, tests on Windows and macOS: all of

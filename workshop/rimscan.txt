@@ -1,0 +1,72 @@
+[img]https://i.imgur.com/notice.png[/img]
+[img]https://i.imgur.com/header.png[/img]
+
+A mod can do anything that you can do on your computer. RimScan checks the program files of your other mods before they start. If one of them can do something unusual, the game waits and asks you what to do.
+
+It tries to protect you from mods that are plainly malicious. It is not an antivirus, and it cannot prove that a mod is safe.
+
+[img]https://i.imgur.com/window.png[/img]
+
+[img]https://i.imgur.com/how.png[/img]
+
+[img]https://i.imgur.com/good_mods.png[/img]
+
+A flag means "this mod can do that", not "this mod is bad". It is the result of comparing code with patterns, and says nothing about the author. Many of the mods that get flagged are the best ones, because they do things that nobody else does.
+
+So click a mod in the window, read what it can do, and ask yourself if that fits. A performance mod may well change the engine. A mod about chairs does not need your passwords. For 20 common mods, RimScan also shows our own comment on why they are flagged.
+
+If you are not sure, turn the mod off and ask its author, kindly. Nothing gets deleted, and your old mod list is saved first.
+
+[h2]How to use it[/h2]
+[list]
+[*]Put it at the very top of your mod list, above Harmony and Core. Mods above it can start before they are checked.
+[*]"Allow" stays until the mod is updated. "Allow this time" asks again at the next start.
+[*]"Turn off" takes the mod out of your list and restarts the game.
+[*]The mod settings list everything that was checked, and why.
+[/list]
+
+[h2]What it cannot do[/h2]
+[list]
+[*]Someone who knows RimScan and tries hard enough can hide from it.
+[*]It checks files, not behaviour. After you allow a mod, RimScan does not watch it.
+[*]It cannot read native code, only tell you that it is there.
+[*]It cannot undo anything that a mod did before you installed RimScan.
+[/list]
+
+[h2]Questions[/h2]
+[b]Does it send anything?[/b]
+No. RimScan never goes online. Its results stay in your config folder.
+
+[b]Why should I trust this mod?[/b]
+You do not have to take my word for it: the [url=https://github.com/KissKonradUni/RimScan]source code is on GitHub[/url]. You can read it, build it yourself, and report anything that looks wrong.
+
+[b]How long does it take?[/b]
+With 247 mods on a Ryzen 5 5600X, the first start took 12.5 seconds longer, and the next ones 1.5 seconds. Only mods that changed are checked again.
+
+[b]Can I add it to a save, or remove it?[/b]
+Yes, both. It adds nothing to your saves.
+
+[b]Does it work on Windows and macOS?[/b]
+It should, but I have only tested it on Linux so far. Please tell me if something is wrong.
+
+[b]The game closes at the start. What now?[/b]
+If RimScan itself fails, it closes the game, so that you never play unchecked without knowing. The reason is in Config/RimScan/stopped.txt. Please send it to me. You can turn RimScan off in your mod list, or set the environment variable RIMSCAN_SKIP to 1.
+
+[b]My mod was flagged. What can I do?[/b]
+You can explain it to your players. Add a file called About/RimScan.xml to your mod:
+[code]
+<RimScan>
+  <reason for="process.start">Opens the converter that you choose in the settings.</reason>
+</RimScan>
+[/code]
+The text is shown below the findings, as something that you say and nobody has checked. It never changes the rating. If you think that a rule is wrong, write me a comment or open an issue on GitHub.
+
+[b]Which languages does it have?[/b]
+18. I only checked English and Hungarian, and the others are machine translations. Corrections are welcome, here or on GitHub.
+
+[h2]About the AI part[/h2]
+I designed RimScan, made the decisions, reviewed the code, and tested it with my own list of 400 mods. Claude wrote the code, the rules and the translations under my supervision.
+
+I have been a developer for more than 5 years, and worked on low-level and embedded code, servers and web. I do not write antivirus software for a living, but I know what to look for.
+
+For the comments about single mods, Claude read the parts of their code that were flagged, not every line of them.

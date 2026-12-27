@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>Einige deiner Mods können ungewöhnliche Dinge tun</RimScan.Warning.Title>
+  <RimScan.Warning.About>Bei manchen Mods ist das normal, aber schädliche Mods brauchen dasselbe. Noch keine davon wurde gestartet. Klicke auf eine Mod, um mehr zu sehen.</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>Einige deiner Mods sind neu oder wurden aktualisiert</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>Noch keine davon wurde gestartet. Deine anderen Entscheidungen bleiben, wie sie sind.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>Entschieden: {0} von {1}</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>Deaktivieren</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>Diesmal erlauben</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>Erlauben</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>Eine Erlaubnis gilt, bis die Mod aktualisiert wird.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>Risikoarme Mods erlauben</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>Spiel beenden</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>Weiter laden</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>Ohne die deaktivierten Mods neu starten</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>Vorher wird deine Mod-Liste gespeichert: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>Andere Mods brauchen diese Mod: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScan ist nicht die erste Mod in deiner Liste. Mods darüber können starten, bevor RimScan sie prüft: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>Wirkt gefährlich. Deaktiviere die Mod, außer du weißt, warum sie das tut.</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>Einen Blick wert. Wenn du nicht sicher bist, deaktiviere die Mod. Es wird nichts gelöscht.</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>Neu seit dem letzten Mal:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>Du hast diese Mod seit dem letzten Mal hinzugefügt.</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>Diese Mod wurde seit dem letzten Mal aktualisiert.</RimScan.Details.Updated>
+  <RimScan.Details.Together>Zusammen: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScan hat im Code der Mod keine Verbindung zwischen diesen Dingen gefunden.</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>Unser Kommentar: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>Wir haben uns genau diese Version angesehen.</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>Wir haben uns eine andere Version angesehen, vom {0}. Diese hier kann anders sein.</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>Der Autor sagt: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>Niemand hat geprüft, ob das stimmt.</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>Technische Details anzeigen</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>Technische Details ausblenden</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>und {0} weitere</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScan musste das Spiel neu starten</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>{0} startet früher als andere Mods. Nur durch das Beenden des Spiels ließ sich diese Mod noch rechtzeitig stoppen. Sie wurde nicht ausgeführt. Das Spiel ist jetzt wieder offen, ohne sie, damit du entscheiden kannst.</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>Mit meinen Mods neu starten</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>Deine Mods werden geprüft</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} von {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>Zu entscheiden: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>Erste in der Mod-Liste</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>Nicht die erste in der Mod-Liste</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>Markiert ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>Auffällig ({0})</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>Nichts gefunden ({0})</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>Suchen</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>Mod</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>Unsere Meinung</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>Warum</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>Deine Wahl</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>Wirkt gefährlich</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>Einen Blick wert</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>Erlaubt</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>Nur diesmal</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>Nichts Verdächtiges gefunden. Das beweist nicht, dass eine Mod sicher ist.</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>Ordner öffnen</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>Erneut fragen</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>Alte Mod-Listen</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>Programme starten</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>Sie kann andere Programme auf deinem Computer starten.</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>Dateien oder Ordner öffnen</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>Sie kann Dateien oder Ordner auf deinem Computer öffnen.</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>Webseiten öffnen</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>Sie kann eine Seite in deinem Webbrowser öffnen.</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>Online gehen</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>Sie kann Daten über das Internet senden und empfangen.</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>Verdächtige Adresse kontaktieren</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>Sie enthält eine Webadresse von einer Art, die oft genutzt wird, um gestohlene Daten zu verschicken.</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>Namenlosen Server kontaktieren</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>Sie kontaktiert einen Server über seine Nummer statt über seinen Namen. Seriöse Dienste brauchen das selten.</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>Download-Adresse eines Programms kennen</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>Sie enthält die Webadresse eines Programms.</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>Im Workshop veröffentlichen</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>Sie kann von deinem Konto aus Workshop-Inhalte veröffentlichen oder ändern.</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>Abos ändern</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>Sie kann für dich Workshop-Inhalte abonnieren oder Abos beenden.</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>Code aus Daten ausführen</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>Sie kann Code ausführen, der nicht in einer normalen Programmdatei steckt.</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>Programmdateien laden</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>Sie lädt selbst weitere Programmdateien, nicht über das Spiel.</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>Riskante Daten lesen</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>Sie liest Daten auf eine alte Art, die missbraucht werden kann, um Code auszuführen.</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>Neuen Code erstellen</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>Sie kann während des Spiels aus Text Code machen.</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>Fremden Code ändern</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>Sie kann Code des Spiels und anderer Mods ersetzen, und zwar tiefer, als normale Mods es tun.</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>Code erzeugen</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>Sie erzeugt während des Spiels kleine Codestücke. Viele Mods tun das, um schneller zu sein.</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>Codezeiger verwenden</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>Sie ruft ihren eigenen Code auf ungewöhnliche Weise auf. Manche Mods tun das, um schneller zu sein.</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>Früh starten</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>Sie startet vor den meisten anderen Mods.</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>Nativen Code nutzen</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>Sie verwendet Code, den RimScan nicht lesen kann.</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>Zwischenablage ändern</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>Sie kann ändern, was du kopiert hast.</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>Nativen Code laden</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>Sie kann weiteren Code laden, den RimScan nicht lesen kann.</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>Maschinencode ausführen</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>Sie kann versteckten Maschinencode ausführen oder andere Programme verändern.</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>Natives Programm mitbringen</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>Sie bringt ein Programm oder eine Bibliothek mit, die RimScan nicht lesen kann.</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>Echten Code verbergen</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>Was sie ausführt, kann sich von dem unterscheiden, was RimScan lesen kann.</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>Unlesbare Datei enthalten</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>Eine ihrer Dateien konnte nicht gelesen werden. Das kann ein Versehen sein oder Absicht.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>Getarntes Programm enthalten</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>Sie enthält ein Programm, das sich als eine andere Art von Datei ausgibt, zum Beispiel als Bild.</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>Skript mitbringen</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>Sie bringt ein Skript mit. Das Spiel führt es nicht von selbst aus.</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>Dateien von anderswo laden</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>Sie bringt das Spiel dazu, Dateien von außerhalb ihres eigenen Ordners zu laden. RimScan prüft diese nicht.</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>Code verstecken</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>Ihr Code ist so geschrieben, dass er Werkzeuge wie RimScan täuscht.</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>Dinge per Namen nachschlagen</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>Sie sucht Teile des Spiels über Namen, die RimScan nicht sehen kann. Viele Mods tun das.</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>Daten dekodieren</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>Sie kann Daten dekodieren oder entschlüsseln.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>Dateien schreiben</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>Sie kann Dateien auf deinem Computer erstellen oder ändern.</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Windows-Einstellungen ändern</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Sie kann Einstellungen in der Windows-Registrierung ändern.</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>Passwörter finden</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>Sie weiß, wo Passwörter und Anmeldedaten auf deinem Computer gespeichert sind.</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>Mit dem Computer starten</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>Sie weiß, wie man etwas zusammen mit deinem Computer starten lässt.</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>Vor dem Spiel starten</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>Sie weiß, wie man etwas ausführt, bevor das Spiel und RimScan starten.</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>Systembefehle nutzen</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>Sie enthält Befehle für die Kommandozeile des Systems, die auf deinem Computer alles tun können.</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>Mod-Liste ändern</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>Sie kann ändern, welche Mods aktiv sind.</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>In RimScan eingreifen</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>Sie weiß von RimScan. Eine normale Mod hat dafür keinen Grund.</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>sie könnte ein Programm herunterladen und starten.</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>sie könnte Code herunterladen und ausführen.</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>sie könnte eine Programmdatei herunterladen und laden.</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>sie könnte eine Programmdatei herunterladen, die das Spiel beim nächsten Start lädt.</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>sie könnte eine Datei herunterladen und öffnen.</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>sie könnte eine Datei herunterladen und etwas in einem Ordner des Spiels öffnen.</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>sie könnte eine versteckte Datei entpacken und öffnen.</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>so arbeiten Programme, die Passwörter stehlen.</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>sie könnte deine Daten an einen Ort schicken, der oft für gestohlene Daten genutzt wird.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>sie könnte Code herunterladen und in andere Mods einbauen.</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>sie könnte versteckten Code in andere Mods einbauen.</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>sie könnte versteckten Code ausführen.</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>sie könnte dafür sorgen, dass etwas mit deinem Computer startet.</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>sie könnte dafür sorgen, dass etwas mit Windows startet.</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>sie könnte dafür sorgen, dass etwas vor dem Spiel läuft, wo RimScan es nicht stoppen kann.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>sie könnte Mods verändern und sie von deinem Konto aus veröffentlichen.</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>sie verbirgt, welche Teile des Spiels sie nutzt.</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>sie verbirgt, was sie mit selbst geladenem Code tut.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>sie verbirgt, was sie mit Daten aus dem Internet tut.</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>Kann ein Programm starten, das mit KI Porträts erstellt. Gestartet wird nur das Programm, das du in den Einstellungen der Mod einträgst, und nur, wenn du ein Porträt anforderst.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>Zeigt andere Mods desselben Autors und kann sie abonnieren, wenn du darauf klickst. Dieser Teil ist eine DLL innerhalb einer anderen DLL. Außerdem enthält die Mod eine Kopie der Hochladen-Schaltfläche des Spiels, für Autoren. Den Netzwerkzugriff gibt es nur in den Dateien für alte Spielversionen.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>Lädt zusätzliche DLLs aus den eigenen Ordnern und aus anderen Mods, die dafür gemacht sind. Der Editor hat einen KI-Chat, der nur mit dem Server spricht, den du einträgst. Wir haben keinen Weg vom Chat zum Laden gefunden.</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Kann dnSpy öffnen, ein Werkzeug zum Lesen von Code. Gestartet wird nur das Programm, das du in den Einstellungen der Mod einträgst, und nur, wenn du darauf klickst.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Nutzt ein gemeinsames Framework namens Lunar, das DLLs aus den Lunar-Ordnern aller aktiven Mods lädt und die neueste nimmt. Eine andere Mod könnte also eine DLL mitbringen, die diese Mod dann ausführt.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>Das Einstellungsfenster besteht aus zusätzlichen DLLs, die aus dem eigenen Ordner Resources geladen werden. Ihre Namen stehen im Code. Die unlesbare Datei ist beim Bauen der Mod übrig geblieben, und das Spiel lädt sie nie.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>Die Bibliothek, mit der die meisten Mods das Spiel verändern. Sie lädt eine zweite DLL, die mitgeliefert wird, und nutzt einen Teil der Laufzeitumgebung des Spiels, der Code ersetzt. Dafür ist sie da.</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>Kann dein Spielprotokoll auf GitHub hochladen, nachdem du gefragt wurdest, und kann die Protokolldatei oder einen Ordner öffnen. Andere Mods können diese Mod nutzen, um Programme zu starten. Wir haben keinen Weg vom Hochladen zum Starten gefunden.</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>Nutzt das Framework Lunar, das DLLs aus den Lunar-Ordnern aller aktiven Mods lädt und die neueste nimmt. Kann außerdem dein Spielprotokoll auf GitHub oder paste.gg hochladen, nachdem du gefragt wurdest. Wir haben keinen Weg vom Hochladen zum Laden gefunden.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>Bringt die JSON-Bibliothek Newtonsoft.Json mit, die Daten dekodiert und Reflection nutzt. Für diese Bibliothek ist das normal, aber diese Kopie ist keine der offiziellen Dateien, die wir kennen.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>Lädt eigene Plugins als DLLs. Enthält außerdem Kopien von Dateien der Spiel-Engine, und von diesen kommen die meisten dieser Funde. Wir haben nichts gefunden, das sie lädt, konnten aber nicht beweisen, dass es die Originaldateien sind.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>Ändert den Code des Spiels und anderer Mods im Arbeitsspeicher und lädt dann die geänderte Version. Dafür ist die Mod da. Sie kann auch eine Mod-Liste von rentry.co herunterladen, wenn du einen Link einfügst, und diese wird nur als Liste gelesen.</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>Ändert den Code des Spiels und anderer Mods im Arbeitsspeicher und lädt dann die geänderte Version. Dafür ist die Mod da. Sie kann auch eine Mod-Liste von rentry.co herunterladen, wenn du einen Link einfügst, und diese wird nur als Liste gelesen.</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>Ändert den Code des Spiels und anderer Mods im Arbeitsspeicher. Dafür ist die Mod da.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>Lädt beim Spielstart eigene Plugins als DLLs aus dem eigenen Ordner Plugins.</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>Öffnet die eigenen Ordner für Porträts und Töne, wenn du auf eine Schaltfläche klickst.</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>Bringt Kopien anderer Bibliotheken mit, etwa NAudio und Steamworks, die nativen Code verwenden. Die Mod selbst nutzt sie nicht. Die Kopie von NAudio ist keine der offiziellen Dateien, die wir kennen.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>Ersetzt alte Mods durch neuere: Die Mod ändert deine Abos und die Mod-Liste, nachdem du zugestimmt hast. Die Liste der Ersatz-Mods wird heruntergeladen. Wer diese Liste verwaltet, bestimmt also, was angeboten wird.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>Hat eine Ladefunktion für native Bibliotheken und einen Animationseditor, der eine solche Bibliothek erwartet. Die Mod bringt keine native Bibliothek mit, und wir haben nichts gefunden, das die Ladefunktion nutzt.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Nutzt ein gemeinsames Framework namens Lunar, das DLLs aus den Lunar-Ordnern aller aktiven Mods lädt und die neueste nimmt. Eine andere Mod könnte also eine DLL mitbringen, die diese Mod dann ausführt.</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

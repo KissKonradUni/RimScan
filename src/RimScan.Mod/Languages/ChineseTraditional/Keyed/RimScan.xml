@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>你的某些模組能做一些不尋常的事</RimScan.Warning.Title>
+  <RimScan.Warning.About>有些模組這樣做很正常，但有害的模組也需要同樣的能力。這些模組都還沒有啟動。點一下模組可以查看詳情。</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>你有些模組是新加入的或剛更新過</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>這些模組都還沒有啟動。你之前做的其他選擇維持不變。</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>已決定：{0} / {1}</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>停用</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>僅這次允許</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>允許</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>選擇「允許」後會一直有效，直到該模組更新為止。</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>允許低風險模組</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>關閉遊戲</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>繼續載入</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>重新啟動，不載入已停用的模組</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>會先儲存你的模組清單：{0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>其他模組需要這個模組：{0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScan 不是你清單中的第一個模組。排在它上面的模組可能在它檢查之前就啟動了：{0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>看起來有危險。除非你知道它為什麼這樣做，否則請停用它。</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>值得留意。如果不確定，就停用它。不會刪除任何東西。</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>比起上次新增的能力：</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>這個模組是你在上次之後加入的。</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>這個模組在上次之後更新過。</RimScan.Details.Updated>
+  <RimScan.Details.Together>合在一起：{0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScan 在它的程式碼中沒有發現這幾項之間有關聯。</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>我們的說明：{0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>我們檢視過的正是這個版本。</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>我們檢視的是另一個版本（日期：{0}）。目前這個版本可能不一樣。</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>作者表示：{0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>這個說法是否屬實，還沒有人查證過。</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>顯示技術細節</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>隱藏技術細節</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>以及另外 {0} 項</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScan 不得不重新啟動遊戲</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>{0} 比其他模組更早啟動，只有關閉遊戲才能及時阻止它。它沒有執行。遊戲現在以不載入它的狀態重新開啟，讓你做決定。</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>帶模組重新啟動</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>正在檢查你的模組</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} / {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>需要你決定：{0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>排在模組清單第一位</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>未排在模組清單第一位</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>已標記（{0}）</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>值得注意（{0}）</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>未發現問題（{0}）</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>搜尋</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>模組</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>我們的看法</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>原因</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>你的決定</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>看起來有危險</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>值得留意</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>已允許</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>僅限這次</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>未發現可疑之處。但這不能證明模組是安全的。</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>開啟其資料夾</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>重新詢問我</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>舊的模組清單</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>啟動程式</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>它能啟動你電腦上的其他程式。</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>開啟檔案或資料夾</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>它能開啟你電腦上的檔案或資料夾。</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>開啟網頁</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>它能在你的網頁瀏覽器中開啟網頁。</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>連上網路</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>它能透過網際網路傳送和接收資料。</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>聯絡可疑位址</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>它含有一個網址，這類網址常被用來傳送竊取的資料。</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>聯絡無名伺服器</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>它用數字位址而不是名稱來連線到伺服器。正當的服務很少需要這樣做。</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>知道去哪裡下載程式</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>它含有某個程式的網址。</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>發布到工作坊</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>它能用你的帳號發布或變更工作坊項目。</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>變更訂閱</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>它能替你訂閱工作坊項目，或取消訂閱。</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>從資料執行程式碼</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>它能執行不在一般程式檔案中的程式碼。</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>載入程式檔案</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>它會自行載入更多程式檔案，而不是透過遊戲載入。</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>讀取有風險的資料</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>它用舊方法讀取資料，這種方法可能被濫用來執行程式碼。</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>產生新程式碼</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>它能在遊戲執行時把文字變成程式碼。</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>修改其他程式碼</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>它能替換遊戲和其他模組的程式碼，改得比一般模組更深入。</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>動態產生程式碼</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>它會在遊戲執行時產生一些小段程式碼。很多模組這樣做是為了加快速度。</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>使用程式碼指標</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>它用不尋常的方式呼叫自己的程式碼。有些模組這樣做是為了加快速度。</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>提早啟動</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>它比大多數其他模組更早啟動。</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>使用原生程式碼</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>它使用了 RimScan 無法讀取的程式碼。</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>修改剪貼簿</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>它能修改你複製的內容。</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>載入原生程式碼</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>它能載入更多 RimScan 無法讀取的程式碼。</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>執行機器碼</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>它能執行隱藏的機器碼，或修改其他程式。</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>附有原生程式</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>它附帶一個 RimScan 無法讀取的程式或函式庫。</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>隱藏真正的程式碼</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>它實際執行的內容可能和 RimScan 讀得到的不一樣。</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>有無法讀取的檔案</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>它有一個檔案無法讀取。這可能是意外，也可能是故意的。</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>附有偽裝的程式</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>它含有一個假裝成其他類型檔案（例如圖片）的程式。</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>附有指令碼</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>它附帶一個指令碼。遊戲本身不會執行它。</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>從別處載入檔案</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>它會讓遊戲從它自己資料夾以外的地方載入檔案。RimScan 不會檢查那些檔案。</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>隱藏程式碼</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>它的程式碼寫法會騙過 RimScan 這類工具。</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>依名稱查找內容</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>它依名稱查找遊戲的某些部分，而 RimScan 看不到這些名稱。很多模組都這樣做。</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>解碼資料</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>它能解碼或解密資料。</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>寫入檔案</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>它能在你的電腦上建立或修改檔案。</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>修改 Windows 設定</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>它能修改 Windows 登錄檔中的設定。</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>尋找密碼</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>它知道你電腦上的密碼和登入資料存放在哪裡。</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>隨電腦啟動</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>它知道如何讓某個東西隨著電腦一起啟動。</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>在遊戲之前啟動</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>它知道如何讓某個東西在遊戲和 RimScan 啟動前執行。</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>使用系統指令</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>它含有系統命令列的指令，這類指令能在你的電腦上做任何事。</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>修改模組清單</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>它能變更啟用哪些模組。</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>干擾 RimScan</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>它知道 RimScan 的存在。正常的模組沒有理由這樣。</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>它有可能下載一個程式並啟動它。</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>它有可能下載程式碼並執行。</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>它有可能下載一個程式檔案並載入它。</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>它有可能下載一個程式檔案，讓遊戲在下次啟動時載入它。</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>它有可能下載一個檔案並開啟它。</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>它有可能下載一個檔案，並開啟遊戲某個資料夾裡的東西。</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>它有可能解開一個隱藏的檔案並開啟它。</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>竊取密碼的程式就是這樣運作的。</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>它有可能把你的資料傳到一個常被用來接收失竊資料的地方。</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>它有可能下載程式碼並植入其他模組。</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>它有可能把隱藏的程式碼植入其他模組。</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>它有可能執行隱藏的程式碼。</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>它有可能讓某個東西隨著電腦一起啟動。</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>它有可能讓某個東西隨著 Windows 一起啟動。</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>它有可能讓某個東西在遊戲之前執行，而那時 RimScan 無法阻止它。</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>它有可能修改模組，再用你的帳號發布出去。</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>它隱藏了自己用到遊戲的哪些部分。</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>它隱藏了自己用自行載入的程式碼做了什麼。</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>它隱藏了自己拿網路上的資料做了什麼。</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>能啟動一個用 AI 製作肖像的程式。它只會啟動你在其設定中填入的那一個，而且只在你要求產生肖像時啟動。</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>會展示作者的其他模組，並能在你點擊時訂閱它們。這部分是包在另一個 DLL 裡的 DLL。它也附有一份遊戲上傳按鈕的複本，供模組作者使用。連網功能只存在於舊版遊戲用的檔案中。</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>會從自己的資料夾，以及專為它製作的其他模組中載入額外的 DLL。它的編輯器有 AI 聊天功能，只會與你填入的伺服器通訊。我們沒有發現從聊天功能通往載入功能的途徑。</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>能開啟程式碼閱讀工具 dnSpy。它只會啟動你在其設定中填入的程式，而且只在你點擊時啟動。</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>使用名為 Lunar 的共用框架，該框架會從所有已啟用模組的 Lunar 資料夾載入 DLL，並採用最新的那一個。因此，其他模組可能帶來一個 DLL，再由這個模組執行。</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>它的設定視窗由額外的 DLL 組成，這些 DLL 是從它自己的 Resources 資料夾載入的。檔名直接寫在程式碼裡。那個無法讀取的檔案是製作模組時留下的，遊戲從不載入它。</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>大多數模組用來修改遊戲的函式庫。它會載入隨附的第二個 DLL，並使用遊戲執行環境中用來替換程式碼的部分。這就是它的用途。</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>徵得你同意後能把遊戲記錄上傳到 GitHub，也能開啟記錄檔或資料夾。其他模組可以利用它啟動程式。我們沒有發現從上傳功能通往啟動功能的途徑。</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>使用 Lunar 框架，該框架會從所有已啟用模組的 Lunar 資料夾載入 DLL，並採用最新的那一個。徵得你同意後，它也能把遊戲記錄上傳到 GitHub 或 paste.gg。我們沒有發現從上傳功能通往載入功能的途徑。</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>附帶 JSON 函式庫 Newtonsoft.Json，它會解碼資料並使用反射。對這個函式庫來說這很正常，但這一份並不是我們所知的任何官方檔案。</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>以 DLL 形式載入自己的外掛。它也含有遊戲本身引擎檔案的複本，這裡大部分的發現都來自這些複本。我們沒有發現任何載入它們的地方，但無法證明它們就是原版檔案。</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>在記憶體中修改遊戲和其他模組的程式碼，然後載入修改後的版本。這就是它的用途。當你貼上連結時，它也能從 rentry.co 下載模組清單，下載的內容只會當成清單讀取。</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>在記憶體中修改遊戲和其他模組的程式碼，然後載入修改後的版本。這就是它的用途。當你貼上連結時，它也能從 rentry.co 下載模組清單，下載的內容只會當成清單讀取。</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>在記憶體中修改遊戲和其他模組的程式碼。這就是它的用途。</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>遊戲啟動時，從自己的 Plugins 資料夾以 DLL 形式載入自己的外掛。</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>當你按下按鈕時，開啟它存放肖像和音效的資料夾。</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>附帶其他函式庫的複本，例如使用原生程式碼的 NAudio 和 Steamworks。模組本身並沒有使用它們。其中的 NAudio 並不是我們所知的任何官方檔案。</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>用較新的模組取代舊模組：經你確認後，它會變更你的訂閱和模組清單。替代清單是下載來的，所以掌控這份清單的人決定了會推薦你什麼。</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>附有一個原生函式庫載入器，以及一個需要用到它的動畫編輯器。這個模組沒有附帶任何原生函式庫，我們也沒有發現任何地方使用這個載入器。</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>使用名為 Lunar 的共用框架，該框架會從所有已啟用模組的 Lunar 資料夾載入 DLL，並採用最新的那一個。因此，其他模組可能帶來一個 DLL，再由這個模組執行。</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>RimScan.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/RimScan.Core/RimScan.Core.csproj" />
+    <None Include="../../rules/rules.json" Link="rules.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../src/RimScan.Mod/Languages/**/*.xml" LinkBase="Languages" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../rules/notes.json" Link="notes.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The first one is used by others, and the last one has another one inside. -->
+    <Fixture Include="../Fixtures/FakeGame.cs" />
+    <Fixture Include="../Fixtures/*.cs" Exclude="../Fixtures/FakeGame.cs;../Fixtures/Carrier.cs" />
+    <Fixture Include="../Fixtures/Carrier.cs" />
+  </ItemGroup>
+  <!-- One DLL for each file. They are copied next to the tests, and never referenced. -->
+  <Target Name="BuildFixtures" BeforeTargets="AfterBuild">
+    <MSBuild Projects="../Fixtures/Fixture.csproj" Targets="Restore" Properties="Fixture=%(Fixture.Filename);Restoring=true" />
+    <MSBuild Projects="../Fixtures/Fixture.csproj" Targets="Build" Properties="Fixture=%(Fixture.Filename);OutputPath=$(MSBuildProjectDirectory)/$(OutputPath)fixtures/" />
+  </Target>
+</Project>

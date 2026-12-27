@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>[K52] RimScan</name>
+  <author>Konrad</author>
+  <packageId>Konrad.RimScan</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Checks your other mods for harmful code before they start, and asks you what to do if one of them can do something unusual.
+
+It has to be the first mod in the list, even above Harmony. Mods above it can start before they are checked.
+
+RimScan cannot prove that a mod is safe. It finds common harmful patterns, and it can be fooled by someone who tries hard enough. It also flags good mods that do unusual things, so always ask yourself if it makes sense for that mod.
+
+Claude wrote the code. I designed it, reviewed the code and tested it.</description>
+  <loadBefore>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+  </loadBefore>
+</ModMetaData>

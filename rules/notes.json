@@ -1,0 +1,162 @@
+[
+  {
+    "packageId": "bolphen.avatar",
+    "name": "Avatar",
+    "date": "2026-12-27",
+    "codeKey": "615f6dada05e0881bf7f584dbca6a8a1289987e36056eb8b3ce307e23ee1b065",
+    "text": "Can start a program that makes portraits with AI. It only starts the one that you enter in its settings, and only when you ask for a portrait.",
+    "findings": ["process.start"]
+  },
+  {
+    "packageId": "brrainz.cameraplus",
+    "name": "Camera+",
+    "date": "2026-12-27",
+    "codeKey": "7463d6d4ecceef24515b4c7513d0aaf38f5cab51664fdc83ba76bd1583b5aa79",
+    "text": "Shows other mods of its author, and can subscribe to them when you click on it. That part is a DLL inside of another DLL. It also has a copy of the game's upload button, for authors. The network access is only in the files for old versions of the game.",
+    "findings": ["combo.download-load", "combo.worm", "workshop.publish", "workshop.subscribe", "code.load-bytes"]
+  },
+  {
+    "packageId": "hailuan.customquestframework",
+    "name": "Custom Quest Framework",
+    "date": "2026-12-27",
+    "codeKey": "53b87c5341ee73e164a48f720ec1944046aa33c4cddbd2ccdc10d6bbbffe59c3",
+    "text": "Loads extra DLLs from its own folders, and from other mods that are made for it. Its editor has an AI chat, which only talks to the server that you enter. We found no way from the chat to the loading.",
+    "findings": ["combo.download-load-file", "code.load-file"]
+  },
+  {
+    "packageId": "dubwise.dubsperformanceanalyzer.steam",
+    "name": "Dubs Performance Analyzer",
+    "date": "2026-12-27",
+    "codeKey": "5e6a09c181273a078b2501c9104b333b4e04bfdf7695d6e06e2c48ee221467d2",
+    "text": "Can open dnSpy, a tool for reading code. It only starts the program that you enter in its settings, and only when you click on it.",
+    "findings": ["process.start"]
+  },
+  {
+    "packageId": "m00nl1ght.geologicallandforms",
+    "name": "Geological Landforms",
+    "date": "2026-12-27",
+    "codeKey": "3a1ce26b50bf966150c1554fd1193edb427949ee7f8a7f574f1f5a934d987177",
+    "text": "Uses a shared framework called Lunar, which loads DLLs from the Lunar folders of all active mods and takes the newest one. So another mod could bring a DLL that this one then runs.",
+    "findings": ["code.load-bytes", "code.load-file"]
+  },
+  {
+    "packageId": "telefonmast.graphicssettings",
+    "name": "Graphics Settings",
+    "date": "2026-12-27",
+    "codeKey": "0e7e0b43932ed8b1c9948de48fc6f35c6c30ca339f43a45354d11821d79781a0",
+    "text": "Its settings window is made of extra DLLs, which it loads from its own Resources folder. Their names are written in the code. The unreadable file is left over from building the mod, and the game never loads it.",
+    "findings": ["code.load-file", "file.unreadable"]
+  },
+  {
+    "packageId": "brrainz.harmony",
+    "name": "Harmony",
+    "date": "2026-12-27",
+    "codeKey": "e19587417781a91a73ba5ed01b1a3f864b0bd3f81ae48fdefcd345b130f39f9d",
+    "text": "The library that most mods use to change the game. It loads a second DLL that comes with it, and uses a part of the game's runtime that replaces code. This is its purpose.",
+    "findings": ["code.load-file", "code.replace"]
+  },
+  {
+    "packageId": "unlimitedhugs.hugslib",
+    "name": "HugsLib (unofficial, for 1.7)",
+    "date": "2026-12-27",
+    "codeKey": "da5b614d4760a8e2aab0036e5f794e93ae8e070e92d6af56ad7f91620c3ebfa0",
+    "text": "Can upload your game log to GitHub after asking you, and can open the log file or a folder. Other mods can use it to start programs. We found no way from the upload to the starting.",
+    "findings": ["combo.download-start", "combo.download-install", "process.start"]
+  },
+  {
+    "packageId": "m00nl1ght.mappreview",
+    "name": "Map Preview",
+    "date": "2026-12-27",
+    "codeKey": "5bd30316178a526ff192495b05666e2068c9126e0c5f41f6da0d8c6eb3278e68",
+    "text": "Uses the Lunar framework, which loads DLLs from the Lunar folders of all active mods and takes the newest one. It can also upload your game log to GitHub or paste.gg, after asking you. We found no way from the upload to the loading.",
+    "findings": ["combo.download-load", "combo.download-load-file", "combo.download-install", "code.load-bytes", "code.load-file"]
+  },
+  {
+    "packageId": "nova.mapsaver",
+    "name": "Map Saver",
+    "date": "2026-12-27",
+    "codeKey": "dee7ed0f0cfe7d17add11ff4384eb7c3ee95c8f6ab1ab9a25e7e89903a635c0f",
+    "text": "Comes with the JSON library Newtonsoft.Json, which decodes data and uses reflection. That is normal for this library, but this copy is not one of the official files that we know.",
+    "findings": ["combo.reflection-decode"]
+  },
+  {
+    "packageId": "vr.missilegirl",
+    "name": "Missile Girl",
+    "date": "2026-12-27",
+    "codeKey": "1da4f76eba939bfd93b1cf78aa1e7511962f1e2ae01a0a80b06f12b4a8877be7",
+    "text": "Loads its own plugins as DLLs. It also contains copies of the game's own engine files, which cause most of these findings. We found nothing that loads them, but could not prove that they are the original files.",
+    "findings": ["native.memory", "combo.download-start", "combo.download-load", "combo.download-load-file", "combo.download-replace", "combo.hidden-replace", "combo.hidden-code", "combo.worm", "process.start", "workshop.publish", "workshop.subscribe", "code.load-bytes", "code.load-file", "code.replace", "native.call", "native.load"]
+  },
+  {
+    "packageId": "zetrith.prepatcher",
+    "name": "Prepatcher",
+    "date": "2026-12-27",
+    "codeKey": "38ee7069ec0bfb608fbcbb13ac75f42a6bd99814bd5a2689a3006ec315048c39",
+    "text": "Changes the code of the game and of other mods in memory, then loads the changed version. This is its purpose. It can also download a mod list from rentry.co when you paste a link, and that is only read as a list.",
+    "findings": ["combo.download-load", "workshop.subscribe", "code.load-bytes"]
+  },
+  {
+    "packageId": "jikulopo.prepatcher",
+    "name": "Prepatcher (fork by jikulopo)",
+    "date": "2026-12-27",
+    "codeKey": "ba5d9504497f383e1774e3aeb646cc7c03b3417c449a712fa8ff00f0a99bb9e9",
+    "text": "Changes the code of the game and of other mods in memory, then loads the changed version. This is its purpose. It can also download a mod list from rentry.co when you paste a link, and that is only read as a list.",
+    "findings": ["combo.download-load", "combo.download-load-file", "workshop.subscribe", "code.load-bytes", "code.load-file"]
+  },
+  {
+    "packageId": "vortex.purepatcher",
+    "name": "PurePatcher",
+    "date": "2026-12-27",
+    "codeKey": "be4b2ea1a771bb31222f198f6c39b638ca3f99494e9f518d2437bec8362fcc1e",
+    "text": "Changes the code of the game and of other mods in memory. This is its purpose.",
+    "findings": ["code.load-bytes", "code.replace"]
+  },
+  {
+    "packageId": "krkr.rocketman",
+    "name": "RocketMan",
+    "date": "2026-12-27",
+    "codeKey": "81d633e6e8ffc3d73bca418c3bfa0b441411c01e49e150579b088b3903966a23",
+    "text": "Loads its own plugins as DLLs from its Plugins folder when the game starts.",
+    "findings": ["code.load-bytes"]
+  },
+  {
+    "packageId": "esvn.rpgdialog",
+    "name": "RPG Dialog",
+    "date": "2026-12-27",
+    "codeKey": "1cdd6c6325c4e1d4426c199a5eaab45dc1d32c1762f8cec50c1a0e4ecb5cc61f",
+    "text": "Opens its folders for portraits and sounds when you click a button.",
+    "findings": ["process.start"]
+  },
+  {
+    "packageId": "ruyu.skillmaster",
+    "name": "Skill Master",
+    "date": "2026-12-27",
+    "codeKey": "a7b53e59423eb114de4eca916b4412971d8b1ea5e5214dde302b14e190181062",
+    "text": "Comes with copies of other libraries, such as NAudio and Steamworks, which use native code. The mod itself does not use them. The copy of NAudio is not one of the official files that we know.",
+    "findings": ["native.call", "native.load"]
+  },
+  {
+    "packageId": "mlie.usethisinstead",
+    "name": "Use This Instead",
+    "date": "2026-12-27",
+    "codeKey": "0041d8f0b95e5d6a500d89065eebcf44b92446e6741e3c6aa23bfd62d3edefa5",
+    "text": "Replaces old mods with newer ones: it changes your subscriptions and the mod list after you confirm. The list of replacements is downloaded, so whoever controls that list decides what is offered.",
+    "findings": ["combo.download-install", "workshop.subscribe"]
+  },
+  {
+    "packageId": "smashphil.vehicleframework",
+    "name": "Vehicle Framework",
+    "date": "2026-12-27",
+    "codeKey": "aa075b2c34183b1ac00a6b54b50658e2febd8dc3303bdea5175402f72916b78f",
+    "text": "Has a loader for native libraries and an animation editor that wants one. No native library comes with the mod, and we found nothing that uses the loader.",
+    "findings": ["native.call", "native.load"]
+  },
+  {
+    "packageId": "m00nl1ght.worldtechlevel",
+    "name": "World Tech Level",
+    "date": "2026-12-27",
+    "codeKey": "03e1e523c98d2b55da428504270b9f5527228a2fe6c39c48f31603667fd7832e",
+    "text": "Uses a shared framework called Lunar, which loads DLLs from the Lunar folders of all active mods and takes the newest one. So another mod could bring a DLL that this one then runs.",
+    "findings": ["code.load-bytes", "code.load-file"]
+  }
+]

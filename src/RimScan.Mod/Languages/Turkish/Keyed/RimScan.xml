@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>Bazı modların alışılmadık şeyler yapabiliyor</RimScan.Warning.Title>
+  <RimScan.Warning.About>Bu, bazı modlar için normaldir ama zararlı modlar da aynı şeylere ihtiyaç duyar. Bunların hiçbiri henüz başlamadı. Ayrıntılar için bir moda tıkla.</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>Bazı modların yeni veya güncellenmiş</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>Bunların hiçbiri henüz başlamadı. Diğer seçimlerin olduğu gibi kalır.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>Karar verildi: {0} / {1}</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>Devre dışı bırak</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>Bu seferlik izin ver</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>İzin ver</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>Verdiğin izin, mod güncellenene kadar geçerli kalır.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>Az riskli modlara izin ver</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>Oyunu kapat</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>Yüklemeye devam et</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>Devre dışı modlar olmadan yeniden başlat</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>Önce mod listen kaydedilir: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>Buna ihtiyaç duyan başka modlar var: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScan listendeki ilk mod değil. Üstündeki modlar, RimScan onları kontrol etmeden önce başlayabilir: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>Tehlikeli görünüyor. Bunu neden yaptığını bilmiyorsan devre dışı bırak.</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>Bir göz atmaya değer. Emin değilsen devre dışı bırak. Hiçbir şey silinmez.</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>Bu modu geçen seferden sonra ekledin.</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>Bu mod geçen seferden sonra güncellendi.</RimScan.Details.Updated>
+  <RimScan.Details.Together>Birlikte: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScan, kodunda bunlar arasında bir bağlantı bulamadı.</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>Bizim yorumumuz: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>Tam olarak bu sürümü inceledik.</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>Başka bir sürümü inceledik (tarihi: {0}). Bu sürüm farklı olabilir.</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>Modun yapımcısı diyor ki: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>Bunun doğru olup olmadığını kimse kontrol etmedi.</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>Teknik ayrıntıları göster</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>Teknik ayrıntıları gizle</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>ve {0} tane daha</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScan oyunu yeniden başlatmak zorunda kaldı</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>{0} diğer modlardan önce başlıyor, bu yüzden onu zamanında durdurmanın tek yolu oyunu kapatmaktı. Mod çalıştırılmadı. Karar verebilmen için oyun, o mod olmadan yeniden açıldı.</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>Modlarımla yeniden başlat</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>Modların kontrol ediliyor</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} / {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>Karar bekleyen: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>Mod listesinde ilk sırada</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>Mod listesinde ilk sırada değil</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>İşaretlenen ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>Dikkat çeken ({0})</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>Bir şey bulunmadı ({0})</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>Ara</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>Mod</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>Görüşümüz</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>Neden</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>Kararın</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>Tehlikeli görünüyor</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>Göz atmaya değer</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>İzinli</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>Yalnızca bu sefer</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>Şüpheli bir şey bulunmadı. Bu, bir modun güvenli olduğunu kanıtlamaz.</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>Klasörünü aç</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>Bana tekrar sor</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>Eski mod listeleri</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>Program başlatma</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>Bilgisayarında başka programlar başlatabilir.</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>Dosya veya klasör açma</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>Bilgisayarındaki dosyaları veya klasörleri açabilir.</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>Web sayfası açma</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>Web tarayıcında bir sayfa açabilir.</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>İnternete bağlanma</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>İnternet üzerinden veri gönderip alabilir.</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>Şüpheli adrese bağlanma</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>İçinde, çalınan verileri göndermek için sık kullanılan türden bir web adresi var.</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>İsimsiz sunucuya bağlanma</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>Bir sunucuya adıyla değil, numarasıyla bağlanıyor. Dürüst hizmetler buna nadiren ihtiyaç duyar.</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>Program indirme adresi bilme</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>İçinde bir programın web adresi var.</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>Atölye'de yayımlama</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>Senin hesabından Atölye öğeleri yayımlayabilir veya değiştirebilir.</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>Abonelikleri değiştirme</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>Seni Atölye öğelerine abone edebilir veya aboneliklerini kaldırabilir.</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>Veriden kod çalıştırma</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>Normal bir program dosyasında bulunmayan kodu çalıştırabilir.</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>Program dosyası yükleme</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>Oyun aracılığıyla değil, kendi başına başka program dosyaları yüklüyor.</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>Riskli veri okuma</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>Verileri, kod çalıştırmak için kötüye kullanılabilen eski bir yöntemle okuyor.</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>Yeni kod oluşturma</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>Oyun çalışırken metni koda dönüştürebilir.</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>Başka kodları değiştirme</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>Oyunun ve diğer modların kodunu, normal modlardan daha derin bir şekilde değiştirebilir.</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>Kod üretme</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>Oyun çalışırken küçük kod parçaları üretiyor. Birçok mod bunu daha hızlı olmak için yapar.</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>Kod işaretçisi kullanma</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>Kendi kodunu alışılmadık bir yolla çağırıyor. Bazı modlar bunu daha hızlı olmak için yapar.</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>Erken başlama</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>Diğer modların çoğundan önce başlıyor.</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>Yerel (native) kod kullanma</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>RimScan'ın okuyamadığı kod kullanıyor.</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>Panoyu değiştirme</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>Kopyaladığın şeyi değiştirebilir.</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>Yerel (native) kod yükleme</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>RimScan'ın okuyamadığı başka kodlar yükleyebilir.</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>Makine kodu çalıştırma</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>Gizli makine kodu çalıştırabilir veya başka programları değiştirebilir.</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>Yerel (native) program içerme</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>RimScan'ın okuyamadığı bir program veya kütüphaneyle birlikte geliyor.</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>Gerçek kodunu gizleme</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>Çalıştırdığı şey, RimScan'ın okuyabildiğinden farklı olabilir.</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>Okunamayan dosya içerme</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>Dosyalarından biri okunamadı. Bu bir kaza olabileceği gibi kasıtlı da olabilir.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>Kılık değiştirmiş program içerme</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>İçinde, resim gibi başka türde bir dosyaymış gibi görünen bir program var.</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>Betik içerme</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>Bir betikle (script) birlikte geliyor. Oyun onu kendiliğinden çalıştırmaz.</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>Başka yerden dosya yükleme</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>Oyunun, modun kendi klasörü dışındaki dosyaları yüklemesini sağlıyor. RimScan bunları kontrol etmez.</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>Kod gizleme</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>Kodu, RimScan gibi araçları yanıltacak şekilde yazılmış.</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>Adıyla arayıp bulma</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>Oyunun bölümlerini, RimScan'ın göremediği adlarla arayıp buluyor. Birçok mod bunu yapar.</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>Veri çözme</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>Kodlanmış veya şifrelenmiş verileri çözebilir.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>Dosya yazma</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>Bilgisayarında dosya oluşturabilir veya değiştirebilir.</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Windows ayarlarını değiştirme</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Windows kayıt defterindeki ayarları değiştirebilir.</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>Parola bulma</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>Bilgisayarında parolaların ve giriş bilgilerinin nerede saklandığını biliyor.</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>Bilgisayarla birlikte başlama</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>Bir şeyin bilgisayarınla birlikte başlamasının nasıl sağlanacağını biliyor.</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>Oyundan önce başlama</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>Oyun ve RimScan başlamadan önce bir şeyin nasıl çalıştırılacağını biliyor.</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>Sistem komutları kullanma</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>İçinde sistem komut satırı için komutlar var. Komut satırı bilgisayarında her şeyi yapabilir.</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>Mod listesini değiştirme</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>Hangi modların etkin olacağını değiştirebilir.</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>RimScan'a müdahale etme</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>RimScan'dan haberi var. Normal bir modun buna ihtiyacı olmaz.</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>bir program indirip başlatabilir.</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>kod indirip çalıştırabilir.</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>bir program dosyası indirip yükleyebilir.</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>oyunun bir sonraki açılışta yükleyeceği bir program dosyası indirebilir.</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>bir dosya indirip açabilir.</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>bir dosya indirip oyunun bir klasöründeki bir şeyi açabilir.</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>gizli bir dosyayı paketinden çıkarıp açabilir.</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>parola çalan programlar böyle çalışır.</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>verilerini, çalıntı veriler için sık kullanılan bir yere gönderebilir.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>kod indirip diğer modların içine koyabilir.</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>diğer modların içine gizli kod koyabilir.</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>gizli kod çalıştırabilir.</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>bir şeyin bilgisayarınla birlikte başlamasını sağlayabilir.</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>bir şeyin Windows ile birlikte başlamasını sağlayabilir.</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>bir şeyin oyundan önce, RimScan'ın durduramayacağı bir anda çalışmasını sağlayabilir.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>modları değiştirip senin hesabından yayımlayabilir.</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>oyunun hangi bölümlerini kullandığını gizliyor.</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>kendi yüklediği kodla ne yaptığını gizliyor.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>internetten gelen verilerle ne yaptığını gizliyor.</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>Yapay zekâyla portre yapan bir program başlatabilir. Yalnızca ayarlarına senin girdiğin programı, o da sadece sen portre istediğinde başlatır.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>Yapımcısının diğer modlarını gösterir ve tıkladığında seni onlara abone edebilir. Bu kısım, başka bir DLL'nin içindeki bir DLL'dir. İçinde ayrıca oyunun yükleme düğmesinin, mod yapımcıları için bir kopyası var. Ağ erişimi yalnızca oyunun eski sürümlerine ait dosyalarda bulunuyor.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>Kendi klasörlerinden ve onun için yapılmış diğer modlardan ek DLL'ler yükler. Düzenleyicisinde, yalnızca senin girdiğin sunucuyla konuşan bir yapay zekâ sohbeti var. Sohbetten yükleme işlemine giden bir yol bulamadık.</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Kod okumaya yarayan dnSpy aracını açabilir. Yalnızca ayarlarına senin girdiğin programı, o da sadece sen tıkladığında başlatır.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Lunar adlı ortak bir altyapı kullanır. Bu altyapı, tüm etkin modların Lunar klasörlerinden DLL yükler ve en yenisini seçer. Bu yüzden başka bir mod, bu modun sonradan çalıştıracağı bir DLL getirebilir.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>Ayar penceresi, kendi Resources klasöründen yüklediği ek DLL'lerden oluşuyor. Bunların adları kodda yazılı. Okunamayan dosya, mod yapılırken geride kalmış ve oyun onu hiç yüklemiyor.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>Çoğu modun oyunu değiştirmek için kullandığı kütüphane. Kendisiyle birlikte gelen ikinci bir DLL yükler ve oyunun çalışma ortamının, kod değiştiren bir kısmını kullanır. Amacı da zaten budur.</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>Sana sorduktan sonra oyun günlüğünü GitHub'a yükleyebilir ve günlük dosyasını veya bir klasörü açabilir. Diğer modlar onu program başlatmak için kullanabilir. Yükleme özelliğinden program başlatmaya giden bir yol bulamadık.</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>Lunar altyapısını kullanır. Bu altyapı, tüm etkin modların Lunar klasörlerinden DLL yükler ve en yenisini seçer. Ayrıca sana sorduktan sonra oyun günlüğünü GitHub'a veya paste.gg'ye yükleyebilir. Günlük gönderme özelliğinden DLL yüklemeye giden bir yol bulamadık.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>JSON kütüphanesi Newtonsoft.Json ile birlikte geliyor. Bu kütüphane veri çözer ve yansıma (reflection) kullanır. Bu onun için normaldir ama bu kopya, bildiğimiz resmi dosyalardan biri değil.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>Kendi eklentilerini DLL olarak yükler. İçinde ayrıca oyun motorunun kendi dosyalarının kopyaları var; bu bulguların çoğu onlardan kaynaklanıyor. Onları yükleyen bir şey bulmadık ama özgün dosyalar olduklarını kanıtlayamadık.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>Oyunun ve diğer modların kodunu bellekte değiştirir, sonra değiştirilmiş sürümü yükler. Amacı da zaten budur. Ayrıca bir bağlantı yapıştırdığında rentry.co'dan mod listesi indirebilir; bu yalnızca liste olarak okunur.</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>Oyunun ve diğer modların kodunu bellekte değiştirir, sonra değiştirilmiş sürümü yükler. Amacı da zaten budur. Ayrıca bir bağlantı yapıştırdığında rentry.co'dan mod listesi indirebilir; bu yalnızca liste olarak okunur.</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>Oyunun ve diğer modların kodunu bellekte değiştirir. Amacı da zaten budur.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>Oyun başlarken kendi eklentilerini Plugins klasöründen DLL olarak yükler.</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>Bir düğmeye tıkladığında portre ve ses klasörlerini açar.</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>NAudio ve Steamworks gibi, yerel (native) kod kullanan başka kütüphanelerin kopyalarıyla birlikte geliyor. Modun kendisi bunları kullanmıyor. Buradaki NAudio kopyası, bildiğimiz resmi dosyalardan biri değil.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>Eski modları yenileriyle değiştirir: sen onayladıktan sonra aboneliklerini ve mod listesini değiştirir. Yerine geçecek modların listesi internetten indirilir, yani neyin önerileceğine o listeyi yöneten kişi karar verir.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>Yerel (native) kütüphaneler için bir yükleyicisi ve böyle bir kütüphane isteyen bir animasyon düzenleyicisi var. Modla birlikte hiçbir yerel kütüphane gelmiyor ve yükleyiciyi kullanan bir şey bulmadık.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Lunar adlı ortak bir altyapı kullanır. Bu altyapı, tüm etkin modların Lunar klasörlerinden DLL yükler ve en yenisini seçer. Bu yüzden başka bir mod, bu modun sonradan çalıştıracağı bir DLL getirebilir.</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

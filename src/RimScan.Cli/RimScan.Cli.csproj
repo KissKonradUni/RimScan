@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>rimscan</AssemblyName>
+    <RootNamespace>RimScan.Cli</RootNamespace>
+    <!-- Made for many threads that need a lot of memory for a short time, which is what a scan does. -->
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../RimScan.Core/RimScan.Core.csproj" />
+    <None Include="../../rules/rules.json" Link="rules.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../rules/notes.json" Link="notes.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>일부 모드는 평범하지 않은 일을 할 수 있습니다</RimScan.Warning.Title>
+  <RimScan.Warning.About>일부 모드에는 흔한 일이지만, 해로운 모드도 같은 기능이 필요합니다. 아직 시작된 모드는 없습니다. 모드를 클릭하면 자세히 볼 수 있습니다.</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>새로 추가되었거나 업데이트된 모드가 있습니다</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>아직 시작된 모드는 없습니다. 다른 선택은 그대로 유지됩니다.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>결정 완료: {1}개 중 {0}개</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>비활성화</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>이번만 허용</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>허용</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>한 번 허용하면 모드가 업데이트될 때까지 유지됩니다.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>위험이 낮은 모드 허용</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>게임 종료</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>계속 불러오기</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>비활성화한 모드 빼고 재시작</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>먼저 모드 목록을 저장합니다: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>이 모드가 필요한 다른 모드: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScan이 모드 목록의 맨 위에 있지 않습니다. 위에 있는 모드는 RimScan이 검사하기 전에 시작할 수 있습니다: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>위험해 보입니다. 이런 동작을 하는 이유를 모른다면 비활성화하세요.</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>한번 살펴보는 것이 좋습니다. 잘 모르겠다면 비활성화하세요. 아무것도 삭제되지 않습니다.</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>지난번 이후 새로 생긴 항목:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>지난번 이후에 추가한 모드입니다.</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>지난번 이후에 업데이트된 모드입니다.</RimScan.Details.Updated>
+  <RimScan.Details.Together>합치면: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScan이 코드를 살펴본 결과, 이 동작들 사이의 연결은 발견하지 못했습니다.</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>우리의 의견: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>우리는 바로 이 버전을 확인했습니다.</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>우리가 확인한 것은 다른 버전입니다({0}). 이 버전은 다를 수 있습니다.</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>제작자의 설명: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>이 설명이 사실인지는 아무도 확인하지 않았습니다.</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>기술 정보 보기</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>기술 정보 숨기기</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>외 {0}개</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScan이 게임을 재시작해야 했습니다</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>다음 모드는 다른 모드보다 먼저 시작됩니다: {0}. 제때 막으려면 게임을 종료하는 방법밖에 없었습니다. 이 모드는 실행되지 않았습니다. 어떻게 할지 결정할 수 있도록, 이 모드를 뺀 상태로 게임을 다시 열었습니다.</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>내 모드로 재시작</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>모드를 검사하는 중</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} / {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>결정 필요: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>모드 목록 맨 위에 있음</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>모드 목록 맨 위가 아님</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>경고 ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>참고 ({0})</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>발견 없음 ({0})</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>검색</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>모드</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>우리의 판단</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>이유</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>내 결정</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>위험해 보임</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>살펴볼 만함</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>허용함</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>이번만</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>의심스러운 점은 발견되지 않았습니다. 그렇다고 모드가 안전하다는 증거는 아닙니다.</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>모드 폴더 열기</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>다시 묻기</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>이전 모드 목록</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>프로그램 실행</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>컴퓨터의 다른 프로그램을 실행할 수 있습니다.</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>파일이나 폴더 열기</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>컴퓨터의 파일이나 폴더를 열 수 있습니다.</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>웹 페이지 열기</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>웹 브라우저에서 페이지를 열 수 있습니다.</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>인터넷 접속</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>인터넷으로 데이터를 주고받을 수 있습니다.</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>의심스러운 주소 접속</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>훔친 데이터를 보낼 때 자주 쓰이는 종류의 웹 주소가 들어 있습니다.</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>이름 없는 서버 접속</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>서버에 이름이 아닌 번호로 접속합니다. 정상적인 서비스는 그럴 필요가 거의 없습니다.</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>프로그램 다운로드 주소 보유</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>어떤 프로그램의 웹 주소가 들어 있습니다.</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>창작마당에 게시</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>내 계정으로 창작마당 항목을 게시하거나 변경할 수 있습니다.</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>구독 변경</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>창작마당 항목을 내 대신 구독하거나 구독 해제할 수 있습니다.</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>데이터에서 코드 실행</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>일반 프로그램 파일에 없는 코드를 실행할 수 있습니다.</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>프로그램 파일 불러오기</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>게임을 거치지 않고 직접 추가 프로그램 파일을 불러옵니다.</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>위험할 수 있는 데이터 읽기</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>코드를 실행하는 데 악용될 수 있는 오래된 방식으로 데이터를 읽습니다.</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>새 코드 만들기</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>게임이 실행되는 동안 텍스트를 코드로 바꿀 수 있습니다.</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>다른 코드 변경</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>일반적인 모드보다 더 깊은 수준에서 게임과 다른 모드의 코드를 바꿀 수 있습니다.</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>코드 생성</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>게임이 실행되는 동안 작은 코드 조각을 만듭니다. 많은 모드가 속도를 높이려고 이렇게 합니다.</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>코드 포인터 사용</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>자기 코드를 특이한 방식으로 호출합니다. 일부 모드는 속도를 높이려고 이렇게 합니다.</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>일찍 시작</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>대부분의 다른 모드보다 먼저 시작합니다.</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>네이티브 코드 사용</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>RimScan이 읽을 수 없는 코드를 사용합니다.</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>클립보드 변경</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>복사해 둔 내용을 바꿀 수 있습니다.</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>네이티브 코드 불러오기</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>RimScan이 읽을 수 없는 코드를 더 불러올 수 있습니다.</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>기계어 코드 실행</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>숨겨진 기계어 코드를 실행하거나 다른 프로그램을 변경할 수 있습니다.</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>네이티브 프로그램 포함</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>RimScan이 읽을 수 없는 프로그램이나 라이브러리가 함께 들어 있습니다.</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>실제 코드 숨기기</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>실제로 실행되는 내용이 RimScan이 읽을 수 있는 내용과 다를 수 있습니다.</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>읽을 수 없는 파일 포함</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>파일 하나를 읽지 못했습니다. 우연일 수도 있고 일부러 그런 것일 수도 있습니다.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>위장한 프로그램 포함</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>그림 파일처럼 다른 종류의 파일인 척하는 프로그램이 들어 있습니다.</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>스크립트 포함</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>스크립트가 함께 들어 있습니다. 게임이 이 스크립트를 저절로 실행하지는 않습니다.</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>외부 파일 불러오기</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>게임이 모드 폴더 밖의 파일을 불러오게 만듭니다. RimScan은 그 파일들을 검사하지 않습니다.</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>코드 숨기기</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>RimScan 같은 도구를 속이는 방식으로 작성된 코드입니다.</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>이름으로 찾기</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>RimScan이 볼 수 없는 이름으로 게임의 일부를 찾습니다. 많은 모드가 이렇게 합니다.</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>데이터 해독</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>데이터를 디코딩하거나 암호를 풀 수 있습니다.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>파일 쓰기</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>컴퓨터에 파일을 만들거나 변경할 수 있습니다.</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Windows 설정 변경</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Windows 레지스트리의 설정을 변경할 수 있습니다.</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>비밀번호 찾기</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>컴퓨터에서 비밀번호와 로그인 정보가 저장된 위치를 알고 있습니다.</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>컴퓨터와 함께 시작</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>무언가를 컴퓨터가 켜질 때 함께 시작하게 만드는 방법을 알고 있습니다.</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>게임보다 먼저 시작</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>게임과 RimScan이 시작되기 전에 무언가를 실행하는 방법을 알고 있습니다.</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>시스템 명령 사용</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>시스템 셸 명령이 들어 있습니다. 셸은 컴퓨터에서 무엇이든 할 수 있습니다.</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>모드 목록 변경</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>어떤 모드를 활성화할지 바꿀 수 있습니다.</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>RimScan 방해</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>RimScan에 대해 알고 있습니다. 평범한 모드는 그럴 이유가 없습니다.</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>프로그램을 내려받아 실행할 수 있습니다.</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>코드를 내려받아 실행할 수 있습니다.</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>프로그램 파일을 내려받아 불러올 수 있습니다.</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>게임이 다음에 시작할 때 불러올 프로그램 파일을 내려받을 수 있습니다.</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>파일을 내려받아 열 수 있습니다.</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>파일을 내려받고 게임 폴더 안의 무언가를 열 수 있습니다.</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>숨겨진 파일을 풀어서 열 수 있습니다.</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>비밀번호를 훔치는 프로그램이 이런 식으로 작동합니다.</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>훔친 데이터를 보낼 때 자주 쓰이는 곳으로 내 데이터를 보낼 수 있습니다.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>코드를 내려받아 다른 모드에 집어넣을 수 있습니다.</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>숨겨진 코드를 다른 모드에 집어넣을 수 있습니다.</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>숨겨진 코드를 실행할 수 있습니다.</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>무언가를 컴퓨터가 켜질 때 함께 시작하게 만들 수 있습니다.</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>무언가를 Windows가 켜질 때 함께 시작하게 만들 수 있습니다.</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>무언가를 게임보다 먼저 실행되게 만들 수 있습니다. 이 경우 RimScan이 막을 수 없습니다.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>모드를 변경해 내 계정으로 게시할 수 있습니다.</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>게임의 어느 부분을 사용하는지 숨깁니다.</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>직접 불러온 코드로 무엇을 하는지 숨깁니다.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>인터넷에서 받은 데이터로 무엇을 하는지 숨깁니다.</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>AI로 초상화를 만드는 프로그램을 실행할 수 있습니다. 모드 설정에 입력한 프로그램만, 초상화를 요청할 때만 실행합니다.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>같은 제작자의 다른 모드를 보여 주며, 클릭하면 구독할 수 있습니다. 이 부분은 DLL 안에 들어 있는 또 다른 DLL입니다. 또한 제작자를 위해 게임의 업로드 버튼 복사본도 들어 있습니다. 네트워크 접속은 구버전 게임용 파일에만 있습니다.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>자체 폴더와, 이 모드에 맞춰 만든 다른 모드에서 추가 DLL을 불러옵니다. 편집기에는 AI 채팅이 있으며, 직접 입력한 서버하고만 통신합니다. 채팅에서 불러오기 기능으로 이어지는 경로는 발견하지 못했습니다.</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>코드를 읽는 도구인 dnSpy를 열 수 있습니다. 모드 설정에 입력한 프로그램만, 클릭할 때만 실행합니다.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Lunar라는 공유 프레임워크를 사용합니다. 이 프레임워크는 활성화된 모든 모드의 Lunar 폴더를 살펴 가장 최신 DLL을 불러옵니다. 따라서 다른 모드가 가져온 DLL을 이 모드가 실행하게 될 수도 있습니다.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>설정 창은 추가 DLL로 이루어져 있으며, 자체 Resources 폴더에서 불러옵니다. DLL 이름은 코드에 적혀 있습니다. 읽을 수 없는 파일은 모드를 만들 때 남은 것으로, 게임이 불러오지 않습니다.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>대부분의 모드가 게임을 바꿀 때 쓰는 라이브러리입니다. 함께 들어 있는 두 번째 DLL을 불러오고, 게임 런타임에서 코드를 바꾸는 기능을 사용합니다. 이것이 이 라이브러리의 목적입니다.</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>먼저 물어본 뒤 게임 로그를 GitHub에 업로드할 수 있으며, 로그 파일이나 폴더를 열 수 있습니다. 다른 모드는 이 기능을 이용해 프로그램을 실행할 수 있습니다. 업로드에서 실행으로 이어지는 경로는 발견하지 못했습니다.</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>Lunar 프레임워크를 사용합니다. 이 프레임워크는 활성화된 모든 모드의 Lunar 폴더를 살펴 가장 최신 DLL을 불러옵니다. 또한 먼저 물어본 뒤 게임 로그를 GitHub나 paste.gg에 업로드할 수 있습니다. 업로드에서 불러오기로 이어지는 경로는 발견하지 못했습니다.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>JSON 라이브러리인 Newtonsoft.Json이 함께 들어 있으며, 이 라이브러리는 데이터를 디코딩하고 리플렉션을 사용합니다. 이 라이브러리에서는 정상적인 일이지만, 이 복사본은 우리가 아는 공식 파일이 아닙니다.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>자체 플러그인을 DLL로 불러옵니다. 게임 자체의 엔진 파일 복사본도 들어 있는데, 발견 항목 대부분은 이 파일들 때문입니다. 이 파일들을 불러오는 부분은 찾지 못했지만, 원본 파일인지는 증명할 수 없었습니다.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>게임과 다른 모드의 코드를 메모리에서 변경한 뒤, 변경된 버전을 불러옵니다. 이것이 이 모드의 목적입니다. 링크를 붙여 넣으면 rentry.co에서 모드 목록을 내려받을 수도 있으며, 목록으로만 읽습니다.</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>게임과 다른 모드의 코드를 메모리에서 변경한 뒤, 변경된 버전을 불러옵니다. 이것이 이 모드의 목적입니다. 링크를 붙여 넣으면 rentry.co에서 모드 목록을 내려받을 수도 있으며, 목록으로만 읽습니다.</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>게임과 다른 모드의 코드를 메모리에서 변경합니다. 이것이 이 모드의 목적입니다.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>게임이 시작될 때 Plugins 폴더에서 자체 플러그인을 DLL로 불러옵니다.</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>버튼을 클릭하면 초상화와 효과음 폴더를 엽니다.</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>NAudio, Steamworks처럼 네이티브 코드를 쓰는 다른 라이브러리의 복사본이 함께 들어 있습니다. 모드 자체는 이것들을 사용하지 않습니다. NAudio 복사본은 우리가 아는 공식 파일이 아닙니다.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>오래된 모드를 새 모드로 교체합니다. 사용자가 확인하면 구독과 모드 목록을 변경합니다. 교체 목록은 내려받는 것이므로, 그 목록을 관리하는 사람이 무엇을 제안할지 정합니다.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>네이티브 라이브러리를 불러오는 기능과, 그런 라이브러리가 필요한 애니메이션 편집기가 있습니다. 모드에 네이티브 라이브러리는 들어 있지 않으며, 이 불러오기 기능을 쓰는 것은 발견하지 못했습니다.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Lunar라는 공유 프레임워크를 사용합니다. 이 프레임워크는 활성화된 모든 모드의 Lunar 폴더를 살펴 가장 최신 DLL을 불러옵니다. 따라서 다른 모드가 가져온 DLL을 이 모드가 실행하게 될 수도 있습니다.</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

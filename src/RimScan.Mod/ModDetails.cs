@@ -1,0 +1,102 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+using Verse;
+
+namespace RimScan;
+
+/// <summary>Explains one mod below its line in a list: what it can do, our comment, that of the author, and the technical details.</summary>
+internal sealed class ModDetails
+{
+    private const float Space = 18f, Bullet = 16f, TechnicalLine = 22f;
+    private const int MaxNames = 5, MaxPlaces = 4;
+
+    /// <param name="IsBullet">One of a list of things.</param>
+    private sealed record Line(string Text, Color Color, bool IsBullet = false);
+
+    private readonly List<Line> lines;
+    private readonly List<string> technical;
+    private bool showTechnical;
+
+    private static Texts Texts => Startup.Texts;
+
+    /// <param name="amongOthers">There are also mods that the player knows already, so it is worth telling that this one is new.</param>
+    public ModDetails(Decision mod, bool amongOthers)
+    {
+        lines = Describe(mod, amongOthers).ToList();
+        technical = mod.Question.Report.Findings.Where(f => mod.Description.All.Contains(f.Id) || mod.Description.All.Any() == false)
+            .SelectMany(f => f.Evidence.Take(MaxPlaces).Select(e => Draw.Plain($"{f.Id}: {e.File}: {e.Fact.Where} | {e.Fact.Target}{(e.Fact.Value == null ? "" : $" \"{e.Fact.Value}\"")}"))).ToList();
+    }
+
+    public void ShowTechnical() => showTechnical = true;
+
+    private static IEnumerable<Line> Describe(Decision mod, bool amongOthers)
+    {
+        Description description = mod.Description;
+        if (mod.Question.Report.Tier >= Tier.Suspicious)
+            yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
+        else
+            yield return new Line(Texts["Settings.NothingHarmful"], Draw.InkSoft);
+
+        if (description.New.Count > 0)
+            yield return new Line(Texts["Details.NewAbilities"], Draw.Ink);
+        else if (mod.Question.IsUpdate)
+            yield return new Line(Texts["Details.Updated"], Draw.Ink);
+        else if (mod.Question.IsNewMod && amongOthers)
+            yield return new Line(Texts["Details.NewMod"], Draw.Ink);
+        foreach (string id in description.All)
+            yield return new Line(Texts[$"Rule.{id}.Long"], Draw.Ink, IsBullet: true);
+
+        foreach ((string id, bool isConnected) in description.Together)
+            yield return new Line(Texts["Details.Together", Texts[$"Rule.{id}.Long"]] + (isConnected ? "" : " " + Texts["Details.NotConnected"]), Draw.Ink);
+
+        if (mod.NeededBy.Count > 0)
+            yield return new Line(Texts["Warning.NeedsMod", Names(mod.NeededBy)], Draw.Ink);
+        if (mod.Explanation.Review is { } review)
+        {
+            string version = mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date];
+            string note = "Note." + review.PackageId;
+            yield return new Line($"{version} {Texts["Details.OurComment", Texts.Has(note) ? Texts[note] : review.Text]}", Draw.InkSoft);
+        }
+        foreach (AuthorNote author in mod.Explanation.AuthorNotes)
+            yield return new Line($"{Texts["Details.AuthorComment", Draw.Plain(author.Text)]} {Texts["Details.AuthorUnchecked"]}", Draw.InkSoft);
+    }
+
+    /// <summary>Harmony is needed by nearly everything, so only the first few are named.</summary>
+    private static string Names(IReadOnlyList<string> mods)
+    {
+        string names = Draw.Plain(string.Join(", ", mods.Take(MaxNames)));
+        return mods.Count > MaxNames ? $"{names} {Texts["Details.AndMore", mods.Count - MaxNames]}" : names;
+    }
+
+    public float Height(float width) => lines.Sum(line => HeightOf(line, width) + 6f) + 28f + (showTechnical ? technical.Count * TechnicalLine + 20f : 0f) + 10f;
+
+    private static float HeightOf(Line line, float width) => Draw.HeightOf(line.Text, width - Space - (line.IsBullet ? Bullet : 0f));
+
+    public void DrawIn(Rect rect)
+    {
+        float y = rect.y;
+        foreach (Line line in lines)
+        {
+            float height = HeightOf(line, rect.width), indent = line.IsBullet ? Bullet : 0f;
+            if (line.IsBullet)
+                Draw.Fill(new Rect(rect.x + 3f, y + 9f, 4f, 4f), line.Color);
+            Draw.Label(new Rect(rect.x + indent, y, rect.width - Space - indent, height), line.Text, line.Color, TextAnchor.UpperLeft);
+            y += height + 6f;
+        }
+        string label = Texts[showTechnical ? "Details.HideTechnical" : "Details.ShowTechnical"];
+        bool isClicked = Draw.Link(new Rect(rect.x, y, Draw.WidthOf(label), 24f), label);
+        y += 28f;
+        if (showTechnical)
+        {
+            var box = new Rect(rect.x, y, rect.width - Space, technical.Count * TechnicalLine + 12f);
+            Draw.Fill(box, Draw.Deep);
+            Draw.Frame(box, Draw.OffEdge);
+            for (int i = 0; i < technical.Count; i++)
+                Draw.Label(new Rect(box.x + 10f, box.y + 6f + i * TechnicalLine, box.width - 20f, TechnicalLine), Draw.Cut(technical[i], box.width - 20f), Draw.InkSoft);
+        }
+        if (isClicked)
+            showTechnical = !showTechnical;
+    }
+}

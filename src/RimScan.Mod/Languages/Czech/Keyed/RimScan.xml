@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>Některé tvé mody umějí neobvyklé věci</RimScan.Warning.Title>
+  <RimScan.Warning.About>U některých modů je to normální, ale škodlivé mody potřebují totéž. Žádný z nich se zatím nespustil. Kliknutím na mod zobrazíš víc.</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>Některé tvé mody jsou nové nebo se aktualizovaly</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>Žádný z nich se zatím nespustil. Tvá ostatní rozhodnutí zůstávají beze změny.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>Rozhodnuto: {0} z {1}</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>Vypnout</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>Povolit tentokrát</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>Povolit</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>Povolení platí, dokud se mod neaktualizuje.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>Povolit málo rizikové mody</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>Zavřít hru</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>Pokračovat v načítání</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>Restartovat bez vypnutých modů</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>Nejdřív se uloží tvůj seznam modů: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>Tento mod potřebují další mody: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScan není ve tvém seznamu na prvním místě. Mody nad ním se můžou spustit dřív, než je zkontroluje: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>Vypadá nebezpečně. Vypni ho, pokud nevíš, proč tohle dělá.</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>Stojí za prověření. Pokud váháš, vypni ho. Nic se nesmaže.</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>Nové od minula:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>Tento mod od minula přibyl.</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>Tento mod se od minula aktualizoval.</RimScan.Details.Updated>
+  <RimScan.Details.Together>Dohromady: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScan nenašel v kódu modu mezi těmito věcmi žádné propojení.</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>Náš komentář: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>Prověřili jsme přesně tuto verzi.</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>Prověřili jsme jinou verzi, ze dne {0}. Tahle se může lišit.</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>Autor říká: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>Nikdo neověřil, jestli je to pravda.</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>Zobrazit technické podrobnosti</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>Skrýt technické podrobnosti</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>a ještě {0}</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScan musel restartovat hru</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>Mod {0} se spouští dřív než ostatní mody, takže ho šlo včas zastavit jen zavřením hry. Nespustil se. Hra je znovu otevřená bez něj, aby rozhodnutí bylo na tobě.</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>Restartovat s mými mody</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>Kontrola tvých modů</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} z {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>K rozhodnutí: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>První v seznamu modů</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>Není první v seznamu modů</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>Označené ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>Za zmínku ({0})</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>Nic nenalezeno ({0})</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>Hledat</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>Mod</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>Náš názor</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>Proč</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>Tvá volba</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>Vypadá nebezpečně</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>K prověření</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>Povoleno</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>Jen tentokrát</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>Nic podezřelého nenalezeno. To nedokazuje, že je mod bezpečný.</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>Otevřít složku</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>Zeptat se znovu</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>Staré seznamy modů</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>Spouštět programy</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>Může spouštět další programy v tvém počítači.</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>Otevírat soubory nebo složky</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>Může otevírat soubory nebo složky v tvém počítači.</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>Otevírat webové stránky</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>Může otevřít stránku ve tvém webovém prohlížeči.</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>Připojovat se k internetu</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>Může přes internet posílat a přijímat data.</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>Spojit se s podezřelou adresou</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>Obsahuje webovou adresu takového druhu, jaký se často používá k odesílání ukradených dat.</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>Spojit se se serverem beze jména</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>Spojuje se se serverem přes jeho číslo, ne přes jméno. Poctivé služby to potřebují jen zřídka.</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>Znát, odkud stáhnout program</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>Obsahuje webovou adresu programu.</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>Publikovat na Workshop</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>Může z tvého účtu publikovat nebo měnit položky na Workshopu.</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>Měnit odběry</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>Může za tebe začít odebírat položky z Workshopu nebo odběry zrušit.</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>Spouštět kód z dat</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>Může spouštět kód, který není v běžném programovém souboru.</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>Načítat programové soubory</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>Sám načítá další programové soubory, ne přes hru.</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>Číst riziková data</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>Čte data starým způsobem, který se dá zneužít ke spuštění kódu.</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>Vytvářet nový kód</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>Může za běhu hry měnit text na kód.</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>Měnit cizí kód</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>Může nahrazovat kód hry a jiných modů, a to hlouběji než běžné mody.</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>Generovat kód</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>Za běhu hry vytváří malé kousky kódu. Mnoho modů to dělá, aby byly rychlejší.</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>Používat ukazatele na kód</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>Volá vlastní kód neobvyklým způsobem. Některé mody to dělají, aby byly rychlejší.</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>Spouštět se brzy</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>Spouští se dřív než většina ostatních modů.</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>Používat nativní kód</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>Používá kód, který RimScan neumí přečíst.</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>Měnit schránku</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>Může změnit to, co máš zkopírované.</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>Načítat nativní kód</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>Může načíst další kód, který RimScan neumí přečíst.</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>Spouštět strojový kód</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>Může spouštět skrytý strojový kód nebo měnit jiné programy.</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>Obsahovat nativní program</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>Obsahuje program nebo knihovnu, které RimScan neumí přečíst.</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>Skrývat skutečný kód</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>To, co spouští, se může lišit od toho, co RimScan umí přečíst.</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>Obsahovat nečitelný soubor</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>Jeden z jeho souborů se nepodařilo přečíst. Může to být náhoda, nebo záměr.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>Obsahovat maskovaný program</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>Obsahuje program, který se vydává za jiný druh souboru, třeba za obrázek.</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>Obsahovat skript</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>Obsahuje skript. Hra ho sama nespouští.</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>Načítat soubory odjinud</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>Způsobuje, že hra načítá soubory mimo jeho vlastní složku. RimScan je nekontroluje.</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>Skrývat kód</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>Jeho kód je napsaný tak, aby oklamal nástroje jako RimScan.</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>Vyhledávat věci podle názvu</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>Vyhledává části hry podle názvů, které RimScan nevidí. Dělá to mnoho modů.</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>Dekódovat data</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>Může dekódovat nebo dešifrovat data.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>Zapisovat soubory</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>Může v tvém počítači vytvářet nebo měnit soubory.</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Měnit nastavení Windows</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Může měnit nastavení v registru Windows.</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>Hledat hesla</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>Ví, kde jsou ve tvém počítači uložená hesla a přihlašovací údaje.</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>Spouštět se s počítačem</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>Ví, jak zařídit, aby se něco spouštělo spolu s tvým počítačem.</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>Spouštět se před hrou</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>Ví, jak něco spustit dřív, než nastartuje hra a RimScan.</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>Používat systémové příkazy</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>Obsahuje příkazy pro systémovou příkazovou řádku, které můžou v tvém počítači udělat cokoli.</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>Měnit seznam modů</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>Může měnit, které mody jsou aktivní.</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>Zasahovat do RimScan</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>Ví o RimScan. Normální mod k tomu nemá důvod.</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>mohl by stáhnout program a spustit ho.</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>mohl by stáhnout kód a spustit ho.</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>mohl by stáhnout programový soubor a načíst ho.</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>mohl by stáhnout programový soubor, který hra načte při příštím spuštění.</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>mohl by stáhnout soubor a otevřít ho.</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>mohl by stáhnout soubor a otevřít něco ve složce hry.</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>mohl by rozbalit skrytý soubor a otevřít ho.</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>takhle fungují programy na krádež hesel.</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>mohl by poslat tvá data na místo, které se často používá pro ukradená data.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>mohl by stáhnout kód a vložit ho do jiných modů.</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>mohl by vložit skrytý kód do jiných modů.</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>mohl by spustit skrytý kód.</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>mohl by zařídit, aby se něco spouštělo spolu s tvým počítačem.</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>mohl by zařídit, aby se něco spouštělo spolu s Windows.</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>mohl by zařídit, aby se něco spustilo před hrou, kde to RimScan nemůže zastavit.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>mohl by měnit mody a publikovat je z tvého účtu.</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>skrývá, které části hry používá.</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>skrývá, co dělá pomocí kódu, který sám načetl.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>skrývá, co dělá s daty z internetu.</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>Může spustit program, který vytváří portréty pomocí AI. Spouští jen ten, který zadáš v nastavení modu, a jen když požádáš o portrét.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>Ukazuje další mody svého autora a může je začít odebírat, když na to klikneš. Tato část je DLL uvnitř jiné DLL. Má také kopii tlačítka pro nahrávání ze hry, určenou autorům. Přístup k síti je jen v souborech pro staré verze hry.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>Načítá další DLL ze svých složek a z jiných modů, které jsou pro něj připravené. Jeho editor má chat s AI, který komunikuje jen se serverem, který zadáš. Nenašli jsme žádnou cestu od chatu k načítání.</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Může otevřít dnSpy, nástroj na čtení kódu. Spouští jen program, který zadáš v nastavení modu, a jen když na to klikneš.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Používá sdílený framework Lunar, který načítá DLL ze složek Lunar všech aktivních modů a vybírá nejnovější. Jiný mod by tak mohl přinést DLL, kterou tento mod potom spustí.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>Jeho okno nastavení tvoří další DLL, které načítá ze své složky Resources. Jejich názvy jsou zapsané v kódu. Nečitelný soubor zůstal po sestavování modu a hra ho nikdy nenačítá.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>Knihovna, kterou většina modů používá k úpravám hry. Načítá druhou přiloženou DLL a využívá tu část běhového prostředí hry, která nahrazuje kód. K tomu právě slouží.</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>Může po zeptání nahrát tvůj herní log na GitHub a umí otevřít soubor s logem nebo složku. Jiné mody ho můžou použít ke spouštění programů. Nenašli jsme žádnou cestu od nahrávání ke spouštění.</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>Používá framework Lunar, který načítá DLL ze složek Lunar všech aktivních modů a vybírá nejnovější. Může také po zeptání nahrát tvůj herní log na GitHub nebo paste.gg. Nenašli jsme žádnou cestu od nahrávání k načítání.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>Obsahuje JSON knihovnu Newtonsoft.Json, která dekóduje data a používá reflexi. U této knihovny je to normální, ale tato kopie není žádný z oficiálních souborů, které známe.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>Načítá vlastní pluginy jako DLL. Obsahuje také kopie souborů herního enginu, které způsobují většinu těchto nálezů. Nenašli jsme nic, co by je načítalo, ale nedokázali jsme prokázat, že jde o původní soubory.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>Mění v paměti kód hry a jiných modů a pak načte upravenou verzi. K tomu právě slouží. Když vložíš odkaz, může také stáhnout seznam modů z rentry.co, a ten se čte jen jako seznam.</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>Mění v paměti kód hry a jiných modů a pak načte upravenou verzi. K tomu právě slouží. Když vložíš odkaz, může také stáhnout seznam modů z rentry.co, a ten se čte jen jako seznam.</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>Mění v paměti kód hry a jiných modů. K tomu právě slouží.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>Při spuštění hry načítá vlastní pluginy jako DLL ze své složky Plugins.</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>Po kliknutí na tlačítko otevírá své složky s portréty a zvuky.</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>Obsahuje kopie jiných knihoven, například NAudio a Steamworks, které používají nativní kód. Sám mod je nevyužívá. Tato kopie NAudio není žádný z oficiálních souborů, které známe.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>Nahrazuje staré mody novějšími: po tvém potvrzení změní tvé odběry a seznam modů. Seznam náhrad se stahuje, takže o tom, co se nabídne, rozhoduje ten, kdo tento seznam spravuje.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>Má zavaděč nativních knihoven a editor animací, který takovou knihovnu očekává. S modem žádná nativní knihovna nepřichází a nenašli jsme nic, co by zavaděč používalo.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Používá sdílený framework Lunar, který načítá DLL ze složek Lunar všech aktivních modů a vybírá nejnovější. Jiný mod by tak mohl přinést DLL, kterou tento mod potom spustí.</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

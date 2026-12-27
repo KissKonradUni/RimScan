@@ -1,0 +1,35 @@
+name: Bug
+description: Something does not work, looks wrong, or is badly explained or translated.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux, macOS]
+    validations:
+      required: true
+  - type: input
+    id: mods
+    attributes:
+      label: Mods
+      description: About how many, and is RimScan the first one in the list?
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        If the game closed by itself: the text in Config/RimScan/stopped.txt. Otherwise the lines with [RimScan] in Player.log.
+        Please look through it first. A log can contain the name of your user account and the folders of your computer.
+      render: text

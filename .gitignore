@@ -1,0 +1,5 @@
+bin/
+obj/
+.dev/
+# Made by tools/mod.sh
+src/RimScan.Mod/Assemblies/

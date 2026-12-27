@@ -1,0 +1,11 @@
+<Project>
+  <Import Project="../../Directory.Build.props" />
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(RIMWORLD_DIR)</GameDir>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <!-- CS0626: fields for Prepatcher are declared as extern methods, which the game fills in. CA2255: module initializers are what is tested. -->
+    <NoWarn>CS0626;CA2255</NoWarn>
+  </PropertyGroup>
+</Project>

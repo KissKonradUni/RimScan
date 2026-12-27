@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>一部のMODは通常とは違うことができます</RimScan.Warning.Title>
+  <RimScan.Warning.About>一部のMODではよくあることですが、有害なMODにも同じ機能が必要です。どれもまだ起動していません。MODをクリックすると詳しく表示します。</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>新しく追加または更新されたMODがあります</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>どれもまだ起動していません。ほかの選択はそのまま変わりません。</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>決定済み: {1}件中{0}件</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>無効にする</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>今回だけ許可</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>許可する</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>一度許可すると、そのMODが更新されるまで有効です。</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>低リスクのMODを許可</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>ゲームを終了</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>読み込みを続ける</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>無効にしたMODを外して再起動</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>先にMODリストを保存します: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>このMODを必要とするMODがあります: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>RimScanがMODリストの一番上にありません。上にあるMODは、RimScanがチェックする前に起動できてしまいます: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>危険に見えます。この動作の理由がわからなければ、無効にしてください。</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>確認しておいたほうがよいMODです。迷う場合は無効にしてください。何も削除されません。</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>前回から新しく増えたもの:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>前回のあとに追加されたMODです。</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>このMODは前回のあとに更新されました。</RimScan.Details.Updated>
+  <RimScan.Details.Together>組み合わせると: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>RimScanが調べた範囲では、コード内でこれらの動作のつながりは見つかりませんでした。</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>私たちのコメント: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>私たちはまさにこのバージョンを確認しました。</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>私たちが確認したのは別のバージョン（{0}）です。このバージョンは違う可能性があります。</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>作者の説明: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>この説明が本当かどうかは、誰も確認していません。</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>技術的な詳細を表示</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>技術的な詳細を隠す</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>ほか{0}件</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>RimScanがゲームを再起動する必要がありました</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>{0}はほかのMODより先に起動するため、間に合うように止めるにはゲームを終了するしかありませんでした。このMODは実行されていません。どうするか決められるように、このMODを外した状態でゲームを開き直しました。</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>自分のMODで再起動</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>MODをチェックしています</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} / {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>判断が必要: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>MODリストの一番上</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>MODリストの一番上ではない</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>警告あり（{0}）</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>注目点あり（{0}）</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>検出なし（{0}）</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>検索</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>MOD</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>私たちの見方</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>理由</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>あなたの判断</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>危険そう</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>確認推奨</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>許可済み</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>今回のみ</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>不審な点は見つかりませんでした。ただし、安全だと証明されたわけではありません。</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>フォルダーを開く</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>もう一度確認する</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>過去のMODリスト</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>プログラムの起動</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>パソコン上のほかのプログラムを起動できます。</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>ファイルやフォルダーを開く操作</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>パソコン上のファイルやフォルダーを開くことができます。</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>Webページの表示</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>Webブラウザーでページを開くことができます。</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>ネット接続</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>インターネットでデータを送受信できます。</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>不審なアドレスへの接続</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>盗んだデータの送信によく使われる種類のWebアドレスが含まれています。</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>名前のないサーバーへの接続</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>サーバーに名前ではなく番号で接続します。まともなサービスでは、そうする必要はほとんどありません。</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>プログラムの入手先の記載</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>プログラムのWebアドレスが含まれています。</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>ワークショップへの公開</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>あなたのアカウントで、ワークショップのアイテムを公開したり変更したりできます。</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>サブスクライブの変更</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>ワークショップのアイテムを、あなたに代わってサブスクライブしたり解除したりできます。</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>データからのコード実行</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>通常のプログラムファイルに入っていないコードを実行できます。</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>プログラムファイルの読み込み</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>ゲームを通さず、自分で追加のプログラムファイルを読み込みます。</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>危険を伴うデータ読み取り</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>コードの実行に悪用されるおそれがある古い方式で、データを読み取ります。</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>新しいコードの作成</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>ゲームの実行中に、文字列をコードに変えることができます。</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>ほかのコードの変更</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>ゲームやほかのMODのコードを、普通のMODより深いところまで置き換えることができます。</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>コードの生成</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>ゲームの実行中に小さなコードを作ります。高速化のためにこうするMODはたくさんあります。</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>コードポインターの使用</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>自分のコードを特殊な方法で呼び出します。高速化のためにこうするMODもあります。</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>早い段階での起動</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>ほかのほとんどのMODより先に起動します。</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>ネイティブコードの使用</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>RimScanでは読み取れないコードを使っています。</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>クリップボードの変更</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>あなたがコピーした内容を変更できます。</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>ネイティブコードの読み込み</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>RimScanでは読み取れないコードを追加で読み込むことができます。</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>機械語の実行</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>隠された機械語を実行したり、ほかのプログラムを書き換えたりできます。</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>ネイティブプログラムの同梱</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>RimScanでは読み取れないプログラムやライブラリが同梱されています。</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>本当のコードの隠蔽</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>実際に動く内容が、RimScanで読み取れる内容と違う可能性があります。</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>読めないファイルの存在</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>ファイルの1つを読み取れませんでした。偶然の場合もあれば、意図的な場合もあります。</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>偽装したプログラムの同梱</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>画像など、別の種類のファイルに見せかけたプログラムが含まれています。</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>スクリプトの同梱</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>スクリプトが同梱されています。ゲームがこれを勝手に実行することはありません。</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>外部のファイルの読み込み</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>このMODのフォルダー外にあるファイルをゲームに読み込ませます。RimScanはそれらをチェックしません。</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>コードの隠蔽</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>RimScanのようなツールをあざむく書き方のコードです。</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>名前による検索</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>RimScanからは見えない名前を使って、ゲームの一部を探します。多くのMODがしていることです。</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>データの復号</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>データをデコードしたり復号したりできます。</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>ファイルの書き込み</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>パソコン上のファイルを作成したり変更したりできます。</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Windowsの設定変更</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Windowsのレジストリの設定を変更できます。</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>パスワードの探索</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>パソコンのどこにパスワードやログイン情報が保存されているかを知っています。</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>パソコン起動時の自動起動</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>何かをパソコンの起動と同時に起動させる方法を知っています。</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>ゲームより前の起動</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>ゲームやRimScanが起動する前に何かを実行させる方法を知っています。</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>システムコマンドの使用</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>システムのシェル用のコマンドが含まれています。シェルを使えば、パソコン上で何でもできます。</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>MODリストの変更</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>どのMODを有効にするかを変更できます。</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>RimScanへの干渉</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>RimScanのことを知っています。普通のMODには、その理由がありません。</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>プログラムをダウンロードして起動できる可能性があります。</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>コードをダウンロードして実行できる可能性があります。</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>プログラムファイルをダウンロードして読み込める可能性があります。</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>ゲームが次回の起動時に読み込むプログラムファイルをダウンロードできる可能性があります。</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>ファイルをダウンロードして開ける可能性があります。</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>ファイルをダウンロードして、ゲームのフォルダー内の何かを開ける可能性があります。</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>隠されたファイルを取り出して開ける可能性があります。</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>これはパスワードを盗むソフトの手口です。</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>盗んだデータの送り先によく使われる場所へ、あなたのデータを送れる可能性があります。</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>コードをダウンロードして、ほかのMODに入れ込める可能性があります。</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>隠されたコードをほかのMODに入れ込める可能性があります。</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>隠されたコードを実行できる可能性があります。</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>何かをパソコンの起動と同時に起動させることができる可能性があります。</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>何かをWindowsの起動と同時に起動させることができる可能性があります。</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>何かをゲームより前に実行させることができる可能性があります。その場合、RimScanには止められません。</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>MODを書き換えて、あなたのアカウントから公開できる可能性があります。</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>ゲームのどの部分を使っているかを隠しています。</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>自分で読み込んだコードを使って何をするのかを隠しています。</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>インターネットから受け取ったデータで何をするのかを隠しています。</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>AIで肖像画を作るプログラムを起動できます。起動するのはこのMODの設定であなたが指定したものだけで、肖像画を要求したときに限られます。</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>作者のほかのMODを表示し、クリックするとサブスクライブできます。この部分は、DLLの中に入っている別のDLLです。また、作者向けに、ゲームのアップロードボタンのコピーもあります。ネットへのアクセスは、ゲームの旧バージョン用のファイルにしかありません。</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>自分のフォルダーと、このMOD向けに作られたほかのMODから、追加のDLLを読み込みます。エディターにはAIチャットがあり、あなたが指定したサーバーとだけ通信します。チャットから読み込みにつながる経路は見つかりませんでした。</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>コードを読むためのツールdnSpyを開くことができます。起動するのはこのMODの設定であなたが指定したプログラムだけで、クリックしたときに限られます。</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Lunarという共有フレームワークを使っています。これは、有効なすべてのMODのLunarフォルダーからDLLを探し、一番新しいものを読み込みます。そのため、別のMODが持ち込んだDLLを、このMODが実行する可能性があります。</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>設定画面は追加のDLLでできていて、自分のResourcesフォルダーから読み込みます。DLLの名前はコードに書かれています。読めないファイルはMODの作成時に残ったもので、ゲームが読み込むことはありません。</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>ほとんどのMODがゲームを変更するために使うライブラリです。同梱されている2つ目のDLLを読み込み、ゲームの実行環境にあるコードを置き換える機能を使います。これがこのライブラリの目的です。</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>あなたに確認してから、ゲームのログをGitHubにアップロードできます。また、ログファイルやフォルダーを開くこともできます。ほかのMODは、これを使ってプログラムを起動できます。アップロードから起動につながる経路は見つかりませんでした。</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>Lunarフレームワークを使っています。これは、有効なすべてのMODのLunarフォルダーからDLLを探し、一番新しいものを読み込みます。また、あなたに確認してから、ゲームのログをGitHubかpaste.ggにアップロードできます。アップロードから読み込みにつながる経路は見つかりませんでした。</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>JSONライブラリのNewtonsoft.Jsonが同梱されています。このライブラリはデータをデコードし、リフレクションを使います。このライブラリでは普通のことですが、このコピーは私たちが知っている公式ファイルのどれとも一致しません。</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>独自のプラグインをDLLとして読み込みます。また、ゲーム本体のエンジンファイルのコピーも含まれていて、検出の大半はこれが原因です。これらを読み込む処理は見つかりませんでしたが、元のままのファイルであることは証明できませんでした。</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>ゲームやほかのMODのコードをメモリ上で変更し、変更後のものを読み込みます。これがこのMODの目的です。リンクを貼り付けると、rentry.coからMODリストをダウンロードすることもできますが、リストとして読むだけです。</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>ゲームやほかのMODのコードをメモリ上で変更し、変更後のものを読み込みます。これがこのMODの目的です。リンクを貼り付けると、rentry.coからMODリストをダウンロードすることもできますが、リストとして読むだけです。</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>ゲームやほかのMODのコードをメモリ上で変更します。これがこのMODの目的です。</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>ゲームの起動時に、Pluginsフォルダーから独自のプラグインをDLLとして読み込みます。</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>ボタンをクリックすると、肖像画や音声のフォルダーを開きます。</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>NAudioやSteamworksなど、ネイティブコードを使うほかのライブラリのコピーが同梱されています。MOD自体はそれらを使っていません。NAudioのコピーは、私たちが知っている公式ファイルのどれとも一致しません。</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>古いMODを新しいものに置き換えます。あなたが確認したあとで、サブスクライブとMODリストを変更します。置き換えの一覧はダウンロードされるため、その一覧を管理している人が何を提案するかを決めます。</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>ネイティブライブラリを読み込む仕組みと、それを必要とするアニメーションエディターがあります。このMODにネイティブライブラリは同梱されておらず、この仕組みを使うものは見つかりませんでした。</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Lunarという共有フレームワークを使っています。これは、有効なすべてのMODのLunarフォルダーからDLLを探し、一番新しいものを読み込みます。そのため、別のMODが持ち込んだDLLを、このMODが実行する可能性があります。</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

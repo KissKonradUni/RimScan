@@ -1,0 +1,6 @@
+<!-- Only to compile against. The game wants patches that take a type which is internal in the real 0Harmony.dll. Never copied into a mod. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>0Harmony</AssemblyName>
+  </PropertyGroup>
+</Project>

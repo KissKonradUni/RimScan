@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>RimScan</AssemblyName>
+    <RootNamespace>RimScan</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">$(RIMWORLD_DIR)</GameDir>
+    <OutputPath>Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <!-- The game fills in the bodies of these extern methods. -->
+    <NoWarn>CS0626</NoWarn>
+    <!-- Adds the pilot that presses the buttons in tools/mod.sh test. Never part of a normal build. -->
+    <DefineConstants Condition="'$(SelfTest)' == 'true'">$(DefineConstants);SELFTEST</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../RimScan.Core/RimScan.Core.csproj" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(GameDir)/UnityStubs.dll" Private="false" />
+    <Reference Include="Waylith" HintPath="$(GameDir)/Waylith.dll" Private="false" />
+    <Reference Include="RimWorldWaylith.PrepatcherCompat" HintPath="$(GameDir)/RimWorldWaylith.PrepatcherCompat.dll" Private="false" />
+  </ItemGroup>
+</Project>

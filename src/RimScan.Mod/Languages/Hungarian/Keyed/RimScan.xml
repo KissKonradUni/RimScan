@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
+  <RimScan.Warning.Title>Néhány modod szokatlan dolgokra képes</RimScan.Warning.Title>
+  <RimScan.Warning.About>Ez egyes modoknál teljesen normális, de a kártékony modoknak is ugyanezekre van szükségük. Ezek közül még egyik sem indult el. Kattints egy modra, ha többet szeretnél tudni róla.</RimScan.Warning.About>
+  <RimScan.Warning.TitleChanged>Néhány modod új vagy frissült</RimScan.Warning.TitleChanged>
+  <RimScan.Warning.AboutChanged>Ezek közül még egyik sem indult el. A többi döntésed nem változik.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.Decided>Eldöntve: {0} / {1}</RimScan.Warning.Decided>
+  <RimScan.Warning.TurnOff>Kikapcsolás</RimScan.Warning.TurnOff>
+  <RimScan.Warning.AllowOnce>Engedélyezés egyszer</RimScan.Warning.AllowOnce>
+  <RimScan.Warning.Allow>Engedélyezés</RimScan.Warning.Allow>
+  <RimScan.Warning.AllowStays>Az engedély a mod következő frissítéséig érvényes.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowLowRisk>Kis kockázatúak engedélyezése</RimScan.Warning.AllowLowRisk>
+  <RimScan.Warning.CloseGame>Játék bezárása</RimScan.Warning.CloseGame>
+  <RimScan.Warning.Continue>Betöltés folytatása</RimScan.Warning.Continue>
+  <RimScan.Warning.Restart>Újraindítás a kikapcsolt modok nélkül</RimScan.Warning.Restart>
+  <RimScan.Warning.Backup>A modlistádat előbb elmentjük: {0}</RimScan.Warning.Backup>
+  <RimScan.Warning.NeedsMod>Más modoknak szükségük van erre: {0}</RimScan.Warning.NeedsMod>
+  <RimScan.Warning.NotFirst>A RimScan nem az első mod a listádon. A fölötte lévő modok még azelőtt elindulhatnak, hogy ellenőrizné őket: {0}</RimScan.Warning.NotFirst>
+
+  <!-- The details of one mod, after a click on it -->
+  <RimScan.Details.Dangerous>Veszélyesnek tűnik. Kapcsold ki, hacsak nem tudod, miért csinálja ezt.</RimScan.Details.Dangerous>
+  <RimScan.Details.WorthALook>Érdemes megnézni. Ha nem vagy biztos benne, kapcsold ki. Semmi sem törlődik.</RimScan.Details.WorthALook>
+  <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewMod>Ezt a modot a legutóbbi alkalom óta adtad hozzá.</RimScan.Details.NewMod>
+  <RimScan.Details.Updated>Ez a mod a legutóbbi alkalom óta frissült.</RimScan.Details.Updated>
+  <RimScan.Details.Together>Együtt: {0}</RimScan.Details.Together>
+  <RimScan.Details.NotConnected>A RimScan nem talált kapcsolatot ezek között a mod kódjában.</RimScan.Details.NotConnected>
+  <RimScan.Details.OurComment>A mi megjegyzésünk: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.SameVersion>Pontosan ezt a verziót néztük meg.</RimScan.Details.SameVersion>
+  <RimScan.Details.OtherVersion>Egy másik verziót néztünk meg, ennek a dátuma: {0}. Ez a mostani eltérhet tőle.</RimScan.Details.OtherVersion>
+  <RimScan.Details.AuthorComment>A szerző szerint: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorUnchecked>Senki sem ellenőrizte, hogy ez igaz-e.</RimScan.Details.AuthorUnchecked>
+  <RimScan.Details.ShowTechnical>Technikai részletek mutatása</RimScan.Details.ShowTechnical>
+  <RimScan.Details.HideTechnical>Technikai részletek elrejtése</RimScan.Details.HideTechnical>
+  <RimScan.Details.AndMore>és még {0}</RimScan.Details.AndMore>
+
+  <!-- After RimScan had to restart the game -->
+  <RimScan.Restarted.Title>A RimScannek újra kellett indítania a játékot</RimScan.Restarted.Title>
+  <RimScan.Restarted.About>{0} korábban indul, mint a többi mod, ezért csak a játék bezárásával lehetett időben megállítani. Nem futott le. A játék most nélküle nyílt meg újra, hogy dönthess.</RimScan.Restarted.About>
+  <RimScan.Restarted.WithMods>Újraindítás a modjaimmal</RimScan.Restarted.WithMods>
+
+  <!-- While RimScan checks the mods -->
+  <RimScan.Checking.Title>Modok ellenőrzése</RimScan.Checking.Title>
+  <RimScan.Checking.Count>{0} / {1}</RimScan.Checking.Count>
+  <RimScan.Checking.Found>Döntésre vár: {0}</RimScan.Checking.Found>
+
+  <!-- The page in the mod settings -->
+  <RimScan.Settings.First>Első a modlistán</RimScan.Settings.First>
+  <RimScan.Settings.NotFirst>Nem első a modlistán</RimScan.Settings.NotFirst>
+  <RimScan.Settings.Flagged>Megjelölt ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Notable>Figyelmet érdemel ({0})</RimScan.Settings.Notable>
+  <RimScan.Settings.Clean>Nincs találat ({0})</RimScan.Settings.Clean>
+  <RimScan.Settings.Search>Keresés</RimScan.Settings.Search>
+  <RimScan.Settings.Mod>Mod</RimScan.Settings.Mod>
+  <RimScan.Settings.OurView>Véleményünk</RimScan.Settings.OurView>
+  <RimScan.Settings.Why>Miért</RimScan.Settings.Why>
+  <RimScan.Settings.YouDecided>A döntésed</RimScan.Settings.YouDecided>
+  <RimScan.Settings.Dangerous>Veszélyesnek tűnik</RimScan.Settings.Dangerous>
+  <RimScan.Settings.WorthALook>Érdemes megnézni</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Allowed>Engedélyezve</RimScan.Settings.Allowed>
+  <RimScan.Settings.AllowedOnce>Csak most</RimScan.Settings.AllowedOnce>
+  <RimScan.Settings.NothingHarmful>Nem találtunk semmi gyanúsat. Ez nem bizonyítja, hogy a mod biztonságos.</RimScan.Settings.NothingHarmful>
+  <RimScan.Settings.OpenModFolder>Mappa megnyitása</RimScan.Settings.OpenModFolder>
+  <RimScan.Settings.AskAgain>Kérdezz meg újra</RimScan.Settings.AskAgain>
+  <RimScan.Settings.OldLists>Régi modlisták</RimScan.Settings.OldLists>
+
+  <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
+  <RimScan.Rule.process.start.Short>Programok indítása</RimScan.Rule.process.start.Short>
+  <RimScan.Rule.process.start.Long>Más programokat indíthat el a számítógépeden.</RimScan.Rule.process.start.Long>
+  <RimScan.Rule.process.open.Short>Fájlok vagy mappák megnyitása</RimScan.Rule.process.open.Short>
+  <RimScan.Rule.process.open.Long>Fájlokat vagy mappákat nyithat meg a számítógépeden.</RimScan.Rule.process.open.Long>
+  <RimScan.Rule.net.open-page.Short>Weboldalak megnyitása</RimScan.Rule.net.open-page.Short>
+  <RimScan.Rule.net.open-page.Long>Megnyithat egy oldalt a böngésződben.</RimScan.Rule.net.open-page.Long>
+  <RimScan.Rule.net.any.Short>Internetezés</RimScan.Rule.net.any.Short>
+  <RimScan.Rule.net.any.Long>Adatokat küldhet és fogadhat az interneten.</RimScan.Rule.net.any.Long>
+  <RimScan.Rule.net.webhook.Short>Kapcsolat gyanús címmel</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Long>Olyan fajta webcím van benne, amelyet gyakran használnak lopott adatok küldésére.</RimScan.Rule.net.webhook.Long>
+  <RimScan.Rule.net.raw-address.Short>Kapcsolat névtelen szerverrel</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Long>Egy szerverhez nem a neve, hanem a száma alapján kapcsolódik. Tisztességes szolgáltatásoknak erre ritkán van szükségük.</RimScan.Rule.net.raw-address.Long>
+  <RimScan.Rule.net.program-address.Short>Program letöltési címe</RimScan.Rule.net.program-address.Short>
+  <RimScan.Rule.net.program-address.Long>Egy program webcíme van benne.</RimScan.Rule.net.program-address.Long>
+  <RimScan.Rule.workshop.publish.Short>Közzététel a Műhelyben</RimScan.Rule.workshop.publish.Short>
+  <RimScan.Rule.workshop.publish.Long>A te fiókodból tehet közzé vagy módosíthat Műhely-tartalmakat.</RimScan.Rule.workshop.publish.Long>
+  <RimScan.Rule.workshop.subscribe.Short>Feliratkozások módosítása</RimScan.Rule.workshop.subscribe.Short>
+  <RimScan.Rule.workshop.subscribe.Long>Feliratkoztathat Műhely-tartalmakra, vagy leiratkoztathat róluk.</RimScan.Rule.workshop.subscribe.Long>
+  <RimScan.Rule.code.load-bytes.Short>Kód futtatása adatokból</RimScan.Rule.code.load-bytes.Short>
+  <RimScan.Rule.code.load-bytes.Long>Olyan kódot is futtathat, amely nincs rendes programfájlban.</RimScan.Rule.code.load-bytes.Long>
+  <RimScan.Rule.code.load-file.Short>Programfájlok betöltése</RimScan.Rule.code.load-file.Short>
+  <RimScan.Rule.code.load-file.Long>Saját maga tölt be további programfájlokat, nem a játékon keresztül.</RimScan.Rule.code.load-file.Long>
+  <RimScan.Rule.code.deserialize.Short>Kockázatos adatok olvasása</RimScan.Rule.code.deserialize.Short>
+  <RimScan.Rule.code.deserialize.Long>Régi módon olvas be adatokat, amivel vissza lehet élni kód futtatására.</RimScan.Rule.code.deserialize.Long>
+  <RimScan.Rule.code.compile.Short>Új kód létrehozása</RimScan.Rule.code.compile.Short>
+  <RimScan.Rule.code.compile.Long>Játék közben szövegből kódot készíthet.</RimScan.Rule.code.compile.Long>
+  <RimScan.Rule.code.replace.Short>Más kód megváltoztatása</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Long>Lecserélheti a játék és más modok kódját, mélyebben, mint a szokásos modok.</RimScan.Rule.code.replace.Long>
+  <RimScan.Rule.code.generate.Short>Kód generálása</RimScan.Rule.code.generate.Short>
+  <RimScan.Rule.code.generate.Long>Játék közben apró kódrészleteket készít. Sok mod csinálja ezt, hogy gyorsabb legyen.</RimScan.Rule.code.generate.Long>
+  <RimScan.Rule.code.pointer.Short>Kódmutatók használata</RimScan.Rule.code.pointer.Short>
+  <RimScan.Rule.code.pointer.Long>Szokatlan módon hívja meg a saját kódját. Néhány mod csinálja ezt, hogy gyorsabb legyen.</RimScan.Rule.code.pointer.Long>
+  <RimScan.Rule.code.free-patch.Short>Korai indulás</RimScan.Rule.code.free-patch.Short>
+  <RimScan.Rule.code.free-patch.Long>A legtöbb mod előtt indul el.</RimScan.Rule.code.free-patch.Long>
+  <RimScan.Rule.native.call.Short>Natív kód használata</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Long>Olyan kódot használ, amelyet a RimScan nem tud elolvasni.</RimScan.Rule.native.call.Long>
+  <RimScan.Rule.native.clipboard.Short>Vágólap módosítása</RimScan.Rule.native.clipboard.Short>
+  <RimScan.Rule.native.clipboard.Long>Megváltoztathatja, amit a vágólapra másoltál.</RimScan.Rule.native.clipboard.Long>
+  <RimScan.Rule.native.load.Short>Natív kód betöltése</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Long>További olyan kódot tölthet be, amelyet a RimScan nem tud elolvasni.</RimScan.Rule.native.load.Long>
+  <RimScan.Rule.native.memory.Short>Gépi kód futtatása</RimScan.Rule.native.memory.Short>
+  <RimScan.Rule.native.memory.Long>Rejtett gépi kódot futtathat, vagy megváltoztathat más programokat.</RimScan.Rule.native.memory.Long>
+  <RimScan.Rule.native.file.Short>Natív program</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Long>Olyan programmal vagy programkönyvtárral érkezik, amelyet a RimScan nem tud elolvasni.</RimScan.Rule.native.file.Long>
+  <RimScan.Rule.native.hidden.Short>Valódi kód elrejtése</RimScan.Rule.native.hidden.Short>
+  <RimScan.Rule.native.hidden.Long>Amit futtat, eltérhet attól, amit a RimScan el tud olvasni.</RimScan.Rule.native.hidden.Long>
+  <RimScan.Rule.file.unreadable.Short>Olvashatatlan fájl</RimScan.Rule.file.unreadable.Short>
+  <RimScan.Rule.file.unreadable.Long>Az egyik fájlját nem sikerült elolvasni. Ez lehet véletlen, de szándékos is.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.disguised.Short>Álcázott program</RimScan.Rule.file.disguised.Short>
+  <RimScan.Rule.file.disguised.Long>Van benne egy program, amely másfajta fájlnak, például képnek adja ki magát.</RimScan.Rule.file.disguised.Long>
+  <RimScan.Rule.file.script.Short>Szkriptfájl</RimScan.Rule.file.script.Short>
+  <RimScan.Rule.file.script.Long>Egy szkript is jár hozzá. A játék magától nem futtatja.</RimScan.Rule.file.script.Long>
+  <RimScan.Rule.file.outside.Short>Fájlok betöltése máshonnan</RimScan.Rule.file.outside.Short>
+  <RimScan.Rule.file.outside.Long>Eléri, hogy a játék a mod mappáján kívülről is betöltsön fájlokat. Ezeket a RimScan nem ellenőrzi.</RimScan.Rule.file.outside.Long>
+  <RimScan.Rule.hidden.code.Short>Kód elrejtése</RimScan.Rule.hidden.code.Short>
+  <RimScan.Rule.hidden.code.Long>A kódja úgy van megírva, hogy megtévessze a RimScanhez hasonló eszközöket.</RimScan.Rule.hidden.code.Long>
+  <RimScan.Rule.hidden.reflection.Short>Keresés név alapján</RimScan.Rule.hidden.reflection.Short>
+  <RimScan.Rule.hidden.reflection.Long>A játék részeit olyan nevek alapján keresi meg, amelyeket a RimScan nem lát. Sok mod csinálja ezt.</RimScan.Rule.hidden.reflection.Long>
+  <RimScan.Rule.hidden.decode.Short>Adatok dekódolása</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>Adatokat dekódolhat vagy visszafejthet.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.file.write.Short>Fájlok írása</RimScan.Rule.file.write.Short>
+  <RimScan.Rule.file.write.Long>Fájlokat hozhat létre vagy módosíthat a számítógépeden.</RimScan.Rule.file.write.Long>
+  <RimScan.Rule.registry.write.Short>Windows-beállítások módosítása</RimScan.Rule.registry.write.Short>
+  <RimScan.Rule.registry.write.Long>Módosíthat beállításokat a Windows beállításjegyzékében.</RimScan.Rule.registry.write.Long>
+  <RimScan.Rule.data.credentials.Short>Jelszavak megkeresése</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Long>Tudja, hol tárolja a számítógéped a jelszavakat és a bejelentkezési adatokat.</RimScan.Rule.data.credentials.Long>
+  <RimScan.Rule.startup.system.Short>Indulás a számítógéppel együtt</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Long>Tudja, hogyan érheti el, hogy valami a számítógéppel együtt induljon.</RimScan.Rule.startup.system.Long>
+  <RimScan.Rule.startup.game.Short>Indulás a játék előtt</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Long>Tudja, hogyan lehet valamit még a játék és a RimScan indulása előtt lefuttatni.</RimScan.Rule.startup.game.Long>
+  <RimScan.Rule.text.shell.Short>Rendszerparancsok használata</RimScan.Rule.text.shell.Short>
+  <RimScan.Rule.text.shell.Long>A rendszer parancssorának szóló parancsok vannak benne, a parancssorral pedig bármit meg lehet tenni a számítógépeden.</RimScan.Rule.text.shell.Long>
+  <RimScan.Rule.mods.list.Short>Modlista módosítása</RimScan.Rule.mods.list.Short>
+  <RimScan.Rule.mods.list.Long>Megváltoztathatja, hogy mely modok legyenek aktívak.</RimScan.Rule.mods.list.Long>
+  <RimScan.Rule.rimscan.touch.Short>Beavatkozás a RimScan működésébe</RimScan.Rule.rimscan.touch.Short>
+  <RimScan.Rule.rimscan.touch.Long>Tud a RimScanről. Egy átlagos modnak erre semmi oka.</RimScan.Rule.rimscan.touch.Long>
+
+  <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
+  <RimScan.Rule.combo.download-start.Long>letölthet egy programot, és el is indíthatja.</RimScan.Rule.combo.download-start.Long>
+  <RimScan.Rule.combo.download-load.Long>letölthet kódot, és le is futtathatja.</RimScan.Rule.combo.download-load.Long>
+  <RimScan.Rule.combo.download-load-file.Long>letölthet egy programfájlt, és be is töltheti.</RimScan.Rule.combo.download-load-file.Long>
+  <RimScan.Rule.combo.download-install.Long>letölthet egy programfájlt, amelyet a játék a következő indításkor betölt.</RimScan.Rule.combo.download-install.Long>
+  <RimScan.Rule.combo.download-open.Long>letölthet egy fájlt, és meg is nyithatja.</RimScan.Rule.combo.download-open.Long>
+  <RimScan.Rule.combo.download-open-folder.Long>letölthet egy fájlt, és megnyithat valamit a játék egyik mappájában.</RimScan.Rule.combo.download-open-folder.Long>
+  <RimScan.Rule.combo.decode-open.Long>kicsomagolhat egy rejtett fájlt, és meg is nyithatja.</RimScan.Rule.combo.decode-open.Long>
+  <RimScan.Rule.combo.steal.Long>a jelszólopó programok így működnek.</RimScan.Rule.combo.steal.Long>
+  <RimScan.Rule.combo.webhook.Long>elküldheti az adataidat egy olyan helyre, amelyet gyakran használnak lopott adatokhoz.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.download-replace.Long>letölthet kódot, és beleteheti más modokba.</RimScan.Rule.combo.download-replace.Long>
+  <RimScan.Rule.combo.hidden-replace.Long>rejtett kódot tehet más modokba.</RimScan.Rule.combo.hidden-replace.Long>
+  <RimScan.Rule.combo.hidden-code.Long>rejtett kódot futtathat.</RimScan.Rule.combo.hidden-code.Long>
+  <RimScan.Rule.combo.startup-file.Long>elérheti, hogy valami a számítógéppel együtt induljon.</RimScan.Rule.combo.startup-file.Long>
+  <RimScan.Rule.combo.startup-registry.Long>elérheti, hogy valami a Windowszal együtt induljon.</RimScan.Rule.combo.startup-registry.Long>
+  <RimScan.Rule.combo.startup-game.Long>elérheti, hogy valami még a játék előtt lefusson, ahol a RimScan nem tudja megállítani.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.worm.Long>módosíthat modokat, és közzéteheti őket a te fiókodból.</RimScan.Rule.combo.worm.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>elrejti, hogy a játék mely részeit használja.</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-load.Long>elrejti, mit csinál a saját maga által betöltött kóddal.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-net.Long>elrejti, mit csinál az internetről származó adatokkal.</RimScan.Rule.combo.reflection-net.Long>
+
+  <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
+  <RimScan.Note.bolphen.avatar>Elindíthat egy programot, amely MI segítségével portrékat készít. Csak azt indítja el, amelyet te adsz meg a beállításaiban, és csak akkor, amikor portrét kérsz.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.cameraplus>Megmutatja a szerzője többi modját, és ha rájuk kattintasz, fel is iratkoztathat rájuk. Ez a rész egy DLL, amely egy másik DLL-en belül van. A modkészítőknek szánva benne van a játék feltöltés gombjának egy másolata is. Hálózati hozzáférés csak a játék régi verzióihoz tartozó fájlokban van.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.hailuan.customquestframework>További DLL-eket tölt be a saját mappáiból, valamint más, hozzá készült modokból. A szerkesztőjében van egy MI-csevegő, amely csak az általad megadott szerverrel kommunikál. Nem találtunk olyan utat, amelyen a csevegőtől el lehetne jutni a betöltésig.</RimScan.Note.hailuan.customquestframework>
+  <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Megnyithatja a dnSpy nevű kódolvasó eszközt. Csak azt a programot indítja el, amelyet te adsz meg a beállításaiban, és csak akkor, ha rákattintasz.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Egy Lunar nevű közös keretrendszert használ, amely az összes aktív mod Lunar-mappájából tölt be DLL-eket, és a legújabbat választja. Emiatt egy másik mod hozhat magával olyan DLL-t, amelyet aztán ez a mod futtat.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.telefonmast.graphicssettings>A beállítóablaka további DLL-ekből áll, ezeket a saját Resources mappájából tölti be. A nevük bele van írva a kódba. Az olvashatatlan fájl a mod készítéséből maradt ott, és a játék sosem tölti be.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.brrainz.harmony>Az a programkönyvtár, amellyel a legtöbb mod módosítja a játékot. Betölt egy hozzá mellékelt második DLL-t, és a játék futtatókörnyezetének egy kódcserélő részét használja. Pontosan ez a feladata.</RimScan.Note.brrainz.harmony>
+  <RimScan.Note.unlimitedhugs.hugslib>Az engedélyeddel feltöltheti a játéknaplót a GitHubra, és megnyithatja a naplófájlt vagy egy mappát. Más modok programok indítására is használhatják. Nem találtunk olyan utat, amelyen a feltöltéstől el lehetne jutni a programindításig.</RimScan.Note.unlimitedhugs.hugslib>
+  <RimScan.Note.m00nl1ght.mappreview>A Lunar keretrendszert használja, amely az összes aktív mod Lunar-mappájából tölt be DLL-eket, és a legújabbat választja. Az engedélyeddel a játéknaplót is feltöltheti a GitHubra vagy a paste.gg oldalra. Nem találtunk olyan utat, amelyen a feltöltéstől el lehetne jutni a betöltésig.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.nova.mapsaver>A Newtonsoft.Json nevű JSON-könyvtárral érkezik, amely adatokat dekódol és reflexiót használ. Ennél a könyvtárnál ez normális, de ez a példány nem egyezik egyik általunk ismert hivatalos fájllal sem.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.vr.missilegirl>A saját bővítményeit DLL-ként tölti be. A játékmotor saját fájljainak másolatai is benne vannak, a találatok többsége ezekből adódik. Nem találtunk semmit, ami betöltené őket, de azt nem tudtuk bizonyítani, hogy ezek az eredeti fájlok.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.zetrith.prepatcher>A memóriában módosítja a játék és más modok kódját, majd a módosított változatot tölti be. Pontosan ez a feladata. Ha beillesztesz egy linket, modlistát is letölthet a rentry.co oldalról, és ezt csak listaként olvassa be.</RimScan.Note.zetrith.prepatcher>
+  <RimScan.Note.jikulopo.prepatcher>A memóriában módosítja a játék és más modok kódját, majd a módosított változatot tölti be. Pontosan ez a feladata. Ha beillesztesz egy linket, modlistát is letölthet a rentry.co oldalról, és ezt csak listaként olvassa be.</RimScan.Note.jikulopo.prepatcher>
+  <RimScan.Note.vortex.purepatcher>A memóriában módosítja a játék és más modok kódját. Pontosan ez a feladata.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.krkr.rocketman>A játék indulásakor a saját bővítményeit DLL-ként tölti be a Plugins mappájából.</RimScan.Note.krkr.rocketman>
+  <RimScan.Note.esvn.rpgdialog>Ha rákattintasz egy gombra, megnyitja a portrék és a hangok mappáit.</RimScan.Note.esvn.rpgdialog>
+  <RimScan.Note.ruyu.skillmaster>Más programkönyvtárak, például a NAudio és a Steamworks másolatai is járnak hozzá, ezek natív kódot használnak. Maga a mod nem használja őket. A NAudio itteni példánya nem egyezik egyik általunk ismert hivatalos fájllal sem.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.mlie.usethisinstead>Régi modokat cserél le újabbakra: a jóváhagyásod után módosítja a feliratkozásaidat és a modlistát. A cserék listáját letölti, ezért aki azt a listát kezeli, az dönti el, mit ajánl fel a mod.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.smashphil.vehicleframework>Van benne egy betöltő natív programkönyvtárakhoz, valamint egy animációszerkesztő, amelynek kellene egy ilyen. A modhoz nem jár natív könyvtár, és nem találtunk semmit, ami használná a betöltőt.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Egy Lunar nevű közös keretrendszert használ, amely az összes aktív mod Lunar-mappájából tölt be DLL-eket, és a legújabbat választja. Emiatt egy másik mod hozhat magával olyan DLL-t, amelyet aztán ez a mod futtat.</RimScan.Note.m00nl1ght.worldtechlevel>
+</LanguageData>

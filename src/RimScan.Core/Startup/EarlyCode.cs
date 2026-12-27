@@ -1,0 +1,21 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+
+namespace RimScan;
+
+/// <summary>
+/// A quick look if a mod could run code before the first Mod constructor. RimScan cannot show anything on the screen at that point, so it
+/// has no time to scan all mods. This only searches for the names of the attributes, which are always readable in a DLL that uses them.
+/// </summary>
+public static class EarlyCode
+{
+    private static readonly byte[][] names = new[] { "ValueInitializerAttribute", "InjectedFieldAttribute", "FreePatchAttribute", "FreePatchAllAttribute" }
+        .Select(Encoding.ASCII.GetBytes).ToArray();
+
+    /// <param name="mod">Folder of the mod.</param>
+    /// <param name="game">For example 1.7.</param>
+    public static bool MayBeIn(string mod, Version game) =>
+        LoadFolders.Of(mod, game).Assemblies(mod).Any(file => names.Any(name => File.ReadAllBytes(file).AsSpan().IndexOf(name) >= 0));
+}

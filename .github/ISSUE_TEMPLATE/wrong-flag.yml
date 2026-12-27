@@ -1,0 +1,35 @@
+name: Wrong flag
+description: A good mod is flagged, and the rule seems too strict.
+labels: ["wrong flag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A flag says what a mod can do, not that it is bad. Many flags are meant to be there, such as those of Harmony.
+        This form is for rules that are too strict, or for an explanation that is wrong.
+  - type: input
+    id: mod
+    attributes:
+      label: Mod
+      description: Name and link to its Workshop page.
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What RimScan says
+      description: Click on the mod in the window or on the settings page, then on "Show technical details". A picture is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is harmless
+      description: What does the mod use this for? Are you its author?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of RimScan
+      description: Or the date when you got it.

@@ -1,0 +1,29 @@
+<!-- Builds one .cs file of this folder into one DLL. The test project calls it once for each file. Nothing ever loads these DLLs. -->
+<Project>
+  <PropertyGroup>
+    <!-- Each DLL has its own folder for temporary files, so that they can be built at the same time. -->
+    <BaseIntermediateOutputPath>obj/$(Fixture)/</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+  <PropertyGroup>
+    <AssemblyName>$(Fixture)</AssemblyName>
+    <AssemblyName Condition="'$(Fixture)' == 'FakeGame'">Assembly-CSharp</AssemblyName>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>14</LangVersion>
+    <Nullable>disable</Nullable>
+    <!-- Module initializers are meant for programs, and one of the fixtures needs one. -->
+    <NoWarn>CA2255</NoWarn>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Fixture).cs" />
+    <EmbeddedResource Include="Hello.txt" LogicalName="hello.txt" Condition="'$(Fixture)' == 'Oddities'" />
+    <Reference Include="Assembly-CSharp" HintPath="$(OutputPath)Assembly-CSharp.dll" Private="false" Condition="'$(Fixture)' == 'Folders' Or '$(Fixture)' == 'Gallery'" />
+    <!-- The tests build this one last, when the other DLL is there. -->
+    <EmbeddedResource Include="$(OutputPath)Starter.dll" LogicalName="Inner.dll" Condition="'$(Fixture)' == 'Carrier'" />
+  </ItemGroup>
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+</Project>

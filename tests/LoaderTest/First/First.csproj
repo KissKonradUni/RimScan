@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>RimScanTestFirst</AssemblyName>
+    <RootNamespace>RimScanTest.First</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/*.cs" />
+    <ProjectReference Include="../HarmonyStandIn/HarmonyStandIn.csproj" Private="false" />
+    <ProjectReference Include="../../../src/RimScan.Core/RimScan.Core.csproj" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(GameDir)/UnityStubs.dll" Private="false" />
+    <Reference Include="Waylith" HintPath="$(GameDir)/Waylith.dll" Private="false" />
+    <Reference Include="RimWorldWaylith.PrepatcherCompat" HintPath="$(GameDir)/RimWorldWaylith.PrepatcherCompat.dll" Private="false" />
+  </ItemGroup>
+</Project>

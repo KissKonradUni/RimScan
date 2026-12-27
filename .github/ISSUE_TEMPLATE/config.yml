@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A way around RimScan, or a malicious mod
+    url: https://github.com/KissKonradUni/RimScan/security/advisories/new
+    about: Please report this privately, so that nobody can use it before it is fixed.

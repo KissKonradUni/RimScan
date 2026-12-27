@@ -62,8 +62,8 @@ More about this is in [DESIGN.md](DESIGN.md), Section 13.
 
 ## Installation
 
-Get it from the Steam Workshop (link follows), and put it at the **very top** of your mod list, above
-Harmony and Core. No other mod is needed.
+Get it from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864542313), and
+put it at the **very top** of your mod list, above Harmony and Core. No other mod is needed.
 
 If the game closes at the start, the reason is in `Config/RimScan/stopped.txt`. With the environment
 variable `RIMSCAN_SKIP=1`, RimScan does nothing.

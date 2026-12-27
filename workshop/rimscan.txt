@@ -1,15 +1,15 @@
-[img]https://i.imgur.com/notice.png[/img]
-[img]https://i.imgur.com/header.png[/img]
+[img]https://i.imgur.com/EWzLORY.png[/img]
+[img]https://i.imgur.com/FLrNcVs.png[/img]
 
 A mod can do anything that you can do on your computer. RimScan checks the program files of your other mods before they start. If one of them can do something unusual, the game waits and asks you what to do.
 
 It tries to protect you from mods that are plainly malicious. It is not an antivirus, and it cannot prove that a mod is safe.
 
-[img]https://i.imgur.com/window.png[/img]
+[img]https://i.imgur.com/fo7QSxb.png[/img]
 
-[img]https://i.imgur.com/how.png[/img]
+[img]https://i.imgur.com/vNQDUaI.png[/img]
 
-[img]https://i.imgur.com/good_mods.png[/img]
+[img]https://i.imgur.com/z2QxIn5.png[/img]
 
 A flag means "this mod can do that", not "this mod is bad". It is the result of comparing code with patterns, and says nothing about the author. Many of the mods that get flagged are the best ones, because they do things that nobody else does.
 

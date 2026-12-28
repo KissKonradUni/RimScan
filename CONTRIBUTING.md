@@ -32,6 +32,10 @@ opened. That person is you: I should not be the first human who reads it.
 Is the double standard fair, as Claude wrote most of this code? The point is not who typed it. Someone has
 to know what is in it and answer for it. For the existing code, that is me. For yours, it is you.
 
+**Raise `rulesetVersion` in `rules/rules.json`** with every change of the rules, or players keep the old results
+for mods that did not change. A test reminds you. It cannot see changes of the scanner itself, so please think of
+it there as well: if the same mod can get another result, it needs a new version.
+
 ## Rules that do not change
 
 - A scanned file is never loaded or run, not in tests either.

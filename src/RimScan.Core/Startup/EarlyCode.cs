@@ -8,10 +8,11 @@ namespace RimScan;
 /// <summary>
 /// A quick look if a mod could run code before the first Mod constructor. RimScan cannot show anything on the screen at that point, so it
 /// has no time to scan all mods. This only searches for the names of the attributes, which are always readable in a DLL that uses them.
+/// A field without a first value counts as well, as a mod can put an attribute of its own on it.
 /// </summary>
 public static class EarlyCode
 {
-    private static readonly byte[][] names = new[] { "ValueInitializerAttribute", "InjectedFieldAttribute", "FreePatchAttribute", "FreePatchAllAttribute" }
+    private static readonly byte[][] names = new[] { "PrepatcherFieldAttribute", "ValueInitializerAttribute", "InjectedFieldAttribute", "FreePatchAttribute", "FreePatchAllAttribute" }
         .Select(Encoding.ASCII.GetBytes).ToArray();
 
     /// <param name="mod">Folder of the mod.</param>

@@ -40,6 +40,8 @@ internal static class Startup
     /// </summary>
     public static void CheckEarlyMods() => Guard(() =>
     {
+        if (rules != null)
+            return; // Any code can create the attribute again.
         var watch = Stopwatch.StartNew();
         Prepare();
         List<ModContentPack> early = OtherMods().Where(mod => EarlyCode.MayBeIn(mod.RootDir, game)).ToList();

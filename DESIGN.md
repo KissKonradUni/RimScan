@@ -286,33 +286,39 @@ rimscan order <ModsConfig.xml>
 
 ## 10. How the game loads mods
 
-Tested on RimWorld 1.7.5041 for Linux with `tests/LoaderTest`, on 2026-12-27. Not tested on Windows or macOS.
+Tested on RimWorld 1.7.5041 for Linux with `tests/LoaderTest`, on 2026-12-28. Not tested on Windows or on a real Mac, only with the garbage collector limit of macOS (see below).
 
 | Question | Answer |
 |---|---|
 | Do `Mod` constructors run in mod-list order? | Yes. |
-| Does the game create attributes of mods earlier? | No. None of them was created before the constructors were done. |
-| Can other mod code run before the first constructor? | **Yes**, in two ways: the first values of Prepatcher fields (`[ValueInitializer]`), and after that `[FreePatch]` methods. Both go in mod-list order. A module initializer runs right before the first other code of its DLL. |
-| Can a window be shown while loading is on hold? | Yes, from the `Mod` constructor. Mods are loaded on a thread of their own, and the main thread goes on drawing. No, from a first value: the game holds a lock there that the main thread needs, so it freezes. |
+| Does the game create attributes of mods earlier? | Only those that describe a Prepatcher field, and it does this **before anything else**. They can be classes of the mod itself, so their constructors are code of the mod. Other attributes are not created before the constructors are done. |
+| Can other mod code run before the first constructor? | **Yes**, in three ways, one after the other: the attributes of Prepatcher fields, the first values of these fields (`[ValueInitializer]`), and `[FreePatch]` methods. Each goes in mod-list order. A module initializer runs right before the first other code of its DLL. |
+| Can a window be shown while loading is on hold? | Yes, from the `Mod` constructor. Mods are loaded on a thread of their own, and the main thread goes on drawing. No, from any of the earlier ways: the game holds a lock there that the main thread needs, so it freezes. |
 | Is `System.Reflection.Metadata` in the game's runtime? | Yes, version 10. The scanner runs in the game. |
 
 ```text
-1.63s  First   first value of a Prepatcher field     thread 39
-1.66s  First   scan: 147 facts in 30 ms              thread 39
-1.66s  Second  first value of a Prepatcher field     thread 39
+1.54s  First   attribute of a Prepatcher field       thread 39
+1.58s  First   scan: 155 facts in 32 ms              thread 39
+1.59s  Second  attribute of a Prepatcher field       thread 39
+1.65s  First   first value of a Prepatcher field     thread 39
+1.65s  Second  first value of a Prepatcher field     thread 39
 1.79s  Second  free patch                            thread 39
-2.42s  First   Mod constructor                       thread 39
-2.42s  First   holds loading                         thread 39
-6.43s  First   held: the game drew 487 frames, the window 982 times on thread 1
-6.56s  Second  Mod constructor                       thread 39
+2.41s  First   Mod constructor                       thread 39
+2.41s  First   holds loading                         thread 39
+6.45s  First   held: the game drew 497 frames, the window 992 times on thread 1
+6.58s  Second  Mod constructor                       thread 39
 ```
+
+**macOS** has one more limit. .NET builds its garbage collector without regions there, and the game then cannot add a field to a class that already has objects. The fields of all mods are added together, so one that fails takes all others with it. The first version of RimScan had such a field, on `ModContentPack`: its first step never ran on macOS, and the fields of other mods, such as Vanilla Expanded Framework, stopped working. So RimScan only has a field on a class of its own that never has an object.
+
+This can be tested on Linux. The game comes with a garbage collector that has the same limit, and `DOTNET_GCName=libclrgc.so` turns it on, for `tools/mod.sh test` as well. `tests/LoaderTest/run.sh like-macos` does it by itself.
 
 **The hook has two steps:**
 
-1. **The first value of a Prepatcher field**, before any code of the mods below. The game cannot draw here, so this has to be fast. RimScan looks for the names of the attributes that make code run early, and only scans the mods that have one. If such a mod is flagged, the game is ended at once, before that code runs, and starts again without it.
+1. **The attribute of a Prepatcher field**, before any code of the mods below. RimScan has a class of its own for it, and starts in the constructor. The game cannot draw here, so this has to be fast. RimScan looks for the names of the attributes that make code run early, and only scans the mods that have one. If such a mod is flagged, the game is ended at once, before that code runs, and starts again without it.
 2. **The `Mod` constructor.** For all other mods, nothing has run yet. RimScan holds loading, scans them with a progress bar on the screen, and shows the window if it has to.
 
-Searching for the names took 0.24 s for the 328 DLLs in the 1.7 folders of 525 mods, and found 4 mods.
+Searching for the names took 0.29 s for 532 mods, and found 7 mods. Scanning these takes up to 3 s once, most of it for Vanilla Expanded Framework, and only again after an update.
 
 **Rules from the test:**
 

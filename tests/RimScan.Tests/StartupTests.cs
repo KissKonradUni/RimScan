@@ -20,8 +20,9 @@ internal static class StartupTests
         State();
         Lists();
         Languages();
-        Test("code that runs early is noticed", () => MayBeEarly("EarlyBird") && !MayBeEarly("Starter"));
+        Test("code that runs early is noticed", () => MayBeEarly("EarlyBird") && MayBeEarly("EarlyAttribute") && !MayBeEarly("Starter"));
         Test("and found by the scanner", () => AssemblyReader.Read(Fixtures.Dll("EarlyBird")).Has(FactKind.Early, Early.FieldValue, "Fields::Added"));
+        Test("an attribute of its own on an added field, too", () => AssemblyReader.Read(Fixtures.Dll("EarlyAttribute")).Has(FactKind.Early, Early.FieldValue, "SneakyAttribute::.ctor"));
         Test("an early DLL for an old version of the game does not matter", () =>
         {
             using FakeMod mod = new FakeMod().WithDll("1.7/Assemblies/A.dll", "Plain").WithDll("1.5/Assemblies/B.dll", "EarlyBird");

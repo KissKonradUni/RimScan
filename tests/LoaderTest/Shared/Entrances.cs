@@ -15,11 +15,33 @@ internal sealed class LoudAttribute : Attribute
     public LoudAttribute(string where) => Journal.Write("attribute " + where);
 }
 
+/// <summary>The game creates this one itself, before it adds any field. RimScan starts here.</summary>
+internal sealed class EarliestAttribute : Prepatcher.DefaultValueAttribute
+{
+    private static bool wasHere;
+
+    public EarliestAttribute() : base(null)
+    {
+        // A stack trace can create it once more.
+        if (wasHere)
+            return;
+        wasHere = true;
+        Journal.Write("attribute of a Prepatcher field");
+        Reached.Attribute();
+    }
+}
+
+internal sealed class NeverCreated { }
+
 /// <summary>All ways into a mod that are known to run before or with the first Mod constructor.</summary>
 internal static class Entrances
 {
     [ModuleInitializer]
     internal static void Module() => Journal.Write("module initializer");
+
+    [PrepatcherField]
+    [Earliest]
+    public static extern ref bool Unused(this NeverCreated nothing);
 
     /// <summary>A field that Prepatcher adds to a class of the game. There are objects of this class already, and each gets its first value from Value.</summary>
     [PrepatcherField]
@@ -35,7 +57,6 @@ internal static class Entrances
         {
             hasValue = true;
             Journal.Write("first value of a Prepatcher field");
-            Reached.FirstValue();
         }
         return 1;
     }

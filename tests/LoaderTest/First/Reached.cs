@@ -16,7 +16,7 @@ internal static class Reached
     /// Before any code of the mods below. The game holds a lock here that its main thread needs for each frame, so a window would never
     /// be drawn, and the game would freeze. All that can be done is to scan, and to end the game.
     /// </summary>
-    public static void FirstValue()
+    public static void Attribute()
     {
         if (Journal.Mode == "")
             return;

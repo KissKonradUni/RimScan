@@ -40,7 +40,7 @@ public static class Early
     /// <summary>A Prepatcher patch. RimWorld 1.7 runs these itself, before the first Mod constructor.</summary>
     public const string FreePatch = "free-patch";
 
-    /// <summary>Gives a field that Prepatcher or the game adds to a class its first value. This is the earliest of all.</summary>
+    /// <summary>Gives a field that Prepatcher or the game adds to a class its first value, or describes it with an attribute of its own. This is the earliest of all.</summary>
     public const string FieldValue = "field-value";
 
     public static readonly IReadOnlyList<string> All = new[] { ModuleInitializer, StaticConstructor, AttributeConstructor, FreePatch, FieldValue };

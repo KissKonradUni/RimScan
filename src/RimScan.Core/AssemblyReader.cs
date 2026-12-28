@@ -226,7 +226,7 @@ public sealed class AssemblyReader
     private void ReadEarlyMethods(TypeDefinitionHandle handle)
     {
         TypeDefinition type = metadata.GetTypeDefinition(handle);
-        bool isAttribute = IsAttribute(type);
+        bool isAttribute = Inherits(type, parent => parent == "System.Attribute" || parent.StartsWith("Prepatcher.", StringComparison.Ordinal));
         foreach (MethodDefinitionHandle method in type.GetMethods())
         {
             string name = names.Text(metadata.GetMethodDefinition(method).Name);
@@ -234,16 +234,21 @@ public sealed class AssemblyReader
                 // The one of <Module> is what the compiler makes from [ModuleInitializer].
                 Add(FactKind.Early, names.Type(handle) == "<Module>" ? Early.ModuleInitializer : Early.StaticConstructor, names.Method(method));
             else if (name == ".ctor" && isAttribute)
+            {
                 Add(FactKind.Early, Early.AttributeConstructor, names.Method(method));
+                // The game creates these before it adds any field, so this is even earlier than a first value.
+                if (Inherits(type, parent => parent.StartsWith("Prepatcher.", StringComparison.Ordinal)))
+                    Add(FactKind.Early, Early.FieldValue, names.Method(method));
+            }
         }
     }
 
-    private bool IsAttribute(TypeDefinition type)
+    private bool Inherits(TypeDefinition type, Func<string, bool> isParent)
     {
         // The limit is for types that inherit from each other in a circle.
         for (int i = 0; i < 20 && !type.BaseType.IsNil; i++)
         {
-            if (names.Type(type.BaseType) == "System.Attribute")
+            if (isParent(names.Type(type.BaseType)))
                 return true;
             if (type.BaseType.Kind != HandleKind.TypeDefinition)
                 return false;

@@ -37,6 +37,7 @@ done
 trap 'rm -rf -- "$first" "$second"' EXIT
 
 install_mod() { # folder, project, package ID, more for dotnet build
+    rm -f -- "$out/build/$2/RimScanTest$2.dll" # So that a failed build is not hidden by an old one.
     dotnet build "$here/$2" -c Release -v quiet --nologo -p:GameDir="$game" -p:OutputPath="$out/build/$2/" "${@:4}" | grep -E ' (error|warning) ' || true
     mkdir -p "$1/About" "$1/Assemblies"
     cp "$out/build/$2/RimScanTest$2.dll" "$1/Assemblies/"
@@ -87,6 +88,10 @@ run first-on-top    hold rimscan.test.first brrainz.harmony ludeon.rimworld rims
 run quits           quit rimscan.test.first brrainz.harmony ludeon.rimworld rimscan.test.second
 run stops-early     stop rimscan.test.first brrainz.harmony ludeon.rimworld rimscan.test.second
 run first-is-last   none brrainz.harmony ludeon.rimworld rimscan.test.second rimscan.test.first
+# This garbage collector comes with the game, and has the same limit as the one on macOS: no fields on objects that exist already.
+export DOTNET_GCName=libclrgc.so
+run like-macos      hold rimscan.test.first brrainz.harmony ludeon.rimworld rimscan.test.second
+unset DOTNET_GCName
 # A free patch cannot be loaded without Harmony, so this one has none.
 install_mod "$second" Second rimscan.test.second -p:FreePatch=false
 run without-harmony hold rimscan.test.first ludeon.rimworld rimscan.test.second

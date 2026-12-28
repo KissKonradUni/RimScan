@@ -59,7 +59,9 @@ RimScan never goes online: no telemetry, no downloads, no accounts.
 - Mods above RimScan in the list can start before they are checked.
 - A path or a name that is put together in a complicated way can stay hidden.
 - It cannot undo what a mod did before RimScan was there.
-- Tested on Linux only. Reports from Windows and macOS are very welcome.
+- Tested on Linux only. Reports from Windows are very welcome.
+- **Do not use it on macOS yet.** It breaks other mods there, such as Vanilla Expanded Framework, and mods that
+  start very early can run before they are checked. A fix is on the way.
 
 More about this is in [DESIGN.md](DESIGN.md), Section 13.
 

@@ -9,11 +9,11 @@ namespace RimScan;
 
 /// <summary>
 /// Asks what should happen to the mods that can do something unusual. Loading waits until everything is decided. At first it only shows what
-/// needs a decision, with one reason and two buttons for each mod. "Show details" adds everything else, and RimScan remembers that choice.
+/// needs a decision, with one reason for each mod. "Show details" adds everything else, and RimScan remembers that choice.
 /// </summary>
 internal sealed class WarningWindow : MonoBehaviour
 {
-    private const float SimpleWidth = 760f, DetailedWidth = 1100f, FooterHeight = 64f, RowHeight = 46f, FoldHeight = 40f, Space = 18f, Indent = 48f, NameWidth = 250f;
+    private const float MaxWidth = 1100f, FooterHeight = 64f, RowHeight = 46f, FoldHeight = 40f, Space = 18f, Indent = 48f, NameWidth = 250f;
 
     private readonly ManualResetEventSlim answered = new();
     private List<Decision> decisions = new();
@@ -47,14 +47,12 @@ internal sealed class WarningWindow : MonoBehaviour
         if (answered.IsSet)
             return;
         Draw.Begin();
-        float width = Mathf.Min(IsSimple ? SimpleWidth : DetailedWidth, Verse.UI.screenWidth - 40f);
-        float header = HeaderHeight(width - 2f), content = ListHeight(width - 2f - Draw.ScrollBar), note = NoteHeight(width - 2f);
-        float height = Mathf.Min(header + content + note + FooterHeight, Verse.UI.screenHeight - 60f);
+        float width = Mathf.Min(MaxWidth, Verse.UI.screenWidth - 40f);
+        float header = HeaderHeight(width - 2f), content = ListHeight(width - 2f - Draw.ScrollBar);
+        float height = Mathf.Min(header + content + FooterHeight, Verse.UI.screenHeight - 60f);
         Rect window = Draw.Window(width, height);
         Header(new Rect(window.x + 1f, window.y + 1f, width - 2f, header - 1f));
-        List(new Rect(window.x + 1f, window.y + header, width - 2f, height - header - note - FooterHeight), content);
-        if (note > 0f)
-            Draw.Label(new Rect(window.x + Space, window.yMax - FooterHeight - note + 8f, width - 2f * Space, note - 8f), Note(), Draw.InkSoft, TextAnchor.UpperLeft);
+        List(new Rect(window.x + 1f, window.y + header, width - 2f, height - header - FooterHeight), content);
         Footer(new Rect(window.x + 1f, window.yMax - FooterHeight, width - 2f, FooterHeight - 1f));
 #if SELFTEST
         TestPilot.Fly(this);
@@ -159,29 +157,21 @@ internal sealed class WarningWindow : MonoBehaviour
         return y;
     }
 
-    /// <summary>"Allow this time" is only for those who want to see everything, and where it was chosen already.</summary>
-    private static List<(Choice Choice, string Text)> Choices(Decision decision, bool isSimple)
-    {
-        var choices = new List<(Choice, string)> { (Choice.TurnOff, Texts["Warning.TurnOff"]), (Choice.AllowOnce, Texts["Warning.AllowOnce"]), (Choice.Allow, Texts["Warning.Allow"]) };
-        if (isSimple && decision.Choice != Choice.AllowOnce)
-            choices.RemoveAt(1);
-        return choices;
-    }
+    /// <summary>The same three for each mod and in both views.</summary>
+    private static readonly (Choice Choice, string Text)[] choices = { (Choice.TurnOff, "Warning.TurnOff"), (Choice.AllowOnce, "Warning.AllowOnce"), (Choice.Allow, "Warning.Allow") };
 
-    private static float ButtonWidth(string text, bool isSimple) => Draw.WidthOf(text) + (isSimple ? 32f : 24f);
+    private static float ButtonsWidth => choices.Sum(c => Draw.WidthOf(Texts[c.Text]) + 24f) + 6f;
 
-    /// <returns>Where the first button starts.</returns>
-    private static float Buttons(Rect row, Decision decision, bool isSimple)
+    private static void Buttons(Rect row, Decision decision)
     {
-        float x = row.xMax - (isSimple ? 12f : 6f), height = isSimple ? 34f : 32f;
-        foreach ((Choice choice, string text) in Enumerable.Reverse(Choices(decision, isSimple)))
+        float x = row.xMax - ButtonsWidth;
+        foreach ((Choice choice, string text) in choices)
         {
-            float wide = ButtonWidth(text, isSimple);
-            x -= wide;
-            if (Draw.Option(new Rect(x, row.center.y - height / 2f, wide + 1f, height), text, decision.Choice == choice))
+            float wide = Draw.WidthOf(Texts[text]) + 24f;
+            if (Draw.Option(new Rect(x, row.center.y - 16f, wide + 1f, 32f), Texts[text], decision.Choice == choice))
                 decision.Choice = choice;
+            x += wide;
         }
-        return x;
     }
 
     /// <summary>One sentence about why the player is asked, and its colour.</summary>
@@ -203,14 +193,14 @@ internal sealed class WarningWindow : MonoBehaviour
         return (decision.Explanation.Review == null ? Draw.Join(reason, Texts["Simple.NotLookedAt"]) : reason, Draw.InkSoft);
     }
 
-    private static float TextWidth(Decision decision, float width) => width - Indent - 24f - Choices(decision, isSimple: true).Sum(c => ButtonWidth(c.Text, isSimple: true));
+    private static float TextWidth(float width) => width - Indent - 12f - ButtonsWidth;
 
-    private static float SimpleHeight(Decision decision, float width) => Mathf.Max(60f, 12f + 24f + Draw.HeightOf(Reason(decision).Text, TextWidth(decision, width)) + 12f);
+    private static float SimpleHeight(Decision decision, float width) => Mathf.Max(60f, 12f + 24f + Draw.HeightOf(Reason(decision).Text, TextWidth(width)) + 12f);
 
     private void SimpleRow(Rect row, Decision decision)
     {
-        Buttons(row, decision, isSimple: true);
-        float textWidth = TextWidth(decision, row.width);
+        Buttons(row, decision);
+        float textWidth = TextWidth(row.width);
         var line = new Rect(row.x, row.y, Indent + textWidth, row.height - 1f);
         if (Draw.IsOver(line))
             Draw.Fill(line, new Color(1f, 1f, 1f, 0.05f));
@@ -239,14 +229,14 @@ internal sealed class WarningWindow : MonoBehaviour
 
     private void Row(Rect row, Decision decision)
     {
-        float x = Buttons(row, decision, isSimple: false), nameWidth = IsSimple ? 170f : NameWidth;
-        var line = new Rect(row.x, row.y, x - row.x - 12f, row.height - 1f);
+        Buttons(row, decision);
+        var line = new Rect(row.x, row.y, row.width - ButtonsWidth - 12f, row.height - 1f);
         if (Draw.IsOver(line))
             Draw.Fill(line, new Color(1f, 1f, 1f, 0.05f));
         float size = decision.IsKnownDanger ? 22f : 18f;
         Draw.Picture(new Rect(line.x + 25f - size / 2f, line.center.y - size / 2f, size, size), decision.Picture);
-        Draw.Label(new Rect(line.x + Indent, line.y, nameWidth - 12f, line.height), Draw.Cut(Draw.Plain(decision.Name), nameWidth - 12f), Draw.Ink);
-        var rest = new Rect(line.x + Indent + nameWidth, line.y, line.width - Indent - nameWidth, line.height);
+        Draw.Label(new Rect(line.x + Indent, line.y, NameWidth - 12f, line.height), Draw.Cut(Draw.Plain(decision.Name), NameWidth - 12f), Draw.Ink);
+        var rest = new Rect(line.x + Indent + NameWidth, line.y, line.width - Indent - NameWidth, line.height);
         (string? mark, Color color) = decision.Added.Any() ? ("Settings.Gained", Draw.Yellow) : decision.IsKnownDanger ? ("Settings.KnownDanger", Draw.Blue) : decision.IsChecked ? ("Settings.Checked", Draw.Blue) : (null, Draw.Ink);
         if (mark != null)
         {
@@ -261,7 +251,9 @@ internal sealed class WarningWindow : MonoBehaviour
     private void Toggle(Decision decision)
     {
         open = open == decision ? null : decision;
-        details = open == null ? null : new ModDetails(open, amongOthers: decisions.Any(d => !d.Question.IsNewMod));
+        // In the simple view, the reason is right above the details already.
+        string shown = open is { IsSettled: false } && IsSimple ? Reason(open).Text : "";
+        details = open == null ? null : new ModDetails(open, amongOthers: decisions.Any(d => !d.Question.IsNewMod), shown);
     }
 
     // ---- The buttons ----
@@ -272,9 +264,6 @@ internal sealed class WarningWindow : MonoBehaviour
     private bool BringsBack => decisions.Any(d => d.Choice is Choice.Allow or Choice.AllowOnce && d.IsHeldBack);
 
     private string Note() => TurnsOff || BringsBack ? Texts["Warning.Backup", Startup.BackupFolder] : Texts["Warning.AllowStays"];
-
-    /// <summary>In the simple window, there is no place for it between the buttons.</summary>
-    private float NoteHeight(float width) => IsSimple && (TurnsOff || BringsBack) ? Draw.HeightOf(Note(), width - 2f * Space) + 16f : 0f;
 
     private void Footer(Rect rect)
     {
@@ -293,17 +282,19 @@ internal sealed class WarningWindow : MonoBehaviour
             MainThread.EndGame(); // The loading thread waits for an answer until the end, so nothing is changed and no mod starts.
         if (Draw.Link(viewLink, view))
             SwitchView();
-        if (!IsSimple)
+        float free = nextButton.x - 12f;
+        // Only with something to do. It never includes critical mods, and checked ones are allowed already.
+        List<Decision> lowRisk = Needed.Where(d => !d.IsDangerous).ToList();
+        if (lowRisk.Count > 1)
         {
-            List<Decision> lowRisk = decisions.Where(d => d.Choice == Choice.None && !d.IsDangerous).ToList();
             string allow = Texts["Warning.AllowLowRisk"];
             float allowWidth = Draw.WidthOf(allow) + 32f;
-            var allowButton = new Rect(nextButton.x - 12f - allowWidth, line.y, allowWidth, line.height);
-            Draw.Label(new Rect(viewLink.xMax + 16f, rect.y + 2f, allowButton.x - viewLink.xMax - 28f, rect.height - 4f), Note(), Draw.InkSoft);
-            if (Draw.Button(allowButton, allow, enabled: lowRisk.Count > 0))
-                foreach (Decision decision in lowRisk)
+            if (Draw.Button(new Rect(free - allowWidth, line.y, allowWidth, line.height), allow, enabled: lowRisk.Any(d => d.Choice == Choice.None)))
+                foreach (Decision decision in lowRisk.Where(d => d.Choice == Choice.None))
                     decision.Choice = Choice.Allow;
+            free -= allowWidth + 12f;
         }
+        Draw.Label(new Rect(viewLink.xMax + 16f, rect.y + 2f, free - viewLink.xMax - 20f, rect.height - 4f), Note(), Draw.InkSoft);
         if (Draw.Button(nextButton, next, main: true, enabled: isDone))
         {
             answered.Set();

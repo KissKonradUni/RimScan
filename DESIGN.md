@@ -219,7 +219,7 @@ Combinations are evaluated over all files of one mod that count, not per DLL. Ot
 
 ### 9.1 Dialog
 
-At first, the window only shows what needs a decision: the name of the mod, one reason, and the buttons "Turn off" and "Allow". Checked mods (Section 9.3) are one line that can be unfolded. "Show details" shows all flagged mods with everything that they can do, and "Allow this time". RimScan remembers this choice, and never asks which of the two the player wants, as that would be one more question before the game starts.
+At first, the window only shows what needs a decision: the name of the mod, one reason, and the buttons. Checked mods (Section 9.3) are one line that can be unfolded. "Show details" shows all flagged mods with everything that they can do. Buttons and width are the same in both. RimScan remembers this choice, and never asks which of the two the player wants, as that would be one more question before the game starts.
 
 In both, a click on a mod opens its details: full sentences, our comment, the comment of the author, and the technical evidence behind another button. Critical mods come first, and checked ones last.
 

@@ -22,22 +22,27 @@ internal sealed class ModDetails
     private static Texts Texts => Startup.Texts;
 
     /// <param name="amongOthers">There are also mods that the player knows already, so it is worth telling that this one is new.</param>
-    public ModDetails(Decision mod, bool amongOthers)
+    /// <param name="shown">A text that the player sees right above, so it is not repeated.</param>
+    public ModDetails(Decision mod, bool amongOthers, string shown = "")
     {
-        lines = Describe(mod, amongOthers).ToList();
+        lines = Describe(mod, amongOthers, shown != "").Where(line => line.IsBullet || line.Text != shown).ToList();
         technical = mod.Question.Report.Findings.Where(f => mod.Description.All.Contains(f.Id) || mod.Description.All.Any() == false)
             .SelectMany(f => f.Evidence.Take(MaxPlaces).Select(e => Draw.Plain($"{f.Id}: {e.File}: {e.Fact.Where} | {e.Fact.Target}{(e.Fact.Value == null ? "" : $" \"{e.Fact.Value}\"")}"))).ToList();
     }
 
     public void ShowTechnical() => showTechnical = true;
 
-    private static IEnumerable<Line> Describe(Decision mod, bool amongOthers)
+    private static IEnumerable<Line> Describe(Decision mod, bool amongOthers, bool hasReason)
     {
         Description description = mod.Description;
         if (mod.IsChecked)
             yield return new Line(mod.Explanation.IsSameVersion ? Texts["Details.Checked"] : Texts["Details.CheckedBefore", mod.Explanation.Review!.Date], Draw.Blue);
         else if (mod.IsKnownDanger)
-            yield return new Line(Texts["Details.KnownDanger"], Draw.Blue);
+        {
+            // The reason in the simple view is the same in fewer words.
+            if (!hasReason)
+                yield return new Line(Texts["Details.KnownDanger"], Draw.Blue);
+        }
         else if (mod.Question.Report.Tier >= Tier.Suspicious)
             yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
         else
@@ -81,7 +86,7 @@ internal sealed class ModDetails
         List<string> gained = mod.Explanation.Gained.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"]).ToList();
         if (gained.Count > 0)
             yield return new Line(Texts["Details.Gained", review.Date, string.Join(" · ", gained)], Draw.Yellow);
-        else if (!mod.IsChecked)
+        else if (!mod.Explanation.IsLookedAt || (mod.IsKnownDanger && !mod.Explanation.IsSameVersion))
             comment = Draw.Join(mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date], comment);
         yield return new Line(comment, mod.Explanation.IsLookedAt ? Draw.Ink : Draw.InkSoft);
     }

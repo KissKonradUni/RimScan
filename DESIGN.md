@@ -329,7 +329,8 @@ Searching for the names took 0.29 s for 532 mods, and found 7 mods. Scanning the
 **Rules from the test:**
 
 - RimScan must not have a `[FreePatch]`. Without Harmony, the game cannot load it, and then **resets the mod list of the player**.
-- End the game with `Root.Shutdown()` on the main thread. `Environment.Exit` on the loading thread crashed it.
+- End the game on the main thread. `Environment.Exit` on the loading thread crashed it.
+- Do not call `Root.Shutdown()` directly while the game is loading. It frees the memory of the native libraries, but the threads called `AssetPrefetch` still load sounds with it. That is a race condition of the game, and it crashed in 3 of 13 tries (`call` through a freed table of functions in `libwaylithaudio.so`). `MainThread.EndGame()` empties their queue first and waits until they are done.
 - In the window, do not use `Widgets.ButtonText`, `Mouse.IsOver`, translations or anything from a `DefOf`. They need things that are not loaded yet. `Widgets.Label`, the window background and `GUI` work.
 
 **A mod that starts too early** is held back: RimScan takes it out of the list, after a backup, and starts the game again. The rest of the list stays. After that, the mod is one more line in the normal window:

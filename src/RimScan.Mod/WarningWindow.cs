@@ -141,7 +141,7 @@ internal sealed class WarningWindow : MonoBehaviour
         var allowButton = new Rect(nextButton.x - 12f - allowWidth, line.y, allowWidth, line.height);
 
         if (Draw.Button(closeButton, close))
-            Root.Shutdown(); // The loading thread waits for an answer until the end, so nothing is changed and no mod starts.
+            MainThread.EndGame(); // The loading thread waits for an answer until the end, so nothing is changed and no mod starts.
         var note = new Rect(closeButton.xMax + 12f, rect.y + 2f, allowButton.x - closeButton.xMax - 24f, rect.height - 4f);
         Draw.Label(note, isOff || isBack ? Texts["Warning.Backup", Startup.BackupFolder] : Texts["Warning.AllowStays"], Draw.InkSoft);
         if (Draw.Button(allowButton, allow, enabled: lowRisk.Count > 0))
@@ -170,7 +170,7 @@ internal sealed class WarningWindow : MonoBehaviour
         else if (step == "go")
             answered.Set();
         else if (step == "close")
-            Root.Shutdown();
+            MainThread.EndGame();
     }
 #endif
 }

@@ -4,6 +4,8 @@
 #   build              builds the mod into src/RimScan.Mod/Assemblies
 #   install            builds it, and copies it into the game's Mods folder. Turn it on in the game, as the first mod.
 #   uninstall          deletes it from there again
+#   publish NOTE       updates the mod on the Steam Workshop, with this change note. Only what is on GitHub already, and only after you
+#                      typed yes. Needs steamcmd, logged in once with: steamcmd +login NAME +quit. Set STEAM_NAME once and it is remembered.
 #   test NAME STEPS [LANGUAGE] -- MOD...
 #                      starts the game with RimScan and these mods, with a save folder of its own (.dev/NAME). A test build presses the
 #                      buttons: a number opens that mod, "technical", "allow", "off", "once", "go", "close", and "shot:NAME" takes a picture.
@@ -38,6 +40,52 @@ copy_to() {
     mkdir -p "$1/Rules"
     cp -r -- "$source/About" "$source/Assemblies" "$source/Languages" "$source/Textures" "$1/"
     cp -- "$root/rules/rules.json" "$root/rules/notes.json" "$1/Rules/"
+}
+
+refuse() {
+    echo "Not published: $1" >&2
+    exit 2
+}
+
+publish() {
+    local note="${1:-}" folder="$root/.dev/publish" name_file="$root/.dev/steam-name" name="${STEAM_NAME:-}" id commit answer
+    [[ $# -eq 1 && -n "${note//[[:space:]]/}" ]] || refuse "it needs one change note, in quotes."
+    [[ "$note" != *[\"\\]* ]] || refuse "the change note cannot have \" or \\ in it."
+    # A person has to answer the question at the end. Text from another program does not count.
+    [[ -t 0 ]] || refuse "run this in a terminal, as it asks you before it uploads."
+    command -v steamcmd > /dev/null || refuse "steamcmd is not installed."
+    if [[ -z "$name" && -f "$name_file" ]]; then
+        name="$(< "$name_file")"
+    fi
+    [[ -n "$name" ]] || refuse "run this once with STEAM_NAME=your_login_name in front."
+
+    # Players get exactly what everyone can read on GitHub.
+    [[ -z "$(git -C "$root" status --porcelain)" ]] || refuse "there are changes that are not committed. Commit and push them first."
+    git -C "$root" fetch --quiet origin master || refuse "GitHub cannot be reached."
+    commit="$(git -C "$root" rev-parse HEAD)"
+    [[ "$commit" == "$(git -C "$root" rev-parse FETCH_HEAD)" ]] || refuse "this is not the newest commit of master on GitHub. Push or pull first."
+
+    build
+    copy_to "$folder/RimScan"
+    id="$(tr -d '[:space:]' < "$folder/RimScan/About/PublishedFileId.txt")"
+    [[ "$id" =~ ^[0-9]+$ ]] || refuse "About/PublishedFileId.txt has no Workshop number."
+    echo "$name" > "$name_file"
+    # What is left out here, such as the title, the description and the pictures, stays as it is.
+    printf '"workshopitem"\n{\n\t"appid" "294100"\n\t"publishedfileid" "%s"\n\t"contentfolder" "%s"\n\t"changenote" "%s"\n}\n' \
+        "$id" "$folder/RimScan" "$note" > "$folder/item.vdf"
+
+    echo
+    (cd "$folder/RimScan" && find . -type f -printf '%9s  %P\n' | sort -k2)
+    echo
+    echo "Commit:      $(git -C "$root" log -1 --format='%h %s')"
+    echo "Workshop:    https://steamcommunity.com/sharedfiles/filedetails/?id=$id"
+    echo "Change note: $note"
+    echo
+    read -r -p "Upload this for all players? Type yes: " answer
+    [[ "$answer" == "yes" ]] || refuse "you did not type yes."
+    steamcmd +@ShutdownOnFailedCommand 1 +@NoPromptForPassword 1 +login "$name" +workshop_build_item "$folder/item.vdf" +quit ||
+        refuse "steamcmd failed, see above. If it is the login, run: steamcmd +login NAME +quit"
+    echo "steamcmd is done. Check the change notes: https://steamcommunity.com/sharedfiles/filedetails/changelog/$id"
 }
 
 test_mod() {
@@ -119,6 +167,7 @@ case "$command" in
     build) build "$@" ;;
     install) build; copy_to "$target"; echo "Installed to $target" ;;
     uninstall) rm -rf -- "$target" ;;
+    publish) publish "$@" ;;
     test) test_mod "$@" ;;
-    *) sed -n '2,14s/^# \{0,1\}//p' "$0"; exit 2 ;;
+    *) sed -n '2,16s/^# \{0,1\}//p' "$0"; exit 2 ;;
 esac

@@ -26,6 +26,7 @@
   <RimScan.Details.NewAbilities>Нове з минулого разу:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ви додали цей мод після минулого разу.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Цей мод оновився з минулого разу.</RimScan.Details.Updated>
+  <RimScan.Details.UpdatedSame>Цей мод оновився з минулого разу. RimScan не знайшов у ньому нових можливостей.</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>Ви вже дозволили цю версію. Вона не змінилася, але тепер RimScan ставиться до цього серйозніше.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Разом: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan не знайшов у коді мода зв’язку між цими діями.</RimScan.Details.NotConnected>

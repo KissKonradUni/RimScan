@@ -26,6 +26,7 @@
   <RimScan.Details.NewAbilities>比起上次新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>這個模組是你在上次之後加入的。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>這個模組在上次之後更新過。</RimScan.Details.Updated>
+  <RimScan.Details.UpdatedSame>這個模組自上次以來有更新。RimScan 沒有在其中發現新的能力。</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>你之前允許過這個版本。它沒有變化，但 RimScan 現在對這些事情看得更嚴重。</RimScan.Details.Stricter>
   <RimScan.Details.Together>合在一起：{0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan 在它的程式碼中沒有發現這幾項之間有關聯。</RimScan.Details.NotConnected>

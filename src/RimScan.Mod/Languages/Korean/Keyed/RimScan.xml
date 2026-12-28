@@ -26,6 +26,7 @@
   <RimScan.Details.NewAbilities>지난번 이후 새로 생긴 항목:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>지난번 이후에 추가한 모드입니다.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>지난번 이후에 업데이트된 모드입니다.</RimScan.Details.Updated>
+  <RimScan.Details.UpdatedSame>이 모드는 지난번 이후 업데이트되었습니다. RimScan은 새로운 기능을 찾지 못했습니다.</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>이 버전은 전에 허용했습니다. 바뀐 것은 없지만, 이제 RimScan이 이것들을 더 심각하게 봅니다.</RimScan.Details.Stricter>
   <RimScan.Details.Together>합치면: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan이 코드를 살펴본 결과, 이 동작들 사이의 연결은 발견하지 못했습니다.</RimScan.Details.NotConnected>

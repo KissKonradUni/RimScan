@@ -26,6 +26,7 @@
   <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ezt a modot a legutóbbi alkalom óta adtad hozzá.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Ez a mod a legutóbbi alkalom óta frissült.</RimScan.Details.Updated>
+  <RimScan.Details.UpdatedSame>Ez a mod frissült a legutóbbi óta. A RimScan nem talált benne új képességet.</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>Ezt a verziót korábban engedélyezted. Nem változott, de a RimScan most komolyabban veszi ezeket.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Együtt: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>A RimScan nem talált kapcsolatot ezek között a mod kódjában.</RimScan.Details.NotConnected>

@@ -272,7 +272,7 @@ The texts are in `src/RimScan.Mod/Languages/<language>/Keyed/RimScan.xml`, in th
 
 State is stored as JSON in a separate RimScan folder in the RimWorld user data directory: code key, tier, capabilities, accepted findings, and a hash of the rules and the scanner.
 
-When this hash changes, everything is scanned again. It is a hash and not a version number, as nobody can forget to raise it. A trusted mod asks again only if the new rules produce a finding that the user has not accepted yet, or if they rate an accepted one as worse than before. That is why the tier of each accepted finding is saved as well.
+When this hash changes, everything is scanned again. It is a hash and not a version number, as nobody can forget to raise it. A trusted mod that is still flagged asks again only if the new rules find anything that the user has not accepted yet, of any tier, or if they rate an accepted one as worse than before. That is why the tier of each accepted finding is saved as well.
 
 ### 9.6 CLI
 

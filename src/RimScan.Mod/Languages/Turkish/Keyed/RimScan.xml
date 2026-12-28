@@ -26,6 +26,7 @@
   <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bu modu geçen seferden sonra ekledin.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Bu mod geçen seferden sonra güncellendi.</RimScan.Details.Updated>
+  <RimScan.Details.UpdatedSame>Bu mod son seferden beri güncellendi. RimScan içinde yeni bir yetenek bulmadı.</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>Bu sürüme daha önce izin verdin. Sürüm değişmedi, ama RimScan artık bunları daha ciddiye alıyor.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Birlikte: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan, kodunda bunlar arasında bir bağlantı bulamadı.</RimScan.Details.NotConnected>

@@ -24,11 +24,12 @@ public sealed record Question(ModReport Report, bool IsNewMod, bool IsUpdate, IR
         Accepted? accepted = before?.Accepted;
         List<Finding> serious = now.Findings.Where(f => f.Tier >= Tier.Suspicious).ToList();
         bool isSame = accepted?.CodeKey == now.CodeKey, isStricter = isSame && serious.Any(f => f.Tier > accepted!.TierOf(f.Id));
-        // Each new version is asked about again. With new rules, the same version can have new or worse findings as well.
-        if (isSame && !isStricter && serious.All(f => accepted!.Abilities.Contains(f.Id)))
+        List<string> added = accepted == null ? new List<string>() : now.Findings.Select(f => f.Id).Except(accepted.Abilities).ToList();
+        // Each new version is asked about again. With new rules, the same version can have new or worse findings as well. For a mod that is
+        // flagged, everything new counts, however harmless: the player allowed a list of abilities, and this is another list.
+        if (isSame && !isStricter && (serious.Count == 0 || added.Count == 0))
             return null;
 
-        List<string> added = accepted == null ? new List<string>() : now.Findings.Select(f => f.Id).Except(accepted.Abilities).ToList();
         // Some abilities are only worth a question if a mod suddenly has them. A chair that goes online is odd, a multiplayer mod is not.
         bool isSudden = rules.Capabilities.Any(c => c.AskWhenNew && added.Contains(c.Id));
         return serious.Count > 0 || isSudden ? new Question(now, before == null, accepted != null && !isSame, added) { IsStricter = isStricter } : null;

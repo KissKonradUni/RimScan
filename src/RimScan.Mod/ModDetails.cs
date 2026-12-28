@@ -44,7 +44,7 @@ internal sealed class ModDetails
         if (description.New.Count > 0)
             yield return new Line(Texts["Details.NewAbilities"], Draw.Ink);
         else if (mod.Question.IsUpdate)
-            yield return new Line(Texts["Details.Updated"], Draw.Ink);
+            yield return new Line(Texts[mod.Question.NewAbilities.Count == 0 ? "Details.UpdatedSame" : "Details.Updated"], Draw.Ink);
         else if (mod.Question.IsStricter)
             yield return new Line(Texts["Details.Stricter"], Draw.Ink);
         else if (mod.Question.IsNewMod && amongOthers)

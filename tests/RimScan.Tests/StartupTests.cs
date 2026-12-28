@@ -15,6 +15,7 @@ internal static class StartupTests
     public static void Run()
     {
         Questions();
+        Longer();
         Stricter();
         Descriptions();
         Cache();
@@ -45,6 +46,16 @@ internal static class StartupTests
         Test("a mod that suddenly goes online is one", () => Question.For(online, Allowed(clean), rules)?.NewAbilities.Single() == "net.any");
         Test("a mod that suddenly writes files is not", () => Question.For(Report("v2", "file.write"), Allowed(clean), rules) == null);
         Test("new rules that find more in an allowed version are one", () => Question.For(Report("v1", "process.start", "native.call"), Allowed(starts), rules)?.NewAbilities.Single() == "native.call");
+    }
+
+    /// <summary>The player allowed a list of abilities. Any other list is another question.</summary>
+    private static void Longer()
+    {
+        ModReport before = Report("v1", "process.start"), more = Report("v1", "process.start", "file.write");
+        Test("an allowed mod with one more harmless finding is a question again", () => Question.For(more, Allowed(before), rules)?.NewAbilities.Single() == "file.write");
+        Test("also after an update, and it says what is new", () => Question.For(more with { CodeKey = "v2" }, Allowed(before), rules) is { IsUpdate: true } q && q.NewAbilities.Single() == "file.write");
+        Test("one finding less is no question", () => Question.For(before, Allowed(more), rules) == null);
+        Test("a mod that was never flagged stays quiet", () => Question.For(Report("v1", "file.write"), Allowed(Report("v1")), rules) == null);
     }
 
     /// <summary>The rules changed, and take something in the same version of a mod more seriously than when it was allowed.</summary>

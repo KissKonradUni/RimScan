@@ -169,6 +169,8 @@ Combinations are evaluated over all files of one mod that count, not per DLL. Ot
 
 **Going online and saving files** are both only Notable, also together, as many good mods save pictures or settings. It becomes Suspicious if the same code also knows a place that the game loads code from, such as a mod folder or a name that ends with `.dll`: the game itself would then start the downloaded file at the next launch. This misses a path that is put together in a way that RimScan cannot follow.
 
+**Local sockets** are not the network. A Unix socket only reaches programs on the same computer, such as the profiler of .NET, but uses the same classes. This is only believed if every socket in the DLL is made with the constant `AddressFamily.Unix`, and nothing else in the DLL could make one that goes online. If anything is unclear, all of its sockets count. This misses a mod that lets another program on the computer go online for it.
+
 **Connected parts:** a large mod can have two such parts for unrelated reasons, for example a log upload and a plugin loader. The combinations about downloading, decoding and publishing are therefore only Critical if one method leads to all parts within two calls. Otherwise they are Suspicious.
 
 **The game's own folders:** opening one of them is not reported. This is only trusted if the path provably comes from the game, has no dot in it, and no arguments are given.
@@ -369,6 +371,7 @@ Required cases:
 
 - A normal Harmony mod is Clean.
 - Networking alone is Notable, but together with a credential path it is Critical.
+- A local socket is not networking, but does not hide any other socket in the same mod.
 - A pattern split across two DLLs of one mod is still detected.
 - Reflection with a constant target gives the same result as a direct call.
 - A class in a mod that is named like one of the game, such as `Verse.GenFilePaths`, is not trusted.

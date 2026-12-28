@@ -26,6 +26,7 @@ internal sealed class Tracer
         public Known? Known { get; private set; }
         public string? Text => Known is { InGameFolder: false } ? Known.Text : null;
         public string? Type { get; init; }
+        public int? Number { get; init; }
         /// <summary>For ProcessStartInfo.</summary>
         public bool HasArguments { get; set; }
         private bool changed;
@@ -98,6 +99,8 @@ internal sealed class Tracer
         OpCode op = instruction.Code;
         if (op.OperandType == OperandType.InlineString)
             stack.Add(new Value(new Known(names.LoadedText((int)instruction.Operand), false)));
+        else if (op == OpCodes.Ldc_I4_1 || op == OpCodes.Ldc_I4_S || op == OpCodes.Ldc_I4)
+            stack.Add(new Value { Number = op == OpCodes.Ldc_I4_1 ? 1 : (int)instruction.Operand });
         else if (op == OpCodes.Ldtoken)
             stack.Add(Token(MetadataTokens.EntityHandle((int)instruction.Operand)));
         else if (op.OperandType == OperandType.InlineField)
@@ -176,6 +179,8 @@ internal sealed class Tracer
         int first = shape.IsInstance && !isNew ? 1 : 0;
         if (interesting.Contains(shape.Type) && arguments.Length > first && Shown(arguments[first], shape.Parameters.Count > 1) is { } text)
             values[instruction.Offset] = names.Counted(text);
+        if (isNew && shape.Name == LocalSockets.Constructor && shape.Parameters.Count == 3 && arguments[0].Number == LocalSockets.UnixFamily)
+            values[instruction.Offset] = LocalSockets.Local;
         if (isNew || shape.Returns)
             stack.Add(result ?? new Value());
     }

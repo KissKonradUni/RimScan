@@ -51,7 +51,7 @@ public sealed class AssemblyReader
                 reader.Unreadable("", e);
             }
         }
-        return new AssemblyFacts(reader.assemblyName, reader.facts, reader.embedded);
+        return new AssemblyFacts(reader.assemblyName, LocalSockets.Mark(reader.facts), reader.embedded);
     }
 
     private void ReadAll()
@@ -212,11 +212,13 @@ public sealed class AssemblyReader
     {
         if (used.Kind == HandleKind.MethodSpecification)
             used = names.GenericMethod(used);
-        // The other kinds are fields of this assembly, and types, which are listed already.
+        // The other kinds are fields of this assembly, and types, which are listed already. Only for sockets it matters who asks for the type.
         if (used.Kind == HandleKind.MemberReference)
             facts.Add(new Fact(FactKind.Member, names.Member(used), where, value));
         else if (used.Kind == HandleKind.MethodDefinition)
             Add(FactKind.OwnCall, names.Method((MethodDefinitionHandle)used), where);
+        else if (used.Kind is HandleKind.TypeReference or HandleKind.TypeSpecification && names.Type(used) is var type && LocalSockets.IsSocketType(type))
+            Add(FactKind.Type, type, where);
     }
 
     // ---- Code that runs early, and attributes ----

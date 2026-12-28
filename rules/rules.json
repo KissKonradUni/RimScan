@@ -1,5 +1,5 @@
 {
-  "rulesetVersion": 2,
+  "rulesetVersion": 3,
   "capabilities": [
     {
       "id": "process.start",
@@ -100,7 +100,8 @@
           "System.Net.Dns",
           "UnityEngine.WWW",
           "Steamworks.SteamHTTP"
-        ]
+        ],
+        "notValues": ["^\\{local socket\\}$"]
       }
     },
     {

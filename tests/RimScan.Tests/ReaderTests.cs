@@ -40,7 +40,7 @@ internal static class ReaderTests
             odd.Embedded.Any(d => d.Name == "resource hello.txt" && Encoding.UTF8.GetString(d.Bytes.AsSpan()) == "hello from a resource"));
         Test("bytes of static arrays are found", () => odd.Embedded.Any(d => d.Name.StartsWith("static data") && d.Bytes.Length == 20 && d.Bytes[19] == 20));
 
-        foreach (string name in new[] { "Plain", "Network", "Starter", "Loader", "Oddities", "Reflection", "Toucher" })
+        foreach (string name in new[] { "Plain", "Network", "Starter", "Loader", "Oddities", "Reflection", "Toucher", "LocalSocket", "Sockets" })
             Test($"{name}.dll has no problems", () => !AssemblyReader.Read(Fixtures.Dll(name)).Facts.Any(f => f.Kind == FactKind.Flag && f.Target is not (Flags.PointerCall or Flags.UnknownReflection)));
 
         Broken();

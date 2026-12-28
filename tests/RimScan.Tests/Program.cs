@@ -14,6 +14,7 @@ internal static class Program
         OutsideFolderTests.Run();
         LoadFolderTests.Run();
         TracerTests.Run();
+        LocalSocketTests.Run();
         SelfDefenseTests.Run();
         RulesTests.Run();
         JudgementTests.Run();

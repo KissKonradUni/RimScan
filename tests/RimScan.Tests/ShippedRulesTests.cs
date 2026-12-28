@@ -20,6 +20,14 @@ internal static class ShippedRulesTests
         Test("rules: downloading into a mod folder is suspicious, also if the folder is in a static field", () => Has(Mod("Installer"), "combo.download-install", Tier.Suspicious));
         Test("rules: over two DLLs that have nothing to do with each other, it is suspicious", () =>
             Has(Mod("Network").WithDll("Other/B.dll", "Starter"), "combo.download-start", Tier.Suspicious));
+        Test("rules: a local socket is not the network, and the program it starts is still found", () =>
+        {
+            ModReport report = Scan(Mod("LocalSocket"));
+            return report.Findings.Select(f => f.Id).OrderBy(id => id).SequenceEqual(new[] { "file.write", "process.start" });
+        });
+        Test("rules: a local socket does not hide another one", () => Has(Mod("Sockets"), "net.any", Tier.Notable) && Scan(Mod("Sockets")).Findings.Any(f => f.Id == "combo.download-start"));
+        Test("rules: a local socket does not hide the network in another DLL", () =>
+            Has(Mod("LocalSocket").WithDll("Other/B.dll", "Network"), "combo.download-start", Tier.Suspicious));
         Test("rules: opening a folder of the game is not even mentioned", () =>
         {
             string[] programs = Where(Scan(Mod("Folders")), "process.start");

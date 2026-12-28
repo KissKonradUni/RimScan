@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Parece peligroso. Desactívalo, a menos que sepas por qué hace esto.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Conviene revisarlo. Si tienes dudas, desactívalo. No se elimina nada.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Revisado: miramos el código señalado de exactamente esta versión y no encontramos nada dañino, así que "Permitir" ya está seleccionado. Si su código cambia, RimScan te preguntará de nuevo.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Revisado: miramos el código señalado de exactamente esta versión y no encontramos nada dañino, así que "Permitir" ya está seleccionado. Si gana capacidades nuevas, RimScan te avisará.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Revisado: miramos la versión del {0} y no encontramos nada dañino en su código señalado. Cambió desde entonces, pero RimScan no encontró capacidades nuevas en él, así que "Permitir" ya está seleccionado.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>Miramos la versión del {0}. Desde entonces, este mod ganó capacidades nuevas: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Novedades desde la última vez:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Agregaste este mod desde la última vez.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Este mod se actualizó desde la última vez.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Parece peligroso</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Conviene revisarlo</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Revisado</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Capacidades nuevas</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Permitido</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Solo esta vez</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>No se encontró nada sospechoso. Eso no demuestra que un mod sea seguro.</RimScan.Settings.NothingHarmful>

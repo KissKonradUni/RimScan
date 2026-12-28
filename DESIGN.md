@@ -247,7 +247,12 @@ Neither kind changes a tier or the code key.
 
 **Ours**, in `notes.json`, by package ID. Anyone can use the ID of another mod, so each note has the code key of the version that we looked at. The user sees if theirs is a different one, and which findings the note does not explain.
 
-A mod is **checked** if its code key is the one in the note, the note explains all serious findings, and it is not Critical. It gets a magnifying glass in a neutral colour, as a green tick would say that it is safe. It goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. The same abilities are not enough: another mod could take the package ID, and an update could use the same abilities for something else. So after an update, the mod is a normal question again until we have looked at it. This also means that a note must only be written after reading the flagged code.
+A mod is **checked** if we looked at it, and it gained nothing since then. It gets a magnifying glass in a neutral colour, as a green tick would say that it is safe. It goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. For this,
+
+- the code is exactly the one in the note, or it comes from the same Workshop page and RimScan finds nothing that is not in the list of abilities of the note. Any mod can take a package ID, but not the number of a Workshop page.
+- the note explains all serious findings, and the mod is not Critical.
+
+If the mod gained something, however harmless, it is a normal question, and says what is new since the version that we looked at. This is weaker than reading each version: an update can use the same abilities for something else, and nobody notices before we look again. The text says so by naming the date, and by not claiming that anyone read the new code. So a note must only be written after reading the flagged code. `rimscan explain` prints the code key and the abilities for it. New rules can find more in an unchanged mod, so the lists have to be made again after a change of the rules.
 
 **From the author**, in `About/RimScan.xml`:
 

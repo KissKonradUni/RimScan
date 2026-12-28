@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Veszélyesnek tűnik. Kapcsold ki, hacsak nem tudod, miért csinálja ezt.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Érdemes megnézni. Ha nem vagy biztos benne, kapcsold ki. Semmi sem törlődik.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért az „Engedélyezés” már ki van választva. Ha a kódja megváltozik, a RimScan újra megkérdez.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért az „Engedélyezés” már ki van választva. Ha új képességet kap, a RimScan szólni fog.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Átnézve: a következő dátumú verziót néztük meg: {0}, és a megjelölt kódjában nem találtunk semmi károsat. Azóta változott, de a RimScan nem talált benne új képességet, ezért az „Engedélyezés” már ki van választva.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>A következő dátumú verziót néztük meg: {0}. Azóta a mod új képességeket kapott: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ezt a modot a legutóbbi alkalom óta adtad hozzá.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Ez a mod a legutóbbi alkalom óta frissült.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Veszélyesnek tűnik</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Érdemes megnézni</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Átnézve</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Új képességek</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Engedélyezve</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Csak most</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nem találtunk semmi gyanúsat. Ez nem bizonyítja, hogy a mod biztonságos.</RimScan.Settings.NothingHarmful>

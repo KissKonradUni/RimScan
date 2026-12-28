@@ -13,7 +13,7 @@ It tries to protect you from mods that are plainly malicious. It is not an antiv
 
 A flag means "this mod can do that", not "this mod is bad". It is the result of comparing code with patterns, and says nothing about the author. Many of the mods that get flagged are the best ones, because they do things that nobody else does.
 
-So click a mod in the window, read what it can do, and ask yourself if that fits. A performance mod may well change the engine. A mod about chairs does not need your passwords. For 22 common mods, RimScan also shows our own comment on why they are flagged. If you have exactly the version that we looked at, the mod is marked as checked and "Allow" is already selected.
+So click a mod in the window, read what it can do, and ask yourself if that fits. A performance mod may well change the engine. A mod about chairs does not need your passwords. For 22 common mods, RimScan also shows our own comment on why they are flagged. If RimScan finds nothing new since the version that we looked at, the mod is marked as checked and "Allow" is already selected.
 
 If you are not sure, turn the mod off and ask its author, kindly. Nothing gets deleted, and your old mod list is saved first.
 

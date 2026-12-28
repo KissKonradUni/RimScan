@@ -106,11 +106,11 @@ internal sealed class WarningWindow : MonoBehaviour
         Draw.Picture(new Rect(line.x + 14f, line.center.y - 9f, 18f, 18f), decision.IsDangerous ? "Dangerous" : decision.IsChecked ? "Checked" : "WorthALook");
         Draw.Label(new Rect(line.x + Indent, line.y, NameWidth - 12f, line.height), Draw.Cut(Draw.Plain(decision.Name), NameWidth - 12f), Draw.Ink);
         var rest = new Rect(line.x + Indent + NameWidth, line.y, line.width - Indent - NameWidth, line.height);
-        if (decision.IsChecked)
+        if (decision.IsChecked || decision.Explanation.Gained.Count > 0)
         {
-            float wide = Draw.WidthOf(Texts["Settings.Checked"]) + 14f;
-            Draw.Label(rest, Texts["Settings.Checked"], Draw.Blue);
-            rest.xMin += wide;
+            string mark = Texts[decision.IsChecked ? "Settings.Checked" : "Settings.Gained"];
+            Draw.Label(rest, mark, decision.IsChecked ? Draw.Blue : Draw.Yellow);
+            rest.xMin += Draw.WidthOf(mark) + 14f;
         }
         Draw.Label(rest, Draw.Cut(string.Join(" · ", decision.Description.All.Select(id => Texts[$"Rule.{id}.Short"])), rest.width), Draw.InkSoft);
         if (Draw.Clicked(line))

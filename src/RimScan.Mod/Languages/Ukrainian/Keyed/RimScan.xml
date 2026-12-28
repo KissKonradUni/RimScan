@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Схоже, це небезпечно. Вимкніть цей мод, якщо не знаєте, навіщо він це робить.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Варто придивитися. Якщо не впевнені, вимкніть. Нічого не видалиться.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Перевірено: ми переглянули позначений код саме цієї версії й не знайшли нічого шкідливого, тому «Дозволити» уже вибрано. Якщо код зміниться, RimScan запитає знову.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Перевірено: ми переглянули позначений код саме цієї версії й не знайшли нічого шкідливого, тому «Дозволити» уже вибрано. Якщо в нього з'являться нові можливості, RimScan повідомить про це.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Перевірено: ми переглянули версію від {0} й не знайшли нічого шкідливого в її позначеному коді. Відтоді мод змінився, але RimScan не знайшов у ньому нових можливостей, тому «Дозволити» уже вибрано.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>Ми переглянули версію від {0}. Відтоді в цього мода з'явилися нові можливості: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Нове з минулого разу:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ви додали цей мод після минулого разу.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Цей мод оновився з минулого разу.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Схоже, небезпечний</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Варто придивитися</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Перевірено</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Нові можливості</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Дозволено</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Лише цього разу</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Нічого підозрілого не знайдено. Це не доводить, що мод безпечний.</RimScan.Settings.NothingHarmful>

@@ -171,7 +171,7 @@ internal static class Startup
         // Nothing to ask means that this version is fine from now on, except if it was only allowed once.
         state.Remember(packageId, report, question == null && !isAllowedOnce ? Question.Accept(report) : null);
         question ??= Question.None(report);
-        return new Decision(packageId, name, folder, question, Description.Of(question, rules), Explanation.Of(report, reviews), neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
+        return new Decision(packageId, name, folder, question, Description.Of(question, rules), Explanation.Of(report, reviews, folder), neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
         {
             Choice = isAllowed ? Choice.Allow : isAllowedOnce ? Choice.AllowOnce : Choice.None,
         };

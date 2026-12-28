@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Semble dangereux. Désactivez-le, sauf si vous savez pourquoi il fait cela.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>À vérifier. En cas de doute, désactivez-le. Rien ne sera supprimé.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, donc « Autoriser » est déjà sélectionné. Si son code change, RimScan vous demandera à nouveau.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, donc « Autoriser » est déjà sélectionné. S'il gagne de nouvelles capacités, RimScan vous le dira.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Vérifié : nous avons regardé la version du {0} et n'avons rien trouvé de nuisible dans son code signalé. Il a changé depuis, mais RimScan n'y a trouvé aucune nouvelle capacité, donc « Autoriser » est déjà sélectionné.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>Nous avons regardé la version du {0}. Depuis, ce mod a gagné de nouvelles capacités : {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Nouveau depuis la dernière fois :</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Vous avez ajouté ce mod depuis la dernière fois.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Ce mod a été mis à jour depuis la dernière fois.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Semble dangereux</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>À vérifier</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Vérifié</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Nouvelles capacités</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Autorisé</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Cette fois seulement</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Rien de suspect trouvé. Cela ne prouve pas qu'un mod est sûr.</RimScan.Settings.NothingHarmful>

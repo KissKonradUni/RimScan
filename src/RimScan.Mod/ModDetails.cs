@@ -35,7 +35,7 @@ internal sealed class ModDetails
     {
         Description description = mod.Description;
         if (mod.IsChecked)
-            yield return new Line(Texts["Details.Checked"], Draw.Blue);
+            yield return new Line(mod.Explanation.IsSameVersion ? Texts["Details.Checked"] : Texts["Details.CheckedBefore", mod.Explanation.Review!.Date], Draw.Blue);
         else if (mod.Question.Report.Tier >= Tier.Suspicious)
             yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
         else
@@ -59,9 +59,14 @@ internal sealed class ModDetails
             yield return new Line(Texts["Warning.NeedsMod", Names(mod.NeededBy)], Draw.Ink);
         if (mod.Explanation.Review is { } review)
         {
-            string version = mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date];
-            string note = "Note." + review.PackageId;
-            yield return new Line($"{version} {Texts["Details.OurComment", Texts.Has(note) ? Texts[note] : review.Text]}", Draw.InkSoft);
+            string note = "Note." + review.PackageId, comment = Texts["Details.OurComment", Texts.Has(note) ? Texts[note] : review.Text];
+            // Combos have no short name. They are made of abilities, so there is nearly always one with a name.
+            List<string> gained = mod.Explanation.Gained.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"]).ToList();
+            if (gained.Count > 0)
+                yield return new Line(Texts["Details.Gained", review.Date, string.Join(" · ", gained)], Draw.Yellow);
+            else if (!mod.IsChecked)
+                comment = (mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date]) + " " + comment;
+            yield return new Line(comment, Draw.InkSoft);
         }
         foreach (AuthorNote author in mod.Explanation.AuthorNotes)
             yield return new Line($"{Texts["Details.AuthorComment", Draw.Plain(author.Text)]} {Texts["Details.AuthorUnchecked"]}", Draw.InkSoft);

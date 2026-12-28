@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Tehlikeli görünüyor. Bunu neden yaptığını bilmiyorsan devre dışı bırak.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Bir göz atmaya değer. Emin değilsen devre dışı bırak. Hiçbir şey silinmez.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Kontrol edildi: tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden "İzin ver" zaten seçili. Kodu değişirse RimScan sana yeniden sorar.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Kontrol edildi: tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden "İzin ver" zaten seçili. Yeni yetenekler kazanırsa RimScan sana söyler.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Kontrol edildi: {0} tarihli sürüme baktık ve işaretlenen kodunda zararlı bir şey bulmadık. O zamandan beri değişti, ama RimScan içinde yeni bir yetenek bulmadı, bu yüzden "İzin ver" zaten seçili.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>{0} tarihli sürüme baktık. O zamandan beri bu mod yeni yetenekler kazandı: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bu modu geçen seferden sonra ekledin.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Bu mod geçen seferden sonra güncellendi.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Tehlikeli görünüyor</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Göz atmaya değer</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Kontrol edildi</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Yeni yetenekler</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>İzinli</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Yalnızca bu sefer</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Şüpheli bir şey bulunmadı. Bu, bir modun güvenli olduğunu kanıtlamaz.</RimScan.Settings.NothingHarmful>

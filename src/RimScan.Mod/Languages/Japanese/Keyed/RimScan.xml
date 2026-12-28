@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>危険に見えます。この動作の理由がわからなければ、無効にしてください。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>確認しておいたほうがよいMODです。迷う場合は無効にしてください。何も削除されません。</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>確認済み：まさにこのバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。そのため「許可する」がすでに選ばれています。コードが変わると、RimScanはもう一度確認します。</RimScan.Details.Checked>
+  <RimScan.Details.Checked>確認済み：まさにこのバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。そのため「許可する」がすでに選ばれています。新しい機能が増えると、RimScanがお知らせします。</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>確認済み：{0}のバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。その後変更されていますが、RimScanは新しい機能を見つけなかったため、「許可する」がすでに選ばれています。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>{0}のバージョンを調べました。その後、このMODには新しい機能が増えています: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>前回から新しく増えたもの:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>前回のあとに追加されたMODです。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>このMODは前回のあとに更新されました。</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>危険そう</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>確認推奨</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>確認済み</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>新しい機能</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>許可済み</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>今回のみ</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>不審な点は見つかりませんでした。ただし、安全だと証明されたわけではありません。</RimScan.Settings.NothingHarmful>

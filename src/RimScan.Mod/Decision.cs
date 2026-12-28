@@ -13,7 +13,7 @@ internal sealed record Decision(string PackageId, string Name, string Folder, Qu
 {
     public Choice Choice { get; set; }
 
-    /// <summary>We looked at exactly this code, so it is the last in the list, and "Allow" is selected from the start.</summary>
+    /// <summary>We looked at it, and it gained nothing since then, so it is the last in the list, and "Allow" is selected from the start.</summary>
     public bool IsChecked => Explanation.IsChecked;
 
     public bool IsDangerous => Question.Report.Tier == Tier.Critical;

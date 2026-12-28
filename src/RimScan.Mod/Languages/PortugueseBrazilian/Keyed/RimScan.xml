@@ -22,7 +22,9 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Parece perigoso. Desative-o, a não ser que você saiba por que ele faz isso.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Vale conferir. Se não tiver certeza, desative-o. Nada é apagado.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Verificado: olhamos o código sinalizado exatamente desta versão e não encontramos nada prejudicial, então "Permitir" já está selecionado. Se o código mudar, o RimScan pergunta de novo.</RimScan.Details.Checked>
+  <RimScan.Details.Checked>Verificado: olhamos o código sinalizado exatamente desta versão e não encontramos nada prejudicial, então "Permitir" já está selecionado. Se ele ganhar novas capacidades, o RimScan avisa.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Verificado: olhamos a versão de {0} e não encontramos nada prejudicial no código sinalizado. Ele mudou desde então, mas o RimScan não encontrou novas capacidades nele, então "Permitir" já está selecionado.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Gained>Olhamos a versão de {0}. Desde então, este mod ganhou novas capacidades: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Novidades desde a última vez:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Você adicionou este mod desde a última vez.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Este mod foi atualizado desde a última vez.</RimScan.Details.Updated>
@@ -63,6 +65,7 @@
   <RimScan.Settings.Dangerous>Parece perigoso</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Vale conferir</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Verificado</RimScan.Settings.Checked>
+  <RimScan.Settings.Gained>Novas capacidades</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Permitido</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Só desta vez</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nada suspeito foi encontrado. Isso não prova que um mod seja seguro.</RimScan.Settings.NothingHarmful>

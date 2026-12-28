@@ -23,11 +23,9 @@ internal static class NoteTests
         Test("another version is noticed", () => Explain(review, "other", "process.start") is { Review: not null, IsSameVersion: false });
         Test("findings that we did not explain are listed", () => Explain(review, "key", "process.start", "net.webhook").NotReviewed.Single() == "net.webhook");
 
-        Test("a mod is checked if we looked at exactly this code", () => Explain(review, "key", "process.start").IsChecked);
-        Test("an update of it is not, even if it can do nothing new", () => !Explain(review, "other", "process.start").IsChecked);
-        Test("nor one that can do more than we explained", () => !Explain(review, "key", "process.start", "net.webhook").IsChecked);
-        Test("nor one that we never looked at", () => !Explain(review with { PackageId = "c.d" }, "key", "process.start").IsChecked);
-        Test("nor a critical one", () => !Explanation.Of(Report("key", Tier.Critical, Array.Empty<AuthorNote>(), "process.start"), new[] { review }).IsChecked);
+        Test("our notes name the abilities of all that they explain", () => shipped.All(r => (r.Abilities == null) == (r.WorkshopId == null)
+            && (r.Abilities == null || (r.Findings.All(r.Abilities.Contains) && r.Abilities.All(ids.Contains)))));
+        Checked(review with { WorkshopId = "123", Findings = new[] { "process.start", "file.write" }, Abilities = new[] { "process.start", "file.write" } });
 
         Test("a note from the author is read", () => Read("Opens the wiki.") == "Opens the wiki.");
         Test("it is one line without tags or hidden letters", () => Read("a\n\n  b &lt;color=green&gt;SAFE\u202E\u200B") == "a b color=greenSAFE");
@@ -46,11 +44,27 @@ internal static class NoteTests
         });
     }
 
+    private static void Checked(Review review)
+    {
+        const string item = "/home/a/steamapps/workshop/content/294100/123";
+        Explanation In(string folder, string key, params string[] findings) => Explanation.Of(Report(key, Tier.Suspicious, Array.Empty<AuthorNote>(), findings), new[] { review }, folder);
+        Test("a mod is checked if we looked at exactly this code, wherever it is", () => In("/home/a/RimWorld/Mods/A", "key", "process.start").IsChecked);
+        Test("an update is as well, if it gained nothing", () => In(item, "other", "process.start", "file.write") is { IsChecked: true, IsSameVersion: false, Gained.Count: 0 });
+        Test("also if it can do less now", () => In(item, "other", "process.start").IsChecked);
+        Test("an update that gained something is not, and says what", () => In(item, "other", "process.start", "net.any") is { IsChecked: false } e && e.Gained.Single() == "net.any");
+        Test("a mod that only took the package ID is not", () => new[] { item + "4", "/home/a/RimWorld/Mods/123", "/home/a/content/294100/123" }.All(folder => In(folder, "other", "process.start") is { IsChecked: false, Gained.Count: 0 }));
+        Test("nor one that can do more than we explained", () => !In(item, "key", "process.start", "net.webhook").IsChecked);
+        Test("nor one that we never looked at", () => !Explanation.Of(Report("key", Tier.Suspicious, Array.Empty<AuthorNote>(), "process.start"), Array.Empty<Review>(), item).IsChecked);
+        Test("nor a critical one", () => !Explanation.Of(Report("key", Tier.Critical, Array.Empty<AuthorNote>(), "process.start"), new[] { review }, item).IsChecked);
+        Test("a note without a Workshop number is only for its version", () => !Explanation.Of(Report("other", Tier.Suspicious, Array.Empty<AuthorNote>(), "process.start"), new[] { review with { WorkshopId = null } }, item).IsChecked);
+        Test("the Workshop number is read on all systems", () => Explanation.WorkshopIdOf(@"C:\Steam\steamapps\workshop\content\294100\123\") == "123" && Explanation.WorkshopIdOf(item) == "123" && Explanation.WorkshopIdOf("123") == null);
+    }
+
     private static Explanation Explain(Review review, string key, params string[] findings) =>
-        Explanation.Of(Report(key, Tier.Suspicious, Array.Empty<AuthorNote>(), findings), new[] { review });
+        Explanation.Of(Report(key, Tier.Suspicious, Array.Empty<AuthorNote>(), findings), new[] { review }, "");
 
     private static int Shown(string noteFor, Tier tier) =>
-        Explanation.Of(Report("key", tier, new[] { new AuthorNote(noteFor, "Fine.") }, "process.start"), Array.Empty<Review>()).AuthorNotes.Count;
+        Explanation.Of(Report("key", tier, new[] { new AuthorNote(noteFor, "Fine.") }, "process.start"), Array.Empty<Review>(), "").AuthorNotes.Count;
 
     private static ModReport Report(string key, Tier tier, IReadOnlyList<AuthorNote> notes, params string[] findings) =>
         new("A", "a.b", key, key, false, findings.Select(id => new Finding(id, tier, id, Array.Empty<Evidence>())).ToList(), Array.Empty<string>(), notes);

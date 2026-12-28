@@ -76,10 +76,12 @@ rimscan order <file>        Check in a ModsConfig.xml that RimScan is the first 
 
     private static int Explain(Options options)
     {
-        ModReport report = Scanner(options).Scan(options.Paths.Single());
+        string folder = Path.GetFullPath(options.Paths.Single());
+        ModReport report = Scanner(options).Scan(folder);
         Show(report, evidence: int.MaxValue);
-        ShowNotes(Explanation.Of(report, Review.Load(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "notes.json")))));
+        ShowNotes(Explanation.Of(report, Review.Load(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "notes.json"))), folder));
         Console.WriteLine("Code key: " + report.CodeKey);
+        Console.WriteLine($"Abilities: [{string.Join(", ", report.Findings.Select(f => $"\"{f.Id}\""))}]");
         if (report.Skipped.Count > 0)
             Console.WriteLine($"{report.Skipped.Count} files did not count, as they cannot run in RimWorld {game}:\n  {string.Join("\n  ", report.Skipped.Take(20).Select(Clean))}");
         if (report.Findings.Count == 0)
@@ -159,6 +161,8 @@ rimscan order <file>        Check in a ModsConfig.xml that RimScan is the first 
             Console.WriteLine(notes.IsSameVersion ? $"  We looked at exactly this version on {review.Date}." : $"  We looked at a DIFFERENT version on {review.Date}.");
             if (notes.IsChecked)
                 Console.WriteLine("  Checked: the game selects \"Allow\" for it from the start.");
+            if (notes.Gained.Count > 0)
+                Console.WriteLine($"  New since then: {string.Join(", ", notes.Gained)}");
             if (notes.NotReviewed.Count > 0)
                 Console.WriteLine($"  This does not explain: {string.Join(", ", notes.NotReviewed)}");
         }

@@ -191,6 +191,7 @@
   <RimScan.Note.jikulopo.prepatcher>Zmienia w pamięci kod gry i innych modów, a potem wczytuje zmienioną wersję. Do tego właśnie służy. Może też pobrać listę modów z rentry.co, gdy wkleisz odnośnik, i jest ona odczytywana tylko jako lista.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>Zmienia w pamięci kod gry i innych modów. Do tego właśnie służy.</RimScan.Note.vortex.purepatcher>
   <RimScan.Note.brrainz.rangefinder>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię przycisku wysyłania z gry, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry.</RimScan.Note.brrainz.rangefinder>
+  <RimScan.Note.depscian.rimtunes>Odtwarza twoją własną muzykę. Może pobierać utwory z adresu, który wpiszesz, i otwiera systemowe okno wyboru plików. Te okna to jedyne programy, które uruchamia, i nie znaleźliśmy drogi od pobierania do nich.</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>Przy starcie gry wczytuje własne wtyczki jako pliki DLL ze swojego folderu Plugins.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>Otwiera swoje foldery z portretami i dźwiękami, gdy klikniesz przycisk.</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>Zawiera kopie innych bibliotek, takich jak NAudio i Steamworks, które używają kodu natywnego. Sam mod z nich nie korzysta. Ta kopia NAudio nie jest żadnym ze znanych nam oficjalnych plików.</RimScan.Note.ruyu.skillmaster>

@@ -191,6 +191,7 @@
   <RimScan.Note.jikulopo.prepatcher>在内存中修改游戏和其他 Mod 的代码，然后载入修改后的版本。这正是它的用途。当你粘贴链接时，它还能从 rentry.co 下载 Mod 列表，下载的内容只会当作列表读取。</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>在内存中修改游戏和其他 Mod 的代码。这正是它的用途。</RimScan.Note.vortex.purepatcher>
   <RimScan.Note.brrainz.rangefinder>会展示作者的其他 Mod，并且能在你点击时订阅它们。这部分是一个嵌在另一个 DLL 里的 DLL。它还带有一份游戏上传按钮的副本，供 Mod 作者使用。联网功能只存在于旧版游戏所用的文件中。</RimScan.Note.brrainz.rangefinder>
+  <RimScan.Note.depscian.rimtunes>播放你自己的音乐。它可以从你输入的地址下载歌曲，并打开系统的文件选择窗口供你选择文件。它只会启动这些窗口，我们没有发现从下载通向它们的途径。</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>游戏启动时，从自己的 Plugins 文件夹以 DLL 形式载入自带插件。</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>当你点击按钮时，打开它存放肖像和声音的文件夹。</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>附带其他库的副本，例如使用原生代码的 NAudio 和 Steamworks。Mod 本身并不使用它们。其中的 NAudio 副本不是我们已知的任何官方文件。</RimScan.Note.ruyu.skillmaster>

@@ -156,6 +156,16 @@
     "abilities": ["combo.download-load", "workshop.publish", "workshop.subscribe", "code.load-bytes", "net.any", "code.generate", "mods.list"]
   },
   {
+    "packageId": "depscian.rimtunes",
+    "name": "RimTunes",
+    "date": "2026-12-28",
+    "codeKey": "b64b80af6cd5b204779ad0310fadffb3982b873029cdfbbb81617d91a780bafb",
+    "text": "Plays your own music. It can download songs from an address that you enter, and opens the file dialog of your system so that you can choose files. These dialogs are the only programs that it starts, and we found no way from the download to them.",
+    "findings": ["combo.download-start", "process.start", "native.call"],
+    "workshopId": "3399705740",
+    "abilities": ["combo.download-start", "process.start", "native.call", "net.any", "hidden.reflection", "file.write"]
+  },
+  {
     "packageId": "krkr.rocketman",
     "name": "RocketMan",
     "date": "2026-12-27",

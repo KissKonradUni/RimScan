@@ -53,7 +53,7 @@ internal sealed class ModDetails
             yield return new Line(Texts[$"Rule.{id}.Long"], Draw.Ink, IsBullet: true);
 
         foreach ((string id, bool isConnected) in description.Together)
-            yield return new Line(Texts["Details.Together", Texts[$"Rule.{id}.Long"]] + (isConnected ? "" : " " + Texts["Details.NotConnected"]), Draw.Ink);
+            yield return new Line(Join(Texts["Details.Together", Texts[$"Rule.{id}.Long"]], isConnected ? "" : Texts["Details.NotConnected"]), Draw.Ink);
 
         if (mod.NeededBy.Count > 0)
             yield return new Line(Texts["Warning.NeedsMod", Names(mod.NeededBy)], Draw.Ink);
@@ -65,12 +65,15 @@ internal sealed class ModDetails
             if (gained.Count > 0)
                 yield return new Line(Texts["Details.Gained", review.Date, string.Join(" · ", gained)], Draw.Yellow);
             else if (!mod.IsChecked)
-                comment = (mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date]) + " " + comment;
+                comment = Join(mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date], comment);
             yield return new Line(comment, Draw.InkSoft);
         }
         foreach (AuthorNote author in mod.Explanation.AuthorNotes)
-            yield return new Line($"{Texts["Details.AuthorComment", Draw.Plain(author.Text)]} {Texts["Details.AuthorUnchecked"]}", Draw.InkSoft);
+            yield return new Line(Join(Texts["Details.AuthorComment", Draw.Plain(author.Text)], Texts["Details.AuthorUnchecked"]), Draw.InkSoft);
     }
+
+    /// <summary>Two sentences in one line. Chinese and Japanese have no space between them, and the game would even start a new line there.</summary>
+    private static string Join(string first, string second) => first + (second == "" || first.EndsWith('。') ? "" : " ") + second;
 
     /// <summary>Harmony is needed by nearly everything, so only the first few are named.</summary>
     private static string Names(IReadOnlyList<string> mods)

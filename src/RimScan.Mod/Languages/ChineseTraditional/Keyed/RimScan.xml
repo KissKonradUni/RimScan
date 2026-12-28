@@ -191,6 +191,7 @@
   <RimScan.Note.jikulopo.prepatcher>在記憶體中修改遊戲和其他模組的程式碼，然後載入修改後的版本。這就是它的用途。當你貼上連結時，它也能從 rentry.co 下載模組清單，下載的內容只會當成清單讀取。</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>在記憶體中修改遊戲和其他模組的程式碼。這就是它的用途。</RimScan.Note.vortex.purepatcher>
   <RimScan.Note.brrainz.rangefinder>會展示作者的其他模組，並能在你點擊時訂閱它們。這部分是包在另一個 DLL 裡的 DLL。它也附有一份遊戲上傳按鈕的複本，供模組作者使用。連網功能只存在於舊版遊戲用的檔案中。</RimScan.Note.brrainz.rangefinder>
+  <RimScan.Note.depscian.rimtunes>播放你自己的音樂。它可以從你輸入的網址下載歌曲，並開啟系統的檔案選擇視窗讓你選擇檔案。它只會啟動這些視窗，我們沒有發現從下載通往它們的途徑。</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>遊戲啟動時，從自己的 Plugins 資料夾以 DLL 形式載入自己的外掛。</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>當你按下按鈕時，開啟它存放肖像和音效的資料夾。</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>附帶其他函式庫的複本，例如使用原生程式碼的 NAudio 和 Steamworks。模組本身並沒有使用它們。其中的 NAudio 並不是我們所知的任何官方檔案。</RimScan.Note.ruyu.skillmaster>

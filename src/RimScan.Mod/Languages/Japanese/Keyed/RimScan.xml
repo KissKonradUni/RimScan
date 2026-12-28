@@ -3,7 +3,7 @@
 
   <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
   <RimScan.Warning.Title>一部のMODは通常とは違うことができます</RimScan.Warning.Title>
-  <RimScan.Warning.About>一部のMODではよくあることですが、有害なMODにも同じ機能が必要です。どれもまだ起動していません。MODをクリックすると詳しく表示します。</RimScan.Warning.About>
+  <RimScan.Warning.About>一部のMODではよくあることですが、有害なMODにも同じ機能が必要です。どれもまだ起動していません。クリックすると詳しく表示します。</RimScan.Warning.About>
   <RimScan.Warning.TitleChanged>新しく追加または更新されたMODがあります</RimScan.Warning.TitleChanged>
   <RimScan.Warning.AboutChanged>どれもまだ起動していません。ほかの選択はそのまま変わりません。</RimScan.Warning.AboutChanged>
   <RimScan.Warning.Decided>決定済み: {1}件中{0}件</RimScan.Warning.Decided>
@@ -30,12 +30,12 @@
   <RimScan.Details.Updated>このMODは前回のあとに更新されました。</RimScan.Details.Updated>
   <RimScan.Details.UpdatedSame>このMODは前回から更新されました。RimScanは新しい機能を見つけませんでした。</RimScan.Details.UpdatedSame>
   <RimScan.Details.Stricter>このバージョンは以前に許可されています。内容は変わっていませんが、RimScanは現在、これらをより重く見ています。</RimScan.Details.Stricter>
-  <RimScan.Details.Together>組み合わせると: {0}</RimScan.Details.Together>
+  <RimScan.Details.Together>組み合わせると：{0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScanが調べた範囲では、コード内でこれらの動作のつながりは見つかりませんでした。</RimScan.Details.NotConnected>
-  <RimScan.Details.OurComment>私たちのコメント: {0}</RimScan.Details.OurComment>
+  <RimScan.Details.OurComment>私たちのコメント：{0}</RimScan.Details.OurComment>
   <RimScan.Details.SameVersion>私たちはまさにこのバージョンを確認しました。</RimScan.Details.SameVersion>
   <RimScan.Details.OtherVersion>私たちが確認したのは別のバージョン（{0}）です。このバージョンは違う可能性があります。</RimScan.Details.OtherVersion>
-  <RimScan.Details.AuthorComment>作者の説明: {0}</RimScan.Details.AuthorComment>
+  <RimScan.Details.AuthorComment>作者の説明：{0}</RimScan.Details.AuthorComment>
   <RimScan.Details.AuthorUnchecked>この説明が本当かどうかは、誰も確認していません。</RimScan.Details.AuthorUnchecked>
   <RimScan.Details.ShowTechnical>技術的な詳細を表示</RimScan.Details.ShowTechnical>
   <RimScan.Details.HideTechnical>技術的な詳細を隠す</RimScan.Details.HideTechnical>
@@ -191,6 +191,7 @@
   <RimScan.Note.jikulopo.prepatcher>ゲームやほかのMODのコードをメモリ上で変更し、変更後のものを読み込みます。これがこのMODの目的です。リンクを貼り付けると、rentry.coからMODリストをダウンロードすることもできますが、リストとして読むだけです。</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>ゲームやほかのMODのコードをメモリ上で変更します。これがこのMODの目的です。</RimScan.Note.vortex.purepatcher>
   <RimScan.Note.brrainz.rangefinder>作者のほかのMODを表示し、クリックするとサブスクライブできます。この部分は、DLLの中に入っている別のDLLです。また、作者向けに、ゲームのアップロードボタンのコピーもあります。ネットへのアクセスは、ゲームの旧バージョン用のファイルにしかありません。</RimScan.Note.brrainz.rangefinder>
+  <RimScan.Note.depscian.rimtunes>自分の音楽を再生します。入力したアドレスから曲をダウンロードでき、ファイルを選ぶためにシステムのファイル選択画面を開きます。起動するプログラムはこの画面だけで、ダウンロードからそこへつながる経路は見つかりませんでした。</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>ゲームの起動時に、Pluginsフォルダーから独自のプラグインをDLLとして読み込みます。</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>ボタンをクリックすると、肖像画や音声のフォルダーを開きます。</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>NAudioやSteamworksなど、ネイティブコードを使うほかのライブラリのコピーが同梱されています。MOD自体はそれらを使っていません。NAudioのコピーは、私たちが知っている公式ファイルのどれとも一致しません。</RimScan.Note.ruyu.skillmaster>

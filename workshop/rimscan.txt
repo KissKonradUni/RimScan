@@ -13,7 +13,7 @@ It tries to protect you from mods that are plainly malicious. It is not an antiv
 
 A flag means "this mod can do that", not "this mod is bad". It is the result of comparing code with patterns, and says nothing about the author. Many of the mods that get flagged are the best ones, because they do things that nobody else does.
 
-So click a mod in the window, read what it can do, and ask yourself if that fits. A performance mod may well change the engine. A mod about chairs does not need your passwords. For 22 common mods, RimScan also shows our own comment on why they are flagged. If RimScan finds nothing new since the version that we looked at, the mod is marked as checked and "Allow" is already selected.
+So click a mod in the window, read what it can do, and ask yourself if that fits. A performance mod may well change the engine. A mod about chairs does not need your passwords. For 23 common mods, RimScan also shows our own comment on why they are flagged. If RimScan finds nothing new since the version that we looked at, the mod is marked as checked and "Allow" is already selected.
 
 If you are not sure, turn the mod off and ask its author, kindly. Nothing gets deleted, and your old mod list is saved first.
 
@@ -48,7 +48,7 @@ Yes, both. It adds nothing to your saves.
 
 [b]Does it work on Windows and macOS?[/b]
 On Windows it should, but I have only tested it on Linux so far. Please tell me if something is wrong.
-On macOS, please [b]do not use it yet[/b]. It breaks other mods there, such as Vanilla Expanded Framework, and mods that start very early can run before they are checked. I am working on a fix.
+On macOS, the first version broke other mods, such as Vanilla Expanded Framework. This is fixed, but I do not have a Mac: I tested it on Linux, with the same limit that the game has on macOS. If a mod acts up on your Mac, turn RimScan off and please tell me.
 
 [b]The game closes at the start. What now?[/b]
 If RimScan itself fails, it closes the game, so that you never play unchecked without knowing. The reason is in Config/RimScan/stopped.txt. Please send it to me. You can turn RimScan off in your mod list, or set the environment variable RIMSCAN_SKIP to 1.

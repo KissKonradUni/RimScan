@@ -40,7 +40,8 @@ internal sealed class FakeMod : IDisposable
         string full = Path.Combine(Folder, path);
         Directory.CreateDirectory(Path.GetDirectoryName(full)!);
         File.Delete(full);
-        File.CreateSymbolicLink(full, target);
+        // Windows writes the target into the link as it is, and does not find it with the other kind of slash.
+        File.CreateSymbolicLink(full, target.Replace('/', Path.DirectorySeparatorChar));
         return this;
     }
 

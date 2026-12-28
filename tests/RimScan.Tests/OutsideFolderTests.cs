@@ -52,7 +52,8 @@ internal static class OutsideFolderTests
         {
             using FakeMod mod = new FakeMod().WithLink("Assemblies/A.dll", "../Other/B.dll");
             ModReport before = scanner.Scan(mod.Folder), after = scanner.Scan(mod.WithDll("Other/B.dll", "Starter").Folder, before);
-            return before.CodeKey != after.CodeKey && after.Findings.Any(f => f.Id == "process.start");
+            return before.CodeKey != after.CodeKey && before.Findings.Any(f => f.Id == "file.dead-link") && !after.Findings.Any(f => f.Id == "file.dead-link")
+                && after.Findings.Any(f => f.Id == "process.start" && f.Evidence.Any(e => e.File == "Assemblies/A.dll"));
         });
         Test("a dead link does not hide the rest of the mod", () =>
         {

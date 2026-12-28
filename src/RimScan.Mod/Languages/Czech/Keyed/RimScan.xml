@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Vypadá nebezpečně. Vypni ho, pokud nevíš, proč tohle dělá.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Stojí za prověření. Pokud váháš, vypni ho. Nic se nesmaže.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Zkontrolováno: prohlédli jsme si označený kód přesně této verze a nenašli jsme nic škodlivého, proto je „Povolit“ už vybráno. Pokud se jeho kód změní, RimScan se zeptá znovu.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Nové od minula:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Tento mod od minula přibyl.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Tento mod se od minula aktualizoval.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>Tvá volba</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Vypadá nebezpečně</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>K prověření</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Zkontrolováno</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Povoleno</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Jen tentokrát</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nic podezřelého nenalezeno. To nedokazuje, že je mod bezpečný.</RimScan.Settings.NothingHarmful>

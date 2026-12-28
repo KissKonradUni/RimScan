@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Выглядит опасно. Отключите этот мод, если не знаете, зачем он это делает.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Стоит присмотреться. Если не уверены, отключите. Ничего не удалится.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Проверено: мы посмотрели отмеченный код именно этой версии и не нашли ничего вредного, поэтому «Разрешить» уже выбрано. Если код изменится, RimScan спросит снова.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Новое с прошлого раза:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Вы добавили этот мод после прошлого раза.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Этот мод обновился с прошлого раза.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>Ваше решение</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Выглядит опасно</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Стоит присмотреться</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Проверено</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Разрешён</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Только в этот раз</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Ничего подозрительного не найдено. Это не доказывает, что мод безопасен.</RimScan.Settings.NothingHarmful>

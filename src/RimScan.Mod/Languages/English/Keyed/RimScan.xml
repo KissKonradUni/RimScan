@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Looks dangerous. Turn it off, unless you know why it does this.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Worth a look. If you are not sure, turn it off. Nothing gets deleted.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so "Allow" is already selected. If its code changes, RimScan asks you again.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>New since the last time:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>You added this mod since the last time.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>This mod was updated since the last time.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>You decided</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Looks dangerous</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Worth a look</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Checked</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Allowed</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>This time only</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nothing suspicious found. That does not prove that a mod is safe.</RimScan.Settings.NothingHarmful>

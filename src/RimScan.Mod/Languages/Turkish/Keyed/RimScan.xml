@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Tehlikeli görünüyor. Bunu neden yaptığını bilmiyorsan devre dışı bırak.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Bir göz atmaya değer. Emin değilsen devre dışı bırak. Hiçbir şey silinmez.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Kontrol edildi: tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden "İzin ver" zaten seçili. Kodu değişirse RimScan sana yeniden sorar.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bu modu geçen seferden sonra ekledin.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Bu mod geçen seferden sonra güncellendi.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>Kararın</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Tehlikeli görünüyor</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Göz atmaya değer</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Kontrol edildi</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>İzinli</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Yalnızca bu sefer</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Şüpheli bir şey bulunmadı. Bu, bir modun güvenli olduğunu kanıtlamaz.</RimScan.Settings.NothingHarmful>

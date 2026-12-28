@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Veszélyesnek tűnik. Kapcsold ki, hacsak nem tudod, miért csinálja ezt.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Érdemes megnézni. Ha nem vagy biztos benne, kapcsold ki. Semmi sem törlődik.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért az „Engedélyezés” már ki van választva. Ha a kódja megváltozik, a RimScan újra megkérdez.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ezt a modot a legutóbbi alkalom óta adtad hozzá.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Ez a mod a legutóbbi alkalom óta frissült.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>A döntésed</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Veszélyesnek tűnik</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Érdemes megnézni</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Átnézve</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Engedélyezve</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Csak most</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nem találtunk semmi gyanúsat. Ez nem bizonyítja, hogy a mod biztonságos.</RimScan.Settings.NothingHarmful>

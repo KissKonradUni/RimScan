@@ -220,7 +220,7 @@ Combinations are evaluated over all files of one mod that count, not per DLL. Ot
 
 ### 9.1 Dialog
 
-One line for each mod, with what it can do in a few words and three buttons. A click on the line opens the details: full sentences, our comment, the comment of the author, and the technical evidence behind another button. Critical mods come first.
+One line for each mod, with what it can do in a few words and three buttons. A click on the line opens the details: full sentences, our comment, the comment of the author, and the technical evidence behind another button. Critical mods come first, and checked ones last.
 
 The mock-ups are the target for the look. The background of the game stays visible behind all windows. Every sentence comes from a rule, from comparing with the last scan, or from a comment. RimScan never guesses why a mod does something.
 
@@ -236,7 +236,7 @@ The mock-ups are the target for the look. The background of the game stays visib
 - Before writing `ModsConfig.xml`, create a backup and replace the file atomically. This is also done before a restart with fewer mods. Show the player where the backup is.
 - List the mods that depend on a disabled mod before confirming.
 - Closing the window quits without changing anything.
-- Nothing is preselected.
+- Only **checked** mods are preselected (Section 9.3). They are at the bottom of the list, with "Allow". Nothing is preselected for all others.
 
 ### 9.2 In-game report
 
@@ -244,9 +244,11 @@ A settings page lists all scanned mods with their tiers, capabilities and eviden
 
 ### 9.3 Explanations
 
-Neither kind changes a tier, the code key or trust.
+Neither kind changes a tier or the code key.
 
 **Ours**, in `notes.json`, by package ID. Anyone can use the ID of another mod, so each note has the code key of the version that we looked at. The user sees if theirs is a different one, and which findings the note does not explain.
+
+A mod is **checked** if its code key is the one in the note, the note explains all serious findings, and it is not Critical. It gets a green mark, goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. The same abilities are not enough: another mod could take the package ID, and an update could use the same abilities for something else. So after an update, the mod is a normal question again until we have looked at it. This also means that a note must only be written after reading the flagged code.
 
 **From the author**, in `About/RimScan.xml`:
 

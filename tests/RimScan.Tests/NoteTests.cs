@@ -23,6 +23,12 @@ internal static class NoteTests
         Test("another version is noticed", () => Explain(review, "other", "process.start") is { Review: not null, IsSameVersion: false });
         Test("findings that we did not explain are listed", () => Explain(review, "key", "process.start", "net.webhook").NotReviewed.Single() == "net.webhook");
 
+        Test("a mod is checked if we looked at exactly this code", () => Explain(review, "key", "process.start").IsChecked);
+        Test("an update of it is not, even if it can do nothing new", () => !Explain(review, "other", "process.start").IsChecked);
+        Test("nor one that can do more than we explained", () => !Explain(review, "key", "process.start", "net.webhook").IsChecked);
+        Test("nor one that we never looked at", () => !Explain(review with { PackageId = "c.d" }, "key", "process.start").IsChecked);
+        Test("nor a critical one", () => !Explanation.Of(Report("key", Tier.Critical, Array.Empty<AuthorNote>(), "process.start"), new[] { review }).IsChecked);
+
         Test("a note from the author is read", () => Read("Opens the wiki.") == "Opens the wiki.");
         Test("it is one line without tags or hidden letters", () => Read("a\n\n  b &lt;color=green&gt;SAFE\u202E\u200B") == "a b color=greenSAFE");
         Test("it is cut off if it is too long", () => Read(new string('a', 5000))!.Length == 303);

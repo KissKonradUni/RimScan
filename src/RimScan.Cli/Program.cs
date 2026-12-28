@@ -157,6 +157,8 @@ rimscan order <file>        Check in a ModsConfig.xml that RimScan is the first 
         {
             Console.WriteLine($"What we know about {review.Name}: {review.Text}");
             Console.WriteLine(notes.IsSameVersion ? $"  We looked at exactly this version on {review.Date}." : $"  We looked at a DIFFERENT version on {review.Date}.");
+            if (notes.IsChecked)
+                Console.WriteLine("  Checked: the game selects \"Allow\" for it from the start.");
             if (notes.NotReviewed.Count > 0)
                 Console.WriteLine($"  This does not explain: {string.Join(", ", notes.NotReviewed)}");
         }

@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>看起来有危险。除非你知道它为什么这样做，否则请停用它。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>值得留意。如果不确定，就停用它。不会删除任何东西。</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>已查看：我们看过这个版本中被标记的代码，没有发现有害内容，所以已预先选中“允许”。如果它的代码发生变化，RimScan 会再次询问你。</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>相比上次新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>这个 Mod 是你上次之后添加的。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>这个 Mod 在上次之后更新过。</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>你的决定</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>看起来有危险</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>值得留意</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>已查看</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>已允许</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>仅本次</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>未发现可疑之处。但这不能证明 Mod 是安全的。</RimScan.Settings.NothingHarmful>

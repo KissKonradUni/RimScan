@@ -9,7 +9,7 @@ using System.Xml;
 namespace RimScan;
 
 /// <summary>
-/// Our own explanation why a mod is flagged, from notes.json. It is only something to read: it never changes a tier or trusts a mod,
+/// Our own explanation why a mod is flagged, from notes.json. It is only something to read: it never changes a tier,
 /// as anyone can give their mod the package ID of another one.
 /// </summary>
 /// <param name="PackageId">In lowercase.</param>
@@ -85,13 +85,20 @@ public sealed record AuthorNote(string Finding, string Text)
 /// <param name="IsSameVersion">We looked at exactly this code, and not at an older or newer version, or a mod that only has the same ID.</param>
 /// <param name="NotReviewed">Serious findings that our text does not explain.</param>
 /// <param name="AuthorNotes">Empty for a critical mod. Nobody should be talked into that.</param>
-public sealed record Explanation(Review? Review, bool IsSameVersion, IReadOnlyList<string> NotReviewed, IReadOnlyList<AuthorNote> AuthorNotes)
+/// <param name="IsChecked">
+/// We looked at everything that is flagged in exactly this code, so "Allow" is already selected. The package ID alone is never enough, as
+/// any mod can use it, and an update could do something else with the same abilities. Never true for a critical mod.
+/// </param>
+public sealed record Explanation(Review? Review, bool IsSameVersion, IReadOnlyList<string> NotReviewed, IReadOnlyList<AuthorNote> AuthorNotes, bool IsChecked)
 {
     public static Explanation Of(ModReport report, IReadOnlyList<Review> reviews)
     {
         Review? review = reviews.FirstOrDefault(r => r.PackageId == report.PackageId);
         List<string> serious = report.Findings.Where(f => f.Tier >= Tier.Suspicious).Select(f => f.Id).ToList();
-        return new Explanation(review, review?.CodeKey == report.CodeKey, serious.Except(review?.Findings ?? Array.Empty<string>()).ToList(),
-            report.Tier == Tier.Critical ? Array.Empty<AuthorNote>() : report.AuthorNotes.Where(n => serious.Contains(n.Finding)).ToList());
+        bool isSame = review?.CodeKey == report.CodeKey;
+        List<string> notReviewed = serious.Except(review?.Findings ?? Array.Empty<string>()).ToList();
+        return new Explanation(review, isSame, notReviewed,
+            report.Tier == Tier.Critical ? Array.Empty<AuthorNote>() : report.AuthorNotes.Where(n => serious.Contains(n.Finding)).ToList(),
+            IsChecked: isSame && notReviewed.Count == 0 && report.Tier == Tier.Suspicious);
     }
 }

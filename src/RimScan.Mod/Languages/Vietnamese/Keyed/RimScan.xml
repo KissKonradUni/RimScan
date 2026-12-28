@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Có vẻ nguy hiểm. Hãy tắt mod này, trừ khi bạn biết vì sao nó làm vậy.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Nên xem qua. Nếu không chắc, hãy tắt mod này. Sẽ không có gì bị xóa.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Đã xem xét: chúng tôi đã xem phần mã bị đánh dấu của đúng phiên bản này và không thấy gì gây hại, nên "Cho phép" đã được chọn sẵn. Nếu mã của nó thay đổi, RimScan sẽ hỏi lại bạn.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Mới so với lần trước:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bạn đã thêm mod này sau lần trước.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Mod này đã được cập nhật sau lần trước.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>Bạn chọn</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Có vẻ nguy hiểm</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Nên xem qua</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Đã xem xét</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Đã cho phép</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Chỉ lần này</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Không thấy gì đáng ngờ. Điều đó không chứng minh rằng mod là an toàn.</RimScan.Settings.NothingHarmful>

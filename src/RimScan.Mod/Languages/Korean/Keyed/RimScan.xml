@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>위험해 보입니다. 이런 동작을 하는 이유를 모른다면 비활성화하세요.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>한번 살펴보는 것이 좋습니다. 잘 모르겠다면 비활성화하세요. 아무것도 삭제되지 않습니다.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>확인함: 바로 이 버전에서 표시된 코드를 살펴봤고 해로운 것을 찾지 못해, "허용"이(가) 이미 선택되어 있습니다. 코드가 바뀌면 RimScan이 다시 묻습니다.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>지난번 이후 새로 생긴 항목:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>지난번 이후에 추가한 모드입니다.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>지난번 이후에 업데이트된 모드입니다.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>내 결정</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>위험해 보임</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>살펴볼 만함</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>확인함</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>허용함</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>이번만</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>의심스러운 점은 발견되지 않았습니다. 그렇다고 모드가 안전하다는 증거는 아닙니다.</RimScan.Settings.NothingHarmful>

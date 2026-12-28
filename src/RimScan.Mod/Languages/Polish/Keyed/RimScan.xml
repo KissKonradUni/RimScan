@@ -22,6 +22,7 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Wygląda groźnie. Wyłącz ten mod, chyba że wiesz, dlaczego to robi.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Warto się przyjrzeć. Jeśli nie masz pewności, wyłącz ten mod. Nic nie zostanie usunięte.</RimScan.Details.WorthALook>
+  <RimScan.Details.Checked>Sprawdzone: obejrzeliśmy oznaczony kod dokładnie tej wersji i nie znaleźliśmy nic szkodliwego, więc „Zezwól” jest już wybrane. Jeśli jego kod się zmieni, RimScan zapyta ponownie.</RimScan.Details.Checked>
   <RimScan.Details.NewAbilities>Nowe od ostatniego razu:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ten mod został dodany od ostatniego razu.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Ten mod został zaktualizowany od ostatniego razu.</RimScan.Details.Updated>
@@ -60,6 +61,7 @@
   <RimScan.Settings.YouDecided>Twoja decyzja</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Wygląda groźnie</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Warto sprawdzić</RimScan.Settings.WorthALook>
+  <RimScan.Settings.Checked>Sprawdzone</RimScan.Settings.Checked>
   <RimScan.Settings.Allowed>Zezwolono</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Tylko tym razem</RimScan.Settings.AllowedOnce>
   <RimScan.Settings.NothingHarmful>Nie znaleziono nic podejrzanego. To nie dowodzi, że mod jest bezpieczny.</RimScan.Settings.NothingHarmful>

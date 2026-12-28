@@ -60,8 +60,8 @@ RimScan never goes online: no telemetry, no downloads, no accounts.
 - A path or a name that is put together in a complicated way can stay hidden.
 - It cannot undo what a mod did before RimScan was there.
 - Tested on Linux only. Reports from Windows are very welcome.
-- **Do not use it on macOS yet.** It breaks other mods there, such as Vanilla Expanded Framework, and mods that
-  start very early can run before they are checked. A fix is on the way.
+- On macOS, the first Workshop version (from December 2026) breaks other mods, such as Vanilla Expanded
+  Framework. The code here has a fix, but it was only tested on Linux with the garbage collector limit of macOS.
 
 More about this is in [DESIGN.md](DESIGN.md), Section 13.
 

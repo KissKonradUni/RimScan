@@ -77,7 +77,10 @@ internal static class Startup
         var watch = Stopwatch.StartNew();
         ScanAll(mods);
         List<Decision> decisions = HeldBackMods().Concat(Checked.Where(d => d.Question.NeedsAnswer))
-            .OrderByDescending(d => d.IsHeldBack).ThenByDescending(d => d.Question.Report.Tier).ThenBy(d => d.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
+            .OrderBy(d => d.IsChecked).ThenByDescending(d => d.IsHeldBack).ThenByDescending(d => d.Question.Report.Tier).ThenBy(d => d.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
+        // Only a suggestion: nothing is saved until the player goes on.
+        foreach (Decision known in decisions.Where(d => d.IsChecked))
+            known.Choice = Choice.Allow;
         state.AllowedOnce.Clear();
         state.Save(StateFile);
         Log.Message($"[RimScan] Checked {mods.Count} mods in {watch.Elapsed.TotalSeconds:0.0} s. {decisions.Count} need a decision.");

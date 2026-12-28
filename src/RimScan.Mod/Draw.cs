@@ -17,7 +17,7 @@ internal static class Draw
     public static readonly Color Ink = Color.white, InkSoft = new(0.8f, 0.8f, 0.8f), InkDim = new(0.65f, 0.65f, 0.65f);
     public static readonly Color Edge = new ColorInt(97, 108, 122).ToColor, Line = new(0.23f, 0.23f, 0.24f), Bar = new ColorInt(42, 43, 44).ToColor, Deep = new(0.045f, 0.055f, 0.065f);
     public static readonly Color Gold = new(0.75f, 0.66f, 0.47f), Selected = new(0.32f, 0.29f, 0.22f), Off = new(0.21f, 0.21f, 0.215f), OffEdge = new(0.38f, 0.38f, 0.38f);
-    public static readonly Color Red = new(1f, 0.48f, 0.42f), Yellow = new(0.95f, 0.75f, 0.3f);
+    public static readonly Color Red = new(1f, 0.48f, 0.42f), Yellow = new(0.95f, 0.75f, 0.3f), Green = new(0.52f, 0.78f, 0.48f);
 
     private static readonly Dictionary<string, Texture2D> pictures = new();
 

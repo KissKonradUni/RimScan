@@ -34,7 +34,9 @@ internal sealed class ModDetails
     private static IEnumerable<Line> Describe(Decision mod, bool amongOthers)
     {
         Description description = mod.Description;
-        if (mod.Question.Report.Tier >= Tier.Suspicious)
+        if (mod.IsChecked)
+            yield return new Line(Texts["Details.Checked"], Draw.Green);
+        else if (mod.Question.Report.Tier >= Tier.Suspicious)
             yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
         else
             yield return new Line(Texts["Settings.NothingHarmful"], Draw.InkSoft);

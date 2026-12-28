@@ -44,7 +44,7 @@
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan đã phải khởi động lại trò chơi</RimScan.Restarted.Title>
   <RimScan.Restarted.About>{0} chạy sớm hơn các mod khác, nên đóng trò chơi là cách duy nhất để chặn kịp thời. Nó chưa hề được chạy. Trò chơi đã mở lại mà không có mod đó, để bạn quyết định.</RimScan.Restarted.About>
-  <RimScan.Restarted.WithMods>Khởi động lại với mod</RimScan.Restarted.WithMods>
+  <RimScan.Restarted.WithMods>Khởi động lại với các mod của tôi</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
   <RimScan.Checking.Title>Đang kiểm tra các mod của bạn</RimScan.Checking.Title>
@@ -82,9 +82,9 @@
   <RimScan.Rule.net.open-page.Long>Mod này có thể mở một trang trong trình duyệt web của bạn.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Kết nối mạng</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Mod này có thể gửi và nhận dữ liệu qua internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Liên lạc địa chỉ đáng ngờ</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Có địa chỉ đáng ngờ</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Mod này chứa một địa chỉ web thuộc loại thường được dùng để gửi dữ liệu bị đánh cắp.</RimScan.Rule.net.webhook.Long>
-  <RimScan.Rule.net.raw-address.Short>Liên lạc máy chủ không tên</RimScan.Rule.net.raw-address.Short>
+  <RimScan.Rule.net.raw-address.Short>Liên lạc với máy chủ không tên</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Mod này liên lạc với một máy chủ bằng địa chỉ số thay vì bằng tên. Dịch vụ đàng hoàng hiếm khi cần làm vậy.</RimScan.Rule.net.raw-address.Long>
   <RimScan.Rule.net.program-address.Short>Biết nơi tải một chương trình</RimScan.Rule.net.program-address.Short>
   <RimScan.Rule.net.program-address.Long>Mod này chứa địa chỉ web của một chương trình.</RimScan.Rule.net.program-address.Long>
@@ -108,15 +108,15 @@
   <RimScan.Rule.code.pointer.Long>Mod này gọi mã của chính nó theo cách khác thường. Một số mod làm vậy để chạy nhanh hơn.</RimScan.Rule.code.pointer.Long>
   <RimScan.Rule.code.free-patch.Short>Khởi chạy sớm</RimScan.Rule.code.free-patch.Short>
   <RimScan.Rule.code.free-patch.Long>Mod này khởi chạy trước hầu hết các mod khác.</RimScan.Rule.code.free-patch.Long>
-  <RimScan.Rule.native.call.Short>Dùng mã gốc</RimScan.Rule.native.call.Short>
+  <RimScan.Rule.native.call.Short>Dùng mã native</RimScan.Rule.native.call.Short>
   <RimScan.Rule.native.call.Long>Mod này dùng loại mã mà RimScan không đọc được.</RimScan.Rule.native.call.Long>
   <RimScan.Rule.native.clipboard.Short>Thay đổi bộ nhớ tạm</RimScan.Rule.native.clipboard.Short>
   <RimScan.Rule.native.clipboard.Long>Mod này có thể thay đổi nội dung bạn đã sao chép.</RimScan.Rule.native.clipboard.Long>
-  <RimScan.Rule.native.load.Short>Nạp mã gốc</RimScan.Rule.native.load.Short>
+  <RimScan.Rule.native.load.Short>Nạp mã native</RimScan.Rule.native.load.Short>
   <RimScan.Rule.native.load.Long>Mod này có thể nạp thêm mã mà RimScan không đọc được.</RimScan.Rule.native.load.Long>
   <RimScan.Rule.native.memory.Short>Chạy mã máy</RimScan.Rule.native.memory.Short>
   <RimScan.Rule.native.memory.Long>Mod này có thể chạy mã máy ẩn, hoặc thay đổi chương trình khác.</RimScan.Rule.native.memory.Long>
-  <RimScan.Rule.native.file.Short>Có chương trình mã gốc</RimScan.Rule.native.file.Short>
+  <RimScan.Rule.native.file.Short>Có chương trình mã native</RimScan.Rule.native.file.Short>
   <RimScan.Rule.native.file.Long>Mod này đi kèm một chương trình hoặc thư viện mà RimScan không đọc được.</RimScan.Rule.native.file.Long>
   <RimScan.Rule.native.hidden.Short>Giấu mã thật</RimScan.Rule.native.hidden.Short>
   <RimScan.Rule.native.hidden.Long>Thứ mà mod này chạy có thể khác với thứ RimScan đọc được.</RimScan.Rule.native.hidden.Long>
@@ -140,11 +140,11 @@
   <RimScan.Rule.file.write.Long>Mod này có thể tạo hoặc thay đổi tệp trên máy tính của bạn.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Thay đổi cài đặt Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Mod này có thể thay đổi cài đặt trong Windows Registry.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Tìm mật khẩu</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Biết nơi lưu mật khẩu</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Mod này biết mật khẩu và thông tin đăng nhập được lưu ở đâu trên máy tính của bạn.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Khởi động cùng máy tính</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Biết cách khởi động cùng máy tính</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Mod này biết cách làm cho một thứ khởi động cùng máy tính của bạn.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Chạy trước trò chơi</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Biết cách chạy trước trò chơi</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Mod này biết cách chạy một thứ trước khi trò chơi và RimScan khởi động.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Dùng lệnh hệ thống</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Mod này chứa lệnh cho dòng lệnh hệ thống, loại lệnh có thể làm bất cứ điều gì trên máy tính của bạn.</RimScan.Rule.text.shell.Long>
@@ -194,8 +194,8 @@
   <RimScan.Note.depscian.rimtunes>Phát nhạc của riêng bạn. Mod có thể tải bài hát từ địa chỉ do bạn nhập, và mở hộp thoại chọn tệp của hệ thống để bạn chọn tệp. Đó là những chương trình duy nhất mà mod khởi chạy, và chúng tôi không tìm thấy đường nào từ việc tải về đến chúng.</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>Nạp các plugin của chính nó dưới dạng DLL từ thư mục Plugins khi trò chơi khởi động.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>Mở các thư mục chứa chân dung và âm thanh của nó khi bạn bấm một nút.</RimScan.Note.esvn.rpgdialog>
-  <RimScan.Note.ruyu.skillmaster>Đi kèm bản sao của các thư viện khác, như NAudio và Steamworks, là những thư viện dùng mã gốc. Bản thân mod không dùng chúng. Bản sao NAudio này không trùng với tệp chính thức nào mà chúng tôi biết.</RimScan.Note.ruyu.skillmaster>
+  <RimScan.Note.ruyu.skillmaster>Đi kèm bản sao của các thư viện khác, như NAudio và Steamworks, là những thư viện dùng mã native. Bản thân mod không dùng chúng. Bản sao NAudio này không trùng với tệp chính thức nào mà chúng tôi biết.</RimScan.Note.ruyu.skillmaster>
   <RimScan.Note.mlie.usethisinstead>Thay các mod cũ bằng mod mới hơn: nó thay đổi đăng ký và danh sách mod của bạn sau khi bạn xác nhận. Danh sách thay thế được tải từ mạng về, nên ai kiểm soát danh sách đó sẽ quyết định bạn được đề xuất gì.</RimScan.Note.mlie.usethisinstead>
-  <RimScan.Note.smashphil.vehicleframework>Có một trình nạp thư viện mã gốc và một trình chỉnh sửa hoạt ảnh cần đến nó. Mod không đi kèm thư viện mã gốc nào, và chúng tôi không tìm thấy gì sử dụng trình nạp này.</RimScan.Note.smashphil.vehicleframework>
+  <RimScan.Note.smashphil.vehicleframework>Có một trình nạp thư viện mã native và một trình chỉnh sửa hoạt ảnh cần đến nó. Mod không đi kèm thư viện mã native nào, và chúng tôi không tìm thấy gì sử dụng trình nạp này.</RimScan.Note.smashphil.vehicleframework>
   <RimScan.Note.m00nl1ght.worldtechlevel>Dùng một bộ khung dùng chung tên là Lunar, bộ khung này nạp DLL từ thư mục Lunar của mọi mod đang bật và lấy bản mới nhất. Vì vậy một mod khác có thể mang đến một DLL mà mod này sau đó sẽ chạy.</RimScan.Note.m00nl1ght.worldtechlevel>
 </LanguageData>

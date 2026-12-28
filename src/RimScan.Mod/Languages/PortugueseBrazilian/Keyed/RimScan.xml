@@ -71,7 +71,7 @@
   <RimScan.Settings.NothingHarmful>Nada suspeito foi encontrado. Isso não prova que um mod seja seguro.</RimScan.Settings.NothingHarmful>
   <RimScan.Settings.OpenModFolder>Abrir a pasta dele</RimScan.Settings.OpenModFolder>
   <RimScan.Settings.AskAgain>Perguntar de novo</RimScan.Settings.AskAgain>
-  <RimScan.Settings.OldLists>Listas antigas</RimScan.Settings.OldLists>
+  <RimScan.Settings.OldLists>Listas de mods antigas</RimScan.Settings.OldLists>
 
   <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
   <RimScan.Rule.process.start.Short>Iniciar programas</RimScan.Rule.process.start.Short>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Ele pode abrir uma página no seu navegador.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Acessar a internet</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Ele pode enviar e receber dados pela internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Contatar um endereço suspeito</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Ter um endereço suspeito</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Ele contém um endereço da web de um tipo muito usado para enviar dados roubados.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Contatar um servidor sem nome</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Ele contata um servidor pelo número em vez do nome. Serviços honestos raramente precisam disso.</RimScan.Rule.net.raw-address.Long>
@@ -100,7 +100,7 @@
   <RimScan.Rule.code.deserialize.Long>Ele lê dados de um jeito antigo que pode ser explorado para executar código.</RimScan.Rule.code.deserialize.Long>
   <RimScan.Rule.code.compile.Short>Criar código novo</RimScan.Rule.code.compile.Short>
   <RimScan.Rule.code.compile.Long>Ele pode transformar texto em código enquanto o jogo está rodando.</RimScan.Rule.code.compile.Long>
-  <RimScan.Rule.code.replace.Short>Alterar outro código</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Short>Alterar o código de outros</RimScan.Rule.code.replace.Short>
   <RimScan.Rule.code.replace.Long>Ele pode substituir código do jogo e de outros mods, em um nível mais profundo que os mods normais.</RimScan.Rule.code.replace.Long>
   <RimScan.Rule.code.generate.Short>Gerar código</RimScan.Rule.code.generate.Short>
   <RimScan.Rule.code.generate.Long>Ele cria pequenos trechos de código enquanto o jogo está rodando. Muitos mods fazem isso para ficar mais rápidos.</RimScan.Rule.code.generate.Long>
@@ -140,11 +140,11 @@
   <RimScan.Rule.file.write.Long>Ele pode criar ou alterar arquivos no seu computador.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Mudar configurações do Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Ele pode mudar configurações no registro do Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Encontrar senhas</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Saber onde ficam as senhas</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Ele sabe onde senhas e logins ficam guardados no seu computador.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Iniciar com o computador</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Saber iniciar com o computador</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Ele sabe como fazer algo iniciar junto com o seu computador.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Iniciar antes do jogo</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Saber iniciar antes do jogo</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Ele sabe como executar algo antes de o jogo e o RimScan iniciarem.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Usar comandos do sistema</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Ele contém comandos para o terminal do sistema, que podem fazer qualquer coisa no seu computador.</RimScan.Rule.text.shell.Long>
@@ -162,7 +162,7 @@
   <RimScan.Rule.combo.download-open-folder.Long>ele poderia baixar um arquivo e abrir algo em uma pasta do jogo.</RimScan.Rule.combo.download-open-folder.Long>
   <RimScan.Rule.combo.decode-open.Long>ele poderia desempacotar um arquivo oculto e abri-lo.</RimScan.Rule.combo.decode-open.Long>
   <RimScan.Rule.combo.steal.Long>é assim que funcionam os programas que roubam senhas.</RimScan.Rule.combo.steal.Long>
-  <RimScan.Rule.combo.webhook.Long>ele poderia enviar seus dados para um lugar muito usado para dados roubados.</RimScan.Rule.combo.webhook.Long>
+  <RimScan.Rule.combo.webhook.Long>ele poderia enviar seus dados para um lugar muito usado para receber dados roubados.</RimScan.Rule.combo.webhook.Long>
   <RimScan.Rule.combo.download-replace.Long>ele poderia baixar código e colocá-lo em outros mods.</RimScan.Rule.combo.download-replace.Long>
   <RimScan.Rule.combo.hidden-replace.Long>ele poderia colocar código oculto em outros mods.</RimScan.Rule.combo.hidden-replace.Long>
   <RimScan.Rule.combo.hidden-code.Long>ele poderia executar código oculto.</RimScan.Rule.combo.hidden-code.Long>

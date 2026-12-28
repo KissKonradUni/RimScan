@@ -22,8 +22,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Sembra pericolosa. Disattivala, a meno che tu non sappia perché lo fa.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Da controllare. Se hai dubbi, disattivala. Non viene cancellato nulla.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Controllato: abbiamo guardato il codice segnalato di questa esatta versione e non abbiamo trovato nulla di dannoso, quindi "Consenti" è già selezionato. Se ottiene nuove capacità, RimScan te lo dirà.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Controllato: abbiamo guardato la versione del {0} e non abbiamo trovato nulla di dannoso nel suo codice segnalato. Da allora è cambiata, ma RimScan non vi ha trovato nuove capacità, quindi "Consenti" è già selezionato.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Controllata: abbiamo guardato il codice segnalato di questa esatta versione e non abbiamo trovato nulla di dannoso, quindi "Consenti" è già selezionato. Se ottiene nuove capacità, RimScan te lo dirà.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Controllata: abbiamo guardato la versione del {0} e non abbiamo trovato nulla di dannoso nel suo codice segnalato. Da allora è cambiata, ma RimScan non vi ha trovato nuove capacità, quindi "Consenti" è già selezionato.</RimScan.Details.CheckedBefore>
   <RimScan.Details.Gained>Abbiamo guardato la versione del {0}. Da allora, questa mod ha ottenuto nuove capacità: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Novità dall'ultima volta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Hai aggiunto questa mod dopo l'ultima volta.</RimScan.Details.NewMod>
@@ -64,7 +64,7 @@
   <RimScan.Settings.YouDecided>La tua scelta</RimScan.Settings.YouDecided>
   <RimScan.Settings.Dangerous>Sembra pericolosa</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Da controllare</RimScan.Settings.WorthALook>
-  <RimScan.Settings.Checked>Controllato</RimScan.Settings.Checked>
+  <RimScan.Settings.Checked>Controllata</RimScan.Settings.Checked>
   <RimScan.Settings.Gained>Nuove capacità</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Consentita</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Solo questa volta</RimScan.Settings.AllowedOnce>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Può aprire una pagina nel tuo browser.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Andare online</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Può inviare e ricevere dati via Internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Contattare un indirizzo sospetto</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Includere un indirizzo sospetto</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Contiene un indirizzo web di un tipo usato spesso per inviare dati rubati.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Contattare un server senza nome</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Contatta un server usando il suo numero invece del nome. I servizi onesti ne hanno raramente bisogno.</RimScan.Rule.net.raw-address.Long>
@@ -140,18 +140,18 @@
   <RimScan.Rule.file.write.Long>Può creare o modificare file sul tuo computer.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Modificare impostazioni di Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Può modificare impostazioni nel registro di Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Trovare password</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Sapere dove sono le password</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Sa dove sono salvate le password e i dati di accesso sul tuo computer.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Avviarsi con il computer</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Sapere come avviarsi con il computer</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Sa come far avviare qualcosa insieme al tuo computer.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Avviarsi prima del gioco</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Sapere come avviarsi prima del gioco</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Sa come eseguire qualcosa prima che si avviino il gioco e RimScan.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Usare comandi di sistema</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Contiene comandi per la shell di sistema, che possono fare qualsiasi cosa sul tuo computer.</RimScan.Rule.text.shell.Long>
   <RimScan.Rule.mods.list.Short>Modificare la lista delle mod</RimScan.Rule.mods.list.Short>
   <RimScan.Rule.mods.list.Long>Può cambiare quali mod sono attive.</RimScan.Rule.mods.list.Long>
   <RimScan.Rule.rimscan.touch.Short>Interferire con RimScan</RimScan.Rule.rimscan.touch.Short>
-  <RimScan.Rule.rimscan.touch.Long>Sa dell'esistenza di RimScan. Una mod normale non ha motivo di farlo.</RimScan.Rule.rimscan.touch.Long>
+  <RimScan.Rule.rimscan.touch.Long>Sa dell'esistenza di RimScan. Una mod normale non ha motivo di interessarsene.</RimScan.Rule.rimscan.touch.Long>
 
   <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
   <RimScan.Rule.combo.download-start.Long>potrebbe scaricare un programma e avviarlo.</RimScan.Rule.combo.download-start.Long>

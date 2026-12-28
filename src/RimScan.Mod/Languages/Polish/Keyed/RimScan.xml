@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Może otworzyć stronę w twojej przeglądarce internetowej.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Łączenie z internetem</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Może wysyłać i odbierać dane przez internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Kontakt z podejrzanym adresem</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Podejrzany adres</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Zawiera adres internetowy takiego rodzaju, jakiego często używa się do wysyłania skradzionych danych.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Kontakt z serwerem bez nazwy</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Łączy się z serwerem po jego numerze zamiast po nazwie. Uczciwe usługi rzadko tego potrzebują.</RimScan.Rule.net.raw-address.Long>
@@ -140,11 +140,11 @@
   <RimScan.Rule.file.write.Long>Może tworzyć lub zmieniać pliki na twoim komputerze.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Zmienianie ustawień Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Może zmieniać ustawienia w rejestrze systemu Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Znajdowanie haseł</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Znajomość miejsca zapisu haseł</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Wie, gdzie na twoim komputerze są przechowywane hasła i dane logowania.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Start razem z komputerem</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Znajomość sposobu startu z komputerem</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Wie, jak sprawić, żeby coś uruchamiało się razem z twoim komputerem.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Start przed grą</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Znajomość sposobu startu przed grą</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Wie, jak uruchomić coś, zanim wystartują gra i RimScan.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Używanie poleceń systemowych</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Zawiera polecenia dla powłoki systemu, które mogą zrobić na twoim komputerze wszystko.</RimScan.Rule.text.shell.Long>
@@ -168,16 +168,16 @@
   <RimScan.Rule.combo.hidden-code.Long>mógłby uruchomić ukryty kod.</RimScan.Rule.combo.hidden-code.Long>
   <RimScan.Rule.combo.startup-file.Long>mógłby sprawić, że coś będzie się uruchamiać razem z twoim komputerem.</RimScan.Rule.combo.startup-file.Long>
   <RimScan.Rule.combo.startup-registry.Long>mógłby sprawić, że coś będzie się uruchamiać razem z Windows.</RimScan.Rule.combo.startup-registry.Long>
-  <RimScan.Rule.combo.startup-game.Long>mógłby sprawić, że coś uruchomi się przed grą, gdzie RimScan nie może tego zatrzymać.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.startup-game.Long>mógłby sprawić, że coś uruchomi się jeszcze przed grą, kiedy RimScan nie może tego zatrzymać.</RimScan.Rule.combo.startup-game.Long>
   <RimScan.Rule.combo.worm.Long>mógłby zmieniać mody i publikować je z twojego konta.</RimScan.Rule.combo.worm.Long>
   <RimScan.Rule.combo.reflection-decode.Long>ukrywa, z których części gry korzysta.</RimScan.Rule.combo.reflection-decode.Long>
-  <RimScan.Rule.combo.reflection-load.Long>ukrywa, co robi za pomocą kodu, który sam wczytał.</RimScan.Rule.combo.reflection-load.Long>
+  <RimScan.Rule.combo.reflection-load.Long>ukrywa, co robi z kodem, który sam wczytał.</RimScan.Rule.combo.reflection-load.Long>
   <RimScan.Rule.combo.reflection-net.Long>ukrywa, co robi z danymi z internetu.</RimScan.Rule.combo.reflection-net.Long>
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>Może uruchomić program, który tworzy portrety za pomocą AI. Uruchamia tylko ten, który wpiszesz w ustawieniach moda, i tylko wtedy, gdy poprosisz o portret.</RimScan.Note.bolphen.avatar>
-  <RimScan.Note.brrainz.achtung>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię przycisku wysyłania z gry, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry. Ukryte dane to mały obrazek, w pliku dla starej wersji.</RimScan.Note.brrainz.achtung>
-  <RimScan.Note.brrainz.cameraplus>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię przycisku wysyłania z gry, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry.</RimScan.Note.brrainz.cameraplus>
+  <RimScan.Note.brrainz.achtung>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię dostępnego w grze przycisku publikowania w Warsztacie, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry. Ukryte dane to mały obrazek, w pliku dla starej wersji.</RimScan.Note.brrainz.achtung>
+  <RimScan.Note.brrainz.cameraplus>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię dostępnego w grze przycisku publikowania w Warsztacie, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry.</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>Wczytuje dodatkowe pliki DLL z własnych folderów i z innych modów, które są do tego przygotowane. Jego edytor ma czat z AI, który łączy się tylko z serwerem wpisanym przez ciebie. Nie znaleźliśmy żadnej drogi od czatu do wczytywania.</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Może otworzyć dnSpy, narzędzie do czytania kodu. Uruchamia tylko program, który wpiszesz w ustawieniach moda, i tylko wtedy, gdy w to klikniesz.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
   <RimScan.Note.m00nl1ght.geologicallandforms>Korzysta ze wspólnego frameworka o nazwie Lunar, który wczytuje pliki DLL z folderów Lunar wszystkich aktywnych modów i wybiera najnowszy. Inny mod mógłby więc dostarczyć plik DLL, który ten mod potem uruchomi.</RimScan.Note.m00nl1ght.geologicallandforms>
@@ -190,7 +190,7 @@
   <RimScan.Note.zetrith.prepatcher>Zmienia w pamięci kod gry i innych modów, a potem wczytuje zmienioną wersję. Do tego właśnie służy. Może też pobrać listę modów z rentry.co, gdy wkleisz odnośnik, i jest ona odczytywana tylko jako lista.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>Zmienia w pamięci kod gry i innych modów, a potem wczytuje zmienioną wersję. Do tego właśnie służy. Może też pobrać listę modów z rentry.co, gdy wkleisz odnośnik, i jest ona odczytywana tylko jako lista.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>Zmienia w pamięci kod gry i innych modów. Do tego właśnie służy.</RimScan.Note.vortex.purepatcher>
-  <RimScan.Note.brrainz.rangefinder>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię przycisku wysyłania z gry, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry.</RimScan.Note.brrainz.rangefinder>
+  <RimScan.Note.brrainz.rangefinder>Pokazuje inne mody swojego autora i może je zasubskrybować, gdy w to klikniesz. Ta część to DLL wewnątrz innego DLL. Mod ma też kopię dostępnego w grze przycisku publikowania w Warsztacie, przeznaczoną dla autorów. Dostęp do sieci jest tylko w plikach dla starych wersji gry.</RimScan.Note.brrainz.rangefinder>
   <RimScan.Note.depscian.rimtunes>Odtwarza twoją własną muzykę. Może pobierać utwory z adresu, który wpiszesz, i otwiera systemowe okno wyboru plików. Te okna to jedyne programy, które uruchamia, i nie znaleźliśmy drogi od pobierania do nich.</RimScan.Note.depscian.rimtunes>
   <RimScan.Note.krkr.rocketman>Przy starcie gry wczytuje własne wtyczki jako pliki DLL ze swojego folderu Plugins.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>Otwiera swoje foldery z portretami i dźwiękami, gdy klikniesz przycisk.</RimScan.Note.esvn.rpgdialog>

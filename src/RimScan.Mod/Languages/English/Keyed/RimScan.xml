@@ -10,20 +10,20 @@
   <RimScan.Warning.TurnOff>Turn off</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Allow this time</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Allow</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>An allow stays until the mod can do something new.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>A mod that you allow stays allowed until it can do something new.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Allow low-risk mods</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Close the game</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continue loading</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Restart without the mods you turned off</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Your mod list is saved first: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Other mods need this one: {0}</RimScan.Warning.NeedsMod>
-  <RimScan.Warning.NotFirst>RimScan is not the first mod in your list. Mods above it can start before it checks them: {0}</RimScan.Warning.NotFirst>
+  <RimScan.Warning.NotFirst>RimScan is not the first mod in your list. Mods above RimScan can start before it checks them: {0}</RimScan.Warning.NotFirst>
 
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Looks dangerous. Turn it off, unless you know why it does this.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Worth a look. If you are not sure, turn it off. Nothing gets deleted.</RimScan.Details.WorthALook>
   <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so "Allow" is already selected. If it gains new abilities, RimScan tells you.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It was changed since then, but RimScan found no new abilities in it, so "Allow" is already selected.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It has changed since then, but RimScan found no new abilities in it, so "Allow" is already selected.</RimScan.Details.CheckedBefore>
   <RimScan.Details.Gained>We looked at the version from {0}. Since then, this mod gained new abilities: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>New since the last time:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>You added this mod since the last time.</RimScan.Details.NewMod>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>It can open a page in your web browser.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Go online</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>It can send and receive data over the internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Contact a suspicious address</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Contain a suspicious address</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>It contains a web address of a kind that is often used to send stolen data.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Contact a nameless server</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>It contacts a server by its number instead of its name. Honest services rarely need that.</RimScan.Rule.net.raw-address.Long>
@@ -123,7 +123,7 @@
   <RimScan.Rule.file.unreadable.Short>Contain an unreadable file</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>One of its files could not be read. That can be an accident, or on purpose.</RimScan.Rule.file.unreadable.Long>
   <RimScan.Rule.file.dead-link.Short>Contain a dead link</RimScan.Rule.file.dead-link.Short>
-  <RimScan.Rule.file.dead-link.Long>One of its files is only a link that leads nowhere. The game cannot load it either, so this is usually a mistake of the author.</RimScan.Rule.file.dead-link.Long>
+  <RimScan.Rule.file.dead-link.Long>One of its files is only a link that leads nowhere. The game cannot load it either, so this is usually the author's mistake.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Contain a disguised program</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>It contains a program that pretends to be another kind of file, such as a picture.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Contain a script</RimScan.Rule.file.script.Short>
@@ -140,11 +140,11 @@
   <RimScan.Rule.file.write.Long>It can create or change files on your computer.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Change Windows settings</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>It can change settings in the Windows registry.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Find passwords</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Know where passwords are</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>It knows where passwords and logins are stored on your computer.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Start with the computer</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Know how to start with the computer</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>It knows how to make something start together with your computer.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Start before the game</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Know how to start before the game</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>It knows how to run something before the game and RimScan start.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Use system commands</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>It contains commands for the system shell, which can do anything on your computer.</RimScan.Rule.text.shell.Long>

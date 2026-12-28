@@ -54,7 +54,7 @@
   <!-- The page in the mod settings -->
   <RimScan.Settings.First>El primero en la lista de mods</RimScan.Settings.First>
   <RimScan.Settings.NotFirst>No es el primero de la lista de mods</RimScan.Settings.NotFirst>
-  <RimScan.Settings.Flagged>Marcados ({0})</RimScan.Settings.Flagged>
+  <RimScan.Settings.Flagged>Señalados ({0})</RimScan.Settings.Flagged>
   <RimScan.Settings.Notable>A tener en cuenta ({0})</RimScan.Settings.Notable>
   <RimScan.Settings.Clean>Nada encontrado ({0})</RimScan.Settings.Clean>
   <RimScan.Settings.Search>Buscar</RimScan.Settings.Search>
@@ -71,7 +71,7 @@
   <RimScan.Settings.NothingHarmful>No se encontró nada sospechoso. Eso no demuestra que un mod sea seguro.</RimScan.Settings.NothingHarmful>
   <RimScan.Settings.OpenModFolder>Abrir su carpeta</RimScan.Settings.OpenModFolder>
   <RimScan.Settings.AskAgain>Preguntarme de nuevo</RimScan.Settings.AskAgain>
-  <RimScan.Settings.OldLists>Listas antiguas</RimScan.Settings.OldLists>
+  <RimScan.Settings.OldLists>Listas de mods antiguas</RimScan.Settings.OldLists>
 
   <!-- What a mod can do. Short: a few words for a list like "Go online, start programs". Long: a full sentence about the mod. -->
   <RimScan.Rule.process.start.Short>Iniciar programas</RimScan.Rule.process.start.Short>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Puede abrir una página en tu navegador.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Conectarse a internet</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Puede enviar y recibir datos por internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Contactar una dirección sospechosa</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Tener una dirección sospechosa</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Contiene una dirección web de un tipo que se usa a menudo para enviar datos robados.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Contactar un servidor sin nombre</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Contacta un servidor usando su número en vez de su nombre. Los servicios legítimos rara vez necesitan hacerlo.</RimScan.Rule.net.raw-address.Long>
@@ -100,7 +100,7 @@
   <RimScan.Rule.code.deserialize.Long>Lee datos de una forma antigua que se puede aprovechar para ejecutar código.</RimScan.Rule.code.deserialize.Long>
   <RimScan.Rule.code.compile.Short>Crear código nuevo</RimScan.Rule.code.compile.Short>
   <RimScan.Rule.code.compile.Long>Puede convertir texto en código mientras el juego está en marcha.</RimScan.Rule.code.compile.Long>
-  <RimScan.Rule.code.replace.Short>Cambiar otro código</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Short>Cambiar código ajeno</RimScan.Rule.code.replace.Short>
   <RimScan.Rule.code.replace.Long>Puede reemplazar código del juego y de otros mods, a un nivel más profundo que los mods normales.</RimScan.Rule.code.replace.Long>
   <RimScan.Rule.code.generate.Short>Generar código</RimScan.Rule.code.generate.Short>
   <RimScan.Rule.code.generate.Long>Crea pequeños fragmentos de código mientras el juego está en marcha. Muchos mods lo hacen para ir más rápido.</RimScan.Rule.code.generate.Long>
@@ -134,17 +134,17 @@
   <RimScan.Rule.hidden.code.Long>Su código está escrito de una forma que engaña a herramientas como RimScan.</RimScan.Rule.hidden.code.Long>
   <RimScan.Rule.hidden.reflection.Short>Buscar cosas por su nombre</RimScan.Rule.hidden.reflection.Short>
   <RimScan.Rule.hidden.reflection.Long>Busca partes del juego usando nombres que RimScan no puede ver. Muchos mods lo hacen.</RimScan.Rule.hidden.reflection.Long>
-  <RimScan.Rule.hidden.decode.Short>Descodificar datos</RimScan.Rule.hidden.decode.Short>
-  <RimScan.Rule.hidden.decode.Long>Puede descodificar o descifrar datos.</RimScan.Rule.hidden.decode.Long>
+  <RimScan.Rule.hidden.decode.Short>Decodificar datos</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Long>Puede decodificar o descifrar datos.</RimScan.Rule.hidden.decode.Long>
   <RimScan.Rule.file.write.Short>Escribir archivos</RimScan.Rule.file.write.Short>
   <RimScan.Rule.file.write.Long>Puede crear o cambiar archivos en tu computadora.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Cambiar la configuración de Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Puede cambiar la configuración en el registro de Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Buscar contraseñas</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Saber dónde están las contraseñas</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Sabe dónde se guardan las contraseñas y los datos de inicio de sesión en tu computadora.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Arrancar con la computadora</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Saber arrancar con la computadora</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Sabe cómo hacer que algo arranque junto con tu computadora.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Arrancar antes que el juego</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Saber arrancar antes que el juego</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Sabe cómo ejecutar algo antes de que se inicien el juego y RimScan.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Usar comandos del sistema</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Contiene comandos para la consola del sistema, que pueden hacer cualquier cosa en tu computadora.</RimScan.Rule.text.shell.Long>
@@ -185,7 +185,7 @@
   <RimScan.Note.brrainz.harmony>La biblioteca que usa la mayoría de los mods para cambiar el juego. Carga una segunda DLL que viene con ella y usa una parte del entorno de ejecución del juego que reemplaza código. Para eso sirve.</RimScan.Note.brrainz.harmony>
   <RimScan.Note.unlimitedhugs.hugslib>Puede subir el registro del juego a GitHub después de preguntarte, y puede abrir el archivo de registro o una carpeta. Otros mods pueden usarlo para iniciar programas. No encontramos ninguna forma de pasar de la subida al inicio de programas.</RimScan.Note.unlimitedhugs.hugslib>
   <RimScan.Note.m00nl1ght.mappreview>Usa el framework Lunar, que carga las DLL de las carpetas Lunar de todos los mods activos y elige la más nueva. También puede subir el registro del juego a GitHub o paste.gg, después de preguntarte. No encontramos ninguna forma de pasar de la subida a la carga.</RimScan.Note.m00nl1ght.mappreview>
-  <RimScan.Note.nova.mapsaver>Viene con la biblioteca JSON Newtonsoft.Json, que descodifica datos y usa reflexión. Es normal en esta biblioteca, pero esta copia no es uno de los archivos oficiales que conocemos.</RimScan.Note.nova.mapsaver>
+  <RimScan.Note.nova.mapsaver>Viene con la biblioteca JSON Newtonsoft.Json, que decodifica datos y usa reflexión. Es normal en esta biblioteca, pero esta copia no es uno de los archivos oficiales que conocemos.</RimScan.Note.nova.mapsaver>
   <RimScan.Note.vr.missilegirl>Carga sus propios complementos como DLL. También contiene copias de archivos del motor del juego, que causan la mayoría de estos hallazgos. No encontramos nada que los cargue, pero no pudimos demostrar que sean los archivos originales.</RimScan.Note.vr.missilegirl>
   <RimScan.Note.zetrith.prepatcher>Cambia en la memoria el código del juego y de otros mods, y después carga la versión modificada. Para eso sirve. También puede descargar una lista de mods de rentry.co cuando pegas un enlace, y eso solo se lee como una lista.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>Cambia en la memoria el código del juego y de otros mods, y después carga la versión modificada. Para eso sirve. También puede descargar una lista de mods de rentry.co cuando pegas un enlace, y eso solo se lee como una lista.</RimScan.Note.jikulopo.prepatcher>

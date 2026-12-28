@@ -25,7 +25,7 @@
   <RimScan.Details.Checked>已查看：我們看過這個版本中被標記的程式碼，沒有發現有害內容，所以已預先選取「允許」。如果它獲得新的能力，RimScan 會告訴你。</RimScan.Details.Checked>
   <RimScan.Details.CheckedBefore>已查看：我們看過 {0} 的版本，在被標記的程式碼中沒有發現有害內容。它在那之後有變化，但 RimScan 沒有發現新的能力，所以已預先選取「允許」。</RimScan.Details.CheckedBefore>
   <RimScan.Details.Gained>我們看過 {0} 的版本。從那以後，這個模組獲得了新的能力：{1}</RimScan.Details.Gained>
-  <RimScan.Details.NewAbilities>比起上次新增的能力：</RimScan.Details.NewAbilities>
+  <RimScan.Details.NewAbilities>自上次以來新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>這個模組是你在上次之後加入的。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>這個模組在上次之後更新過。</RimScan.Details.Updated>
   <RimScan.Details.UpdatedSame>這個模組自上次以來有更新。RimScan 沒有在其中發現新的能力。</RimScan.Details.UpdatedSame>
@@ -39,12 +39,12 @@
   <RimScan.Details.AuthorUnchecked>這個說法是否屬實，還沒有人查證過。</RimScan.Details.AuthorUnchecked>
   <RimScan.Details.ShowTechnical>顯示技術細節</RimScan.Details.ShowTechnical>
   <RimScan.Details.HideTechnical>隱藏技術細節</RimScan.Details.HideTechnical>
-  <RimScan.Details.AndMore>以及另外 {0} 項</RimScan.Details.AndMore>
+  <RimScan.Details.AndMore>以及另外 {0} 個模組</RimScan.Details.AndMore>
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan 不得不重新啟動遊戲</RimScan.Restarted.Title>
   <RimScan.Restarted.About>{0} 比其他模組更早啟動，只有關閉遊戲才能及時阻止它。它沒有執行。遊戲現在以不載入它的狀態重新開啟，讓你做決定。</RimScan.Restarted.About>
-  <RimScan.Restarted.WithMods>帶模組重新啟動</RimScan.Restarted.WithMods>
+  <RimScan.Restarted.WithMods>載入我的模組並重新啟動</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
   <RimScan.Checking.Title>正在檢查你的模組</RimScan.Checking.Title>
@@ -55,7 +55,7 @@
   <RimScan.Settings.First>排在模組清單第一位</RimScan.Settings.First>
   <RimScan.Settings.NotFirst>未排在模組清單第一位</RimScan.Settings.NotFirst>
   <RimScan.Settings.Flagged>已標記（{0}）</RimScan.Settings.Flagged>
-  <RimScan.Settings.Notable>值得注意（{0}）</RimScan.Settings.Notable>
+  <RimScan.Settings.Notable>其他發現（{0}）</RimScan.Settings.Notable>
   <RimScan.Settings.Clean>未發現問題（{0}）</RimScan.Settings.Clean>
   <RimScan.Settings.Search>搜尋</RimScan.Settings.Search>
   <RimScan.Settings.Mod>模組</RimScan.Settings.Mod>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>它能在你的網頁瀏覽器中開啟網頁。</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>連上網路</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>它能透過網際網路傳送和接收資料。</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>聯絡可疑位址</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>包含可疑位址</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>它含有一個網址，這類網址常被用來傳送竊取的資料。</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>聯絡無名伺服器</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>它用數字位址而不是名稱來連線到伺服器。正當的服務很少需要這樣做。</RimScan.Rule.net.raw-address.Long>
@@ -140,18 +140,18 @@
   <RimScan.Rule.file.write.Long>它能在你的電腦上建立或修改檔案。</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>修改 Windows 設定</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>它能修改 Windows 登錄檔中的設定。</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>尋找密碼</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>知道密碼存放在哪裡</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>它知道你電腦上的密碼和登入資料存放在哪裡。</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>隨電腦啟動</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>知道如何隨電腦啟動</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>它知道如何讓某個東西隨著電腦一起啟動。</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>在遊戲之前啟動</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>知道如何在遊戲之前啟動</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>它知道如何讓某個東西在遊戲和 RimScan 啟動前執行。</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>使用系統指令</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>它含有系統命令列的指令，這類指令能在你的電腦上做任何事。</RimScan.Rule.text.shell.Long>
   <RimScan.Rule.mods.list.Short>修改模組清單</RimScan.Rule.mods.list.Short>
   <RimScan.Rule.mods.list.Long>它能變更啟用哪些模組。</RimScan.Rule.mods.list.Long>
   <RimScan.Rule.rimscan.touch.Short>干擾 RimScan</RimScan.Rule.rimscan.touch.Short>
-  <RimScan.Rule.rimscan.touch.Long>它知道 RimScan 的存在。正常的模組沒有理由這樣。</RimScan.Rule.rimscan.touch.Long>
+  <RimScan.Rule.rimscan.touch.Long>它知道 RimScan 的存在。正常的模組沒有理由知道它。</RimScan.Rule.rimscan.touch.Long>
 
   <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
   <RimScan.Rule.combo.download-start.Long>它有可能下載一個程式並啟動它。</RimScan.Rule.combo.download-start.Long>

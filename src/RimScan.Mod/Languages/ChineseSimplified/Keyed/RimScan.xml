@@ -39,7 +39,7 @@
   <RimScan.Details.AuthorUnchecked>这一说法是否属实，还没有人核实过。</RimScan.Details.AuthorUnchecked>
   <RimScan.Details.ShowTechnical>显示技术细节</RimScan.Details.ShowTechnical>
   <RimScan.Details.HideTechnical>隐藏技术细节</RimScan.Details.HideTechnical>
-  <RimScan.Details.AndMore>以及另外 {0} 项</RimScan.Details.AndMore>
+  <RimScan.Details.AndMore>以及另外 {0} 个 Mod</RimScan.Details.AndMore>
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan 不得不重启游戏</RimScan.Restarted.Title>
@@ -55,7 +55,7 @@
   <RimScan.Settings.First>排在 Mod 列表首位</RimScan.Settings.First>
   <RimScan.Settings.NotFirst>未排在 Mod 列表首位</RimScan.Settings.NotFirst>
   <RimScan.Settings.Flagged>已标记（{0}）</RimScan.Settings.Flagged>
-  <RimScan.Settings.Notable>值得注意（{0}）</RimScan.Settings.Notable>
+  <RimScan.Settings.Notable>其他发现（{0}）</RimScan.Settings.Notable>
   <RimScan.Settings.Clean>未发现问题（{0}）</RimScan.Settings.Clean>
   <RimScan.Settings.Search>搜索</RimScan.Settings.Search>
   <RimScan.Settings.Mod>Mod</RimScan.Settings.Mod>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>它能在你的浏览器中打开网页。</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>连接网络</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>它能通过互联网发送和接收数据。</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>联系可疑地址</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>包含可疑地址</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>它包含一个网址，这类网址常被用来发送窃取的数据。</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>联系无名服务器</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>它用数字地址而不是名称来连接服务器。正规的服务很少需要这样做。</RimScan.Rule.net.raw-address.Long>
@@ -140,18 +140,18 @@
   <RimScan.Rule.file.write.Long>它能在你的电脑上创建或修改文件。</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>修改 Windows 设置</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>它能修改 Windows 注册表中的设置。</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>查找密码</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>知道密码存放在哪里</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>它知道你电脑上的密码和登录信息存放在哪里。</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>随电脑启动</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>知道如何随电脑启动</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>它知道如何让某个东西随电脑一起启动。</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>在游戏之前启动</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>知道如何在游戏之前启动</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>它知道如何让某个东西在游戏和 RimScan 启动之前运行。</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>使用系统命令</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>它包含系统命令行的命令，这类命令能在你的电脑上做任何事。</RimScan.Rule.text.shell.Long>
   <RimScan.Rule.mods.list.Short>修改 Mod 列表</RimScan.Rule.mods.list.Short>
   <RimScan.Rule.mods.list.Long>它能更改启用哪些 Mod。</RimScan.Rule.mods.list.Long>
   <RimScan.Rule.rimscan.touch.Short>干扰 RimScan</RimScan.Rule.rimscan.touch.Short>
-  <RimScan.Rule.rimscan.touch.Long>它知道 RimScan 的存在。正常的 Mod 没有理由这样。</RimScan.Rule.rimscan.touch.Long>
+  <RimScan.Rule.rimscan.touch.Long>它知道 RimScan 的存在。正常的 Mod 没有理由知道它。</RimScan.Rule.rimscan.touch.Long>
 
   <!-- What two of these mean together. They come after "Together:", see Details.Together. -->
   <RimScan.Rule.combo.download-start.Long>它有可能下载一个程序并启动它。</RimScan.Rule.combo.download-start.Long>
@@ -170,9 +170,9 @@
   <RimScan.Rule.combo.startup-registry.Long>它有可能让某个东西随 Windows 一起启动。</RimScan.Rule.combo.startup-registry.Long>
   <RimScan.Rule.combo.startup-game.Long>它有可能让某个东西在游戏之前运行，而 RimScan 无法在那时阻止它。</RimScan.Rule.combo.startup-game.Long>
   <RimScan.Rule.combo.worm.Long>它有可能修改 Mod，并用你的账号发布出去。</RimScan.Rule.combo.worm.Long>
-  <RimScan.Rule.combo.reflection-decode.Long>它隐藏了自己使用了游戏的哪些部分。</RimScan.Rule.combo.reflection-decode.Long>
+  <RimScan.Rule.combo.reflection-decode.Long>它隐藏了自己用到了游戏的哪些部分。</RimScan.Rule.combo.reflection-decode.Long>
   <RimScan.Rule.combo.reflection-load.Long>它隐藏了自己用自行载入的代码做了什么。</RimScan.Rule.combo.reflection-load.Long>
-  <RimScan.Rule.combo.reflection-net.Long>它隐藏了自己用来自网络的数据做了什么。</RimScan.Rule.combo.reflection-net.Long>
+  <RimScan.Rule.combo.reflection-net.Long>它隐藏了自己拿来自网络的数据做了什么。</RimScan.Rule.combo.reflection-net.Long>
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>能启动一个用 AI 制作肖像的程序。它只启动你在其设置中填写的那个程序，而且只在你要求生成肖像时启动。</RimScan.Note.bolphen.avatar>

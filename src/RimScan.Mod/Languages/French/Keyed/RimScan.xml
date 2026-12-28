@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Désactiver</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Autoriser cette fois</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Autoriser</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Une autorisation reste valable jusqu'à ce que le mod puisse faire autre chose.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Une autorisation reste valable jusqu'à ce que le mod puisse faire quelque chose de nouveau.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Autoriser les mods peu risqués</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Quitter le jeu</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continuer le chargement</RimScan.Warning.Continue>
@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Il peut ouvrir une page dans votre navigateur web.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Aller sur Internet</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Il peut envoyer et recevoir des données par Internet.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Contacter une adresse suspecte</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Contenir une adresse suspecte</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>Il contient une adresse web d'un type souvent utilisé pour envoyer des données volées.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Contacter un serveur sans nom</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Il contacte un serveur par son numéro au lieu de son nom. Les services honnêtes en ont rarement besoin.</RimScan.Rule.net.raw-address.Long>
@@ -100,7 +100,7 @@
   <RimScan.Rule.code.deserialize.Long>Il lit des données d'une ancienne manière qui peut être détournée pour exécuter du code.</RimScan.Rule.code.deserialize.Long>
   <RimScan.Rule.code.compile.Short>Créer du nouveau code</RimScan.Rule.code.compile.Short>
   <RimScan.Rule.code.compile.Long>Il peut transformer du texte en code pendant que le jeu tourne.</RimScan.Rule.code.compile.Long>
-  <RimScan.Rule.code.replace.Short>Modifier d'autres parties du code</RimScan.Rule.code.replace.Short>
+  <RimScan.Rule.code.replace.Short>Modifier le code des autres</RimScan.Rule.code.replace.Short>
   <RimScan.Rule.code.replace.Long>Il peut remplacer du code du jeu et d'autres mods, plus en profondeur que les mods habituels.</RimScan.Rule.code.replace.Long>
   <RimScan.Rule.code.generate.Short>Générer du code</RimScan.Rule.code.generate.Short>
   <RimScan.Rule.code.generate.Long>Il fabrique de petits morceaux de code pendant que le jeu tourne. Beaucoup de mods le font pour être plus rapides.</RimScan.Rule.code.generate.Long>
@@ -140,11 +140,11 @@
   <RimScan.Rule.file.write.Long>Il peut créer ou modifier des fichiers sur votre ordinateur.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Modifier les réglages de Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Il peut modifier des réglages dans le registre de Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Trouver des mots de passe</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Savoir où sont les mots de passe</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Il sait où les mots de passe et les identifiants sont enregistrés sur votre ordinateur.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Démarrer avec l'ordinateur</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Savoir démarrer avec l'ordinateur</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Il sait comment faire démarrer quelque chose en même temps que votre ordinateur.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Démarrer avant le jeu</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Savoir démarrer avant le jeu</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Il sait comment exécuter quelque chose avant le démarrage du jeu et de RimScan.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Utiliser des commandes système</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>Il contient des commandes pour l'interpréteur de commandes du système, qui peuvent tout faire sur votre ordinateur.</RimScan.Rule.text.shell.Long>
@@ -181,12 +181,12 @@
   <RimScan.Note.hailuan.customquestframework>Charge des DLL supplémentaires depuis ses propres dossiers, et depuis d'autres mods conçus pour lui. Son éditeur a un chat IA, qui communique seulement avec le serveur que vous indiquez. Nous n'avons trouvé aucun moyen de passer du chat au chargement.</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Peut ouvrir dnSpy, un outil pour lire du code. Il lance uniquement le programme que vous indiquez dans ses options, et seulement quand vous cliquez dessus.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
   <RimScan.Note.m00nl1ght.geologicallandforms>Utilise un framework partagé appelé Lunar, qui charge des DLL depuis les dossiers Lunar de tous les mods actifs et prend la plus récente. Un autre mod pourrait donc apporter une DLL que celui-ci exécute ensuite.</RimScan.Note.m00nl1ght.geologicallandforms>
-  <RimScan.Note.telefonmast.graphicssettings>Sa fenêtre d'options est constituée de DLL supplémentaires, qu'il charge depuis son propre dossier Resources. Leurs noms sont écrits dans le code. Le fichier illisible est un reste de la fabrication du mod, et le jeu ne le charge jamais.</RimScan.Note.telefonmast.graphicssettings>
+  <RimScan.Note.telefonmast.graphicssettings>Sa fenêtre d'options est constituée de DLL supplémentaires, qu'il charge depuis son propre dossier Resources. Leurs noms sont écrits dans le code. Le fichier illisible est un reste de la compilation du mod, et le jeu ne le charge jamais.</RimScan.Note.telefonmast.graphicssettings>
   <RimScan.Note.brrainz.harmony>La bibliothèque que la plupart des mods utilisent pour modifier le jeu. Elle charge une seconde DLL fournie avec elle, et utilise une partie de l'environnement d'exécution du jeu qui remplace du code. C'est son but.</RimScan.Note.brrainz.harmony>
   <RimScan.Note.unlimitedhugs.hugslib>Peut envoyer le journal du jeu sur GitHub après vous l'avoir demandé, et peut ouvrir le fichier journal ou un dossier. D'autres mods peuvent s'en servir pour lancer des programmes. Nous n'avons trouvé aucun moyen de passer de l'envoi au lancement.</RimScan.Note.unlimitedhugs.hugslib>
   <RimScan.Note.m00nl1ght.mappreview>Utilise le framework Lunar, qui charge des DLL depuis les dossiers Lunar de tous les mods actifs et prend la plus récente. Il peut aussi envoyer le journal du jeu sur GitHub ou paste.gg, après vous l'avoir demandé. Nous n'avons trouvé aucun moyen de passer de l'envoi au chargement.</RimScan.Note.m00nl1ght.mappreview>
   <RimScan.Note.nova.mapsaver>Contient la bibliothèque JSON Newtonsoft.Json, qui décode des données et utilise la réflexion. C'est normal pour cette bibliothèque, mais cette copie ne fait pas partie des fichiers officiels que nous connaissons.</RimScan.Note.nova.mapsaver>
-  <RimScan.Note.vr.missilegirl>Charge ses propres extensions sous forme de DLL. Il contient aussi des copies de fichiers du moteur du jeu, qui causent la plupart de ces résultats. Nous n'avons rien trouvé qui les charge, mais nous n'avons pas pu prouver que ce sont les fichiers d'origine.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.vr.missilegirl>Charge ses propres extensions sous forme de DLL. Il contient aussi des copies de fichiers du moteur du jeu, qui causent la plupart de ces signalements. Nous n'avons rien trouvé qui les charge, mais nous n'avons pas pu prouver que ce sont les fichiers d'origine.</RimScan.Note.vr.missilegirl>
   <RimScan.Note.zetrith.prepatcher>Modifie en mémoire le code du jeu et d'autres mods, puis charge la version modifiée. C'est son but. Il peut aussi télécharger une liste de mods depuis rentry.co quand vous collez un lien, et celle-ci est seulement lue comme une liste.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>Modifie en mémoire le code du jeu et d'autres mods, puis charge la version modifiée. C'est son but. Il peut aussi télécharger une liste de mods depuis rentry.co quand vous collez un lien, et celle-ci est seulement lue comme une liste.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>Modifie en mémoire le code du jeu et d'autres mods. C'est son but.</RimScan.Note.vortex.purepatcher>
@@ -195,7 +195,7 @@
   <RimScan.Note.krkr.rocketman>Charge ses propres extensions sous forme de DLL depuis son dossier Plugins au démarrage du jeu.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>Ouvre ses dossiers de portraits et de sons quand vous cliquez sur un bouton.</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>Contient des copies d'autres bibliothèques, comme NAudio et Steamworks, qui utilisent du code natif. Le mod lui-même ne les utilise pas. La copie de NAudio ne fait pas partie des fichiers officiels que nous connaissons.</RimScan.Note.ruyu.skillmaster>
-  <RimScan.Note.mlie.usethisinstead>Remplace d'anciens mods par des plus récents : il modifie vos abonnements et la liste de mods après votre confirmation. La liste des remplacements est téléchargée, donc la personne qui contrôle cette liste décide de ce qui est proposé.</RimScan.Note.mlie.usethisinstead>
+  <RimScan.Note.mlie.usethisinstead>Remplace d'anciens mods par de plus récents : il modifie vos abonnements et la liste de mods après votre confirmation. La liste des remplacements est téléchargée, donc la personne qui contrôle cette liste décide de ce qui est proposé.</RimScan.Note.mlie.usethisinstead>
   <RimScan.Note.smashphil.vehicleframework>Dispose d'un chargeur de bibliothèques natives et d'un éditeur d'animations qui en demande une. Aucune bibliothèque native n'est fournie avec le mod, et nous n'avons rien trouvé qui utilise ce chargeur.</RimScan.Note.smashphil.vehicleframework>
   <RimScan.Note.m00nl1ght.worldtechlevel>Utilise un framework partagé appelé Lunar, qui charge des DLL depuis les dossiers Lunar de tous les mods actifs et prend la plus récente. Un autre mod pourrait donc apporter une DLL que celui-ci exécute ensuite.</RimScan.Note.m00nl1ght.worldtechlevel>
 </LanguageData>

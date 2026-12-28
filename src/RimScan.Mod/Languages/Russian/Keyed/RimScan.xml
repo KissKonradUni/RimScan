@@ -82,7 +82,7 @@
   <RimScan.Rule.net.open-page.Long>Он может открыть страницу в вашем браузере.</RimScan.Rule.net.open-page.Long>
   <RimScan.Rule.net.any.Short>Выход в интернет</RimScan.Rule.net.any.Short>
   <RimScan.Rule.net.any.Long>Он может отправлять и получать данные через интернет.</RimScan.Rule.net.any.Long>
-  <RimScan.Rule.net.webhook.Short>Связь с подозрительным адресом</RimScan.Rule.net.webhook.Short>
+  <RimScan.Rule.net.webhook.Short>Подозрительный адрес</RimScan.Rule.net.webhook.Short>
   <RimScan.Rule.net.webhook.Long>В нём есть веб-адрес такого типа, который часто используют для отправки украденных данных.</RimScan.Rule.net.webhook.Long>
   <RimScan.Rule.net.raw-address.Short>Связь с безымянным сервером</RimScan.Rule.net.raw-address.Short>
   <RimScan.Rule.net.raw-address.Long>Он обращается к серверу по номеру, а не по имени. Честным сервисам это редко нужно.</RimScan.Rule.net.raw-address.Long>
@@ -134,17 +134,17 @@
   <RimScan.Rule.hidden.code.Long>Его код написан так, что обманывает инструменты вроде RimScan.</RimScan.Rule.hidden.code.Long>
   <RimScan.Rule.hidden.reflection.Short>Поиск по имени</RimScan.Rule.hidden.reflection.Short>
   <RimScan.Rule.hidden.reflection.Long>Он ищет части игры по именам, которые RimScan не видит. Многие моды так делают.</RimScan.Rule.hidden.reflection.Long>
-  <RimScan.Rule.hidden.decode.Short>Расшифровка данных</RimScan.Rule.hidden.decode.Short>
+  <RimScan.Rule.hidden.decode.Short>Декодирование данных</RimScan.Rule.hidden.decode.Short>
   <RimScan.Rule.hidden.decode.Long>Он может декодировать или расшифровывать данные.</RimScan.Rule.hidden.decode.Long>
   <RimScan.Rule.file.write.Short>Запись файлов</RimScan.Rule.file.write.Short>
   <RimScan.Rule.file.write.Long>Он может создавать или изменять файлы на вашем компьютере.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Изменение настроек Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Он может изменять настройки в реестре Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Поиск паролей</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Знание, где хранятся пароли</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Он знает, где на вашем компьютере хранятся пароли и логины.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Запуск вместе с компьютером</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Знание, как запуститься вместе с компьютером</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Он знает, как сделать так, чтобы что-то запускалось вместе с компьютером.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Запуск раньше игры</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>Знание, как запуститься раньше игры</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Он знает, как запустить что-то раньше, чем запустятся игра и RimScan.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Системные команды</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>В нём есть команды для командной строки системы, а ими можно сделать на вашем компьютере что угодно.</RimScan.Rule.text.shell.Long>
@@ -168,7 +168,7 @@
   <RimScan.Rule.combo.hidden-code.Long>так он мог бы запустить скрытый код.</RimScan.Rule.combo.hidden-code.Long>
   <RimScan.Rule.combo.startup-file.Long>так он мог бы сделать, чтобы что-то запускалось вместе с компьютером.</RimScan.Rule.combo.startup-file.Long>
   <RimScan.Rule.combo.startup-registry.Long>так он мог бы сделать, чтобы что-то запускалось вместе с Windows.</RimScan.Rule.combo.startup-registry.Long>
-  <RimScan.Rule.combo.startup-game.Long>так он мог бы сделать, чтобы что-то запускалось раньше игры, где RimScan не может это остановить.</RimScan.Rule.combo.startup-game.Long>
+  <RimScan.Rule.combo.startup-game.Long>так он мог бы сделать, чтобы что-то запускалось ещё до игры, когда RimScan не может этому помешать.</RimScan.Rule.combo.startup-game.Long>
   <RimScan.Rule.combo.worm.Long>так он мог бы изменить моды и опубликовать их от имени вашего аккаунта.</RimScan.Rule.combo.worm.Long>
   <RimScan.Rule.combo.reflection-decode.Long>он скрывает, какие части игры использует.</RimScan.Rule.combo.reflection-decode.Long>
   <RimScan.Rule.combo.reflection-load.Long>он скрывает, что делает с кодом, который сам загрузил.</RimScan.Rule.combo.reflection-load.Long>
@@ -180,13 +180,13 @@
   <RimScan.Note.brrainz.cameraplus>Показывает другие моды своего автора и может подписать вас на них, когда вы на это нажимаете. Эта часть — DLL внутри другой DLL. Ещё в нём есть копия игровой кнопки загрузки в Мастерскую, для авторов. Доступ к сети есть только в файлах для старых версий игры.</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>Загружает дополнительные DLL из своих папок и из других модов, сделанных для него. В его редакторе есть чат с ИИ, который общается только с тем сервером, что вы указали. Мы не нашли пути от чата к загрузке DLL.</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Может открыть dnSpy, инструмент для чтения кода. Запускает только ту программу, что вы указали в настройках мода, и только когда вы на это нажимаете.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
-  <RimScan.Note.m00nl1ght.geologicallandforms>Использует общую основу под названием Lunar, которая загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Поэтому другой мод мог бы принести DLL, которую затем запустит этот.</RimScan.Note.m00nl1ght.geologicallandforms>
+  <RimScan.Note.m00nl1ght.geologicallandforms>Использует общий фреймворк под названием Lunar, который загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Поэтому другой мод мог бы принести DLL, которую затем запустит этот.</RimScan.Note.m00nl1ght.geologicallandforms>
   <RimScan.Note.telefonmast.graphicssettings>Его окно настроек состоит из дополнительных DLL, которые он загружает из своей папки Resources. Их названия прописаны в коде. Нечитаемый файл остался после сборки мода, игра его никогда не загружает.</RimScan.Note.telefonmast.graphicssettings>
   <RimScan.Note.brrainz.harmony>Библиотека, с помощью которой большинство модов меняют игру. Она загружает вторую DLL, которая идёт вместе с ней, и использует часть игровой среды выполнения, заменяющую код. Для этого она и нужна.</RimScan.Note.brrainz.harmony>
   <RimScan.Note.unlimitedhugs.hugslib>Может отправить журнал (лог) игры на GitHub, предварительно спросив вас, и может открыть файл журнала или папку. Другие моды могут запускать через него программы. Мы не нашли пути от отправки к запуску.</RimScan.Note.unlimitedhugs.hugslib>
-  <RimScan.Note.m00nl1ght.mappreview>Использует основу Lunar, которая загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Ещё может отправить журнал (лог) игры на GitHub или paste.gg, предварительно спросив вас. Мы не нашли пути от отправки к загрузке DLL.</RimScan.Note.m00nl1ght.mappreview>
+  <RimScan.Note.m00nl1ght.mappreview>Использует фреймворк Lunar, который загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Ещё может отправить журнал (лог) игры на GitHub или paste.gg, предварительно спросив вас. Мы не нашли пути от отправки к загрузке DLL.</RimScan.Note.m00nl1ght.mappreview>
   <RimScan.Note.nova.mapsaver>В комплекте идёт JSON-библиотека Newtonsoft.Json, которая декодирует данные и использует рефлексию. Для этой библиотеки это нормально, но эта копия не совпадает ни с одним известным нам официальным файлом.</RimScan.Note.nova.mapsaver>
-  <RimScan.Note.vr.missilegirl>Загружает собственные плагины в виде DLL. Ещё в нём есть копии файлов движка самой игры, из-за них и большинство этих находок. Мы не нашли ничего, что бы их загружало, но не смогли доказать, что это оригинальные файлы.</RimScan.Note.vr.missilegirl>
+  <RimScan.Note.vr.missilegirl>Загружает собственные плагины в виде DLL. Ещё в нём есть копии файлов движка самой игры, именно из-за них появляется большинство этих находок. Мы не нашли ничего, что бы их загружало, но не смогли доказать, что это оригинальные файлы.</RimScan.Note.vr.missilegirl>
   <RimScan.Note.zetrith.prepatcher>Изменяет код игры и других модов в памяти, а затем загружает изменённую версию. Для этого он и нужен. Ещё может скачать список модов с rentry.co, когда вы вставляете ссылку, и читает его только как список.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>Изменяет код игры и других модов в памяти, а затем загружает изменённую версию. Для этого он и нужен. Ещё может скачать список модов с rentry.co, когда вы вставляете ссылку, и читает его только как список.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>Изменяет код игры и других модов в памяти. Для этого он и нужен.</RimScan.Note.vortex.purepatcher>
@@ -197,5 +197,5 @@
   <RimScan.Note.ruyu.skillmaster>В комплекте идут копии других библиотек, например NAudio и Steamworks, которые используют нативный код. Сам мод их не использует. Копия NAudio не совпадает ни с одним известным нам официальным файлом.</RimScan.Note.ruyu.skillmaster>
   <RimScan.Note.mlie.usethisinstead>Заменяет старые моды более новыми: после вашего подтверждения меняет подписки и список модов. Список замен скачивается из сети, поэтому тот, кто управляет этим списком, решает, что вам предложат.</RimScan.Note.mlie.usethisinstead>
   <RimScan.Note.smashphil.vehicleframework>Содержит загрузчик нативных библиотек и редактор анимаций, которому нужна такая библиотека. В комплекте мода нативных библиотек нет, и мы не нашли ничего, что использует этот загрузчик.</RimScan.Note.smashphil.vehicleframework>
-  <RimScan.Note.m00nl1ght.worldtechlevel>Использует общую основу под названием Lunar, которая загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Поэтому другой мод мог бы принести DLL, которую затем запустит этот.</RimScan.Note.m00nl1ght.worldtechlevel>
+  <RimScan.Note.m00nl1ght.worldtechlevel>Использует общий фреймворк под названием Lunar, который загружает DLL из папок Lunar всех включённых модов и берёт самую новую. Поэтому другой мод мог бы принести DLL, которую затем запустит этот.</RimScan.Note.m00nl1ght.worldtechlevel>
 </LanguageData>

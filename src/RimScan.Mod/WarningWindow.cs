@@ -263,7 +263,7 @@ internal sealed class WarningWindow : MonoBehaviour
 
     private bool BringsBack => decisions.Any(d => d.Choice is Choice.Allow or Choice.AllowOnce && d.IsHeldBack);
 
-    private string Note() => TurnsOff || BringsBack ? Texts["Warning.Backup", Startup.BackupFolder] : Texts["Warning.AllowStays"];
+    private string Note() => TurnsOff || BringsBack ? Texts["Warning.Backup", Startup.ShortBackupFolder] : Texts["Warning.AllowStays"];
 
     private void Footer(Rect rect)
     {

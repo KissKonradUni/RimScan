@@ -27,6 +27,10 @@ internal static class Startup
     public static string OwnFolder { get; private set; } = "";
     public static string DataFolder => Path.Combine(GenFilePaths.ConfigFolderPath, "RimScan");
     public static string BackupFolder => Path.Combine(DataFolder, "Backups");
+
+    /// <summary>"Config/RimScan/Backups". The whole path is too long for the window, and the settings page can open the folder.</summary>
+    public static string ShortBackupFolder => Path.GetRelativePath(GenFilePaths.SaveDataFolderPath, BackupFolder);
+
     private static string StateFile => Path.Combine(DataFolder, "state.json");
 
     /// <summary>All mods that were checked, for the settings page.</summary>

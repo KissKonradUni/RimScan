@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>無効にする</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>今回だけ許可</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>許可する</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>一度許可すると、そのMODが更新されるまで有効です。</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>一度許可すると、そのMODに新しい機能が増えるまで有効です。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>低リスクのMODを許可</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>ゲームを終了</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>読み込みを続ける</RimScan.Warning.Continue>

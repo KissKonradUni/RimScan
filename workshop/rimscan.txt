@@ -20,7 +20,7 @@ If you are not sure, turn the mod off and ask its author, kindly. Nothing gets d
 [h2]How to use it[/h2]
 [list]
 [*]Put it at the very top of your mod list, above Harmony and Core. Mods above it can start before they are checked.
-[*]"Allow" stays until the mod is updated. "Allow this time" asks again at the next start.
+[*]"Allow" stays until the mod can do something new. Mods that look dangerous are asked about after each update. "Allow this time" asks again at the next start.
 [*]"Turn off" takes the mod out of your list and restarts the game.
 [*]The mod settings list everything that was checked, and why.
 [/list]

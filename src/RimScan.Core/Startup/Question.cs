@@ -23,18 +23,20 @@ public sealed record Question(ModReport Report, bool IsNewMod, bool IsUpdate, IR
     {
         Accepted? accepted = before?.Accepted;
         List<Finding> serious = now.Findings.Where(f => f.Tier >= Tier.Suspicious).ToList();
-        bool isSame = accepted?.CodeKey == now.CodeKey, isStricter = isSame && serious.Any(f => f.Tier > accepted!.TierOf(f.Id));
+        bool isSame = accepted?.CodeKey == now.CodeKey, isWorse = accepted != null && serious.Any(f => f.Tier > accepted.TierOf(f.Id));
         List<string> added = accepted == null ? new List<string>() : now.Findings.Select(f => f.Id).Except(accepted.Abilities).ToList();
-        // Each new version is asked about again. With new rules, the same version can have new or worse findings as well. For a mod that is
-        // flagged, everything new counts, however harmless: the player allowed a list of abilities, and this is another list.
-        if (isSame && !isStricter && (serious.Count == 0 || added.Count == 0))
+        // The player allowed a list of abilities. For a mod that is flagged, everything new counts, however harmless. An update that adds
+        // nothing is no question, or nobody would read them any more. But another mod can use the same package ID, so it has to be from the
+        // same place, and a critical mod is asked about after each update.
+        bool isFine = isSame || (accepted?.Folder == now.Name && now.Tier < Tier.Critical);
+        if (accepted != null && isFine && (serious.Count == 0 ? isSame : added.Count == 0 && !isWorse))
             return null;
 
         // Some abilities are only worth a question if a mod suddenly has them. A chair that goes online is odd, a multiplayer mod is not.
         bool isSudden = rules.Capabilities.Any(c => c.AskWhenNew && added.Contains(c.Id));
-        return serious.Count > 0 || isSudden ? new Question(now, before == null, accepted != null && !isSame, added) { IsStricter = isStricter } : null;
+        return serious.Count > 0 || isSudden ? new Question(now, before == null, accepted != null && !isSame, added) { IsStricter = isSame && isWorse } : null;
     }
 
     /// <summary>What is remembered when the player allows this version, or when there was nothing to ask.</summary>
-    public static Accepted Accept(ModReport report) => new(report.CodeKey, report.Findings.Select(f => f.Id).ToList(), Accepted.TiersOf(report));
+    public static Accepted Accept(ModReport report) => new(report.CodeKey, report.Findings.Select(f => f.Id).ToList(), Accepted.TiersOf(report), report.Name);
 }

@@ -39,7 +39,8 @@ internal static class StartupTests
         Test("a mod that goes online from the start is no question", () => Question.For(online, null, rules) == null);
         Test("a suspicious new mod is one", () => Question.For(starts, null, rules) is { IsNewMod: true, NewAbilities.Count: 0 });
         Test("after an allow, it is no question any more", () => Question.For(starts, Allowed(starts), rules) == null);
-        Test("after an update, it is one again", () => Question.For(starts with { CodeKey = "v2" }, Allowed(starts), rules) is { IsNewMod: false, IsUpdate: true, NewAbilities.Count: 0 });
+        Test("nor after an update that can do nothing new", () => Question.For(starts with { CodeKey = "v2" }, Allowed(starts), rules) == null);
+        Test("but another mod with the same package ID is one", () => Question.For(starts with { CodeKey = "v2", Name = "B" }, Allowed(starts), rules) is { IsUpdate: true });
         Test("without an allow, it stays one", () => Question.For(starts, new ModState(starts, null), rules) is { IsNewMod: false, IsUpdate: false });
         Test("an update that starts programs says what is new", () =>
             Question.For(Report("v2", "process.start", "net.any"), Allowed(clean), rules)?.NewAbilities.SequenceEqual(new[] { "process.start", "net.any" }) == true);
@@ -65,7 +66,9 @@ internal static class StartupTests
         Test("a finding that is worse now is a question again", () => Question.For(Rated(Tier.Critical), Allowed(Rated(Tier.Suspicious)), rules) is { IsStricter: true, IsUpdate: false, NewAbilities.Count: 0 });
         Test("also one that was not worth a question before", () => Question.For(Rated(Tier.Suspicious), Allowed(Rated(Tier.Notable)), rules) is { IsStricter: true });
         Test("a finding that is less serious now is not", () => Question.For(Rated(Tier.Suspicious), Allowed(Rated(Tier.Critical)), rules) == null);
-        Test("an update is an update, and not a stricter rule", () => Question.For(Rated(Tier.Critical) with { CodeKey = "v2" }, Allowed(Rated(Tier.Suspicious)), rules) is { IsStricter: false, IsUpdate: true });
+        Test("an update that is worse is an update, and not a stricter rule", () => Question.For(Rated(Tier.Critical) with { CodeKey = "v2" }, Allowed(Rated(Tier.Suspicious)), rules) is { IsStricter: false, IsUpdate: true });
+        Test("a critical mod is asked about after each update", () => Question.For(Rated(Tier.Critical) with { CodeKey = "v2" }, Allowed(Rated(Tier.Critical)), rules) is { IsUpdate: true, NewAbilities.Count: 0 }
+            && Question.For(Rated(Tier.Critical), Allowed(Rated(Tier.Critical)), rules) == null);
         Test("tiers are added to a state from the first version of RimScan", () => WithFolder(folder =>
         {
             string file = Path.Combine(folder, "state.json");

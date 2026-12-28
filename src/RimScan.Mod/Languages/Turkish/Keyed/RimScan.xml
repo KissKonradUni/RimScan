@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Devre dışı bırak</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Bu seferlik izin ver</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>İzin ver</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Verdiğin izin, mod güncellenene kadar geçerli kalır.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Verdiğin izin, mod yeni bir şey yapabilene kadar geçerli kalır.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Az riskli modlara izin ver</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Oyunu kapat</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Yüklemeye devam et</RimScan.Warning.Continue>

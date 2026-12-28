@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Kikapcsolás</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Engedélyezés egyszer</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Engedélyezés</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Az engedély a mod következő frissítéséig érvényes.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Az engedély addig érvényes, amíg a mod nem kap új képességet.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Kis kockázatúak engedélyezése</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Játék bezárása</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Betöltés folytatása</RimScan.Warning.Continue>

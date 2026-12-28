@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>停用</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>僅這次允許</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>允許</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>選擇「允許」後會一直有效，直到該模組更新為止。</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>選擇「允許」後會一直有效，直到該模組獲得新的能力為止。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>允許低風險模組</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>關閉遊戲</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>繼續載入</RimScan.Warning.Continue>

@@ -166,15 +166,14 @@ internal static class Startup
     private static Decision Look(string packageId, string name, string folder, ModReport report, ILookup<string, string> neededBy, bool isHeldBack)
     {
         Question? question = Ask(packageId, report);
-        bool isAllowed = state.Mods.GetValueOrDefault(packageId)?.Accepted?.CodeKey == report.CodeKey;
         bool isAllowedOnce = state.AllowedOnce.GetValueOrDefault(packageId) == report.CodeKey;
         // Nothing to ask means that this version is fine from now on, except if it was only allowed once.
         state.Remember(packageId, report, question == null && !isAllowedOnce ? Question.Accept(report) : null);
         question ??= Question.None(report);
         return new Decision(packageId, name, folder, question, Description.Of(question, rules), Explanation.Of(report, reviews, folder), neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
         {
-            // The same version can be asked about again, after a change of the rules. An older answer must not count as the new one.
-            Choice = question.NeedsAnswer ? Choice.None : isAllowed ? Choice.Allow : isAllowedOnce ? Choice.AllowOnce : Choice.None,
+            // Also for a new version, if there is nothing to ask about it.
+            Choice = question.NeedsAnswer ? Choice.None : isAllowedOnce ? Choice.AllowOnce : Choice.Allow,
         };
     }
 

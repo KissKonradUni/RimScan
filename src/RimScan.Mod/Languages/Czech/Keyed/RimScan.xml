@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Vypnout</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Povolit tentokrát</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Povolit</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Povolení platí, dokud se mod neaktualizuje.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Povolení platí, dokud mod nezíská nové schopnosti.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Povolit málo rizikové mody</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Zavřít hru</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Pokračovat v načítání</RimScan.Warning.Continue>

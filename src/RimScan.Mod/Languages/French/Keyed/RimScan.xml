@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Désactiver</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Autoriser cette fois</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Autoriser</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Une autorisation reste valable jusqu'à la mise à jour du mod.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Une autorisation reste valable jusqu'à ce que le mod puisse faire autre chose.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Autoriser les mods peu risqués</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Quitter le jeu</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continuer le chargement</RimScan.Warning.Continue>

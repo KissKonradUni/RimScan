@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>停用</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>本次允许</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>允许</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>选择“允许”后会一直有效，直到该 Mod 更新。</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>选择“允许”后会一直有效，直到该 Mod 获得新的能力。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>允许低风险 Mod</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>关闭游戏</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>继续载入</RimScan.Warning.Continue>

@@ -11,7 +11,8 @@ namespace RimScan;
 /// <summary>A version of a mod that needs no question any more: the player allowed it, or there was nothing to ask about.</summary>
 /// <param name="Abilities">IDs of everything that was found in it.</param>
 /// <param name="Tiers">How serious each of them was. Null if it was saved by the first version of RimScan.</param>
-public sealed record Accepted(string CodeKey, IReadOnlyList<string> Abilities, IReadOnlyDictionary<string, Tier>? Tiers = null)
+/// <param name="Folder">Name of its folder, which is the number of its page for a mod from the Workshop. Null like the tiers.</param>
+public sealed record Accepted(string CodeKey, IReadOnlyList<string> Abilities, IReadOnlyDictionary<string, Tier>? Tiers = null, string? Folder = null)
 {
     /// <summary>The worst tier if it is not known, as then nothing can be said to be worse now.</summary>
     public Tier TierOf(string id) => Tiers != null && Tiers.TryGetValue(id, out Tier tier) ? tier : Tier.Critical;
@@ -100,7 +101,7 @@ public sealed class SavedState
     {
         foreach ((string packageId, ModState mod) in Mods.ToList())
             if (mod.Accepted is { Tiers: null } accepted && accepted.CodeKey == mod.Report.CodeKey)
-                Mods[packageId] = mod with { Accepted = accepted with { Tiers = Accepted.TiersOf(mod.Report) } };
+                Mods[packageId] = mod with { Accepted = accepted with { Tiers = Accepted.TiersOf(mod.Report), Folder = mod.Report.Name } };
     }
 
     public void Save(string file) => SafeFile.Write(file, JsonSerializer.Serialize(this, options));

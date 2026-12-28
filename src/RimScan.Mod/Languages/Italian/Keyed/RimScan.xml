@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Disattiva</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Consenti stavolta</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Consenti</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Se consenti una mod, la scelta vale finché la mod non viene aggiornata.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Se consenti una mod, la scelta vale finché la mod non può fare qualcosa di nuovo.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Consenti le mod a basso rischio</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Chiudi il gioco</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continua a caricare</RimScan.Warning.Continue>

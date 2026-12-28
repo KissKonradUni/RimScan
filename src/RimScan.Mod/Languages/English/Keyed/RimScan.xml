@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Turn off</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Allow this time</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Allow</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>An allow stays until the mod is updated.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>An allow stays until the mod can do something new.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Allow low-risk mods</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Close the game</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continue loading</RimScan.Warning.Continue>

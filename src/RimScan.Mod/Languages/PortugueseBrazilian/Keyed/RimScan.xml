@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Desativar</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Permitir desta vez</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Permitir</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Ao permitir um mod, a permissão vale até o mod ser atualizado.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Ao permitir um mod, a permissão vale até o mod poder fazer algo novo.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Permitir mods de baixo risco</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Fechar o jogo</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>Continuar carregando</RimScan.Warning.Continue>

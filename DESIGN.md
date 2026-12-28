@@ -225,7 +225,7 @@ The mock-ups are the target for the look. The background of the game stays visib
 
 | Action | Effect |
 |---|---|
-| **Allow** | Stays until the mod is updated: when the code key changes, the mod is checked again. |
+| **Allow** | Stays until the mod gains something: any new finding, or an old one that is rated worse. An update that adds nothing goes on without a question. A Critical mod is asked about after each update, and so is one that comes from another folder or Workshop page. |
 | **Allow this time** | Continues now and asks again at the next launch. |
 | **Turn off** | Removes the mod from the active list. The game restarts after confirmation. |
 

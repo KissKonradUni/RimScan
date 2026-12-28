@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>비활성화</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>이번만 허용</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>허용</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>한 번 허용하면 모드가 업데이트될 때까지 유지됩니다.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>한 번 허용하면 모드에 새로운 기능이 생길 때까지 유지됩니다.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>위험이 낮은 모드 허용</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>게임 종료</RimScan.Warning.CloseGame>
   <RimScan.Warning.Continue>계속 불러오기</RimScan.Warning.Continue>

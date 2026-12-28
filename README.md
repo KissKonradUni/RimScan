@@ -44,7 +44,7 @@ Found a way around RimScan, or a mod that is really malicious? Please report it
 3. What it finds is compared with [rules.json](rules/rules.json). Some abilities only matter together,
    such as downloading a file and starting it, and more so if the same code leads to both.
 4. If a mod needs a decision, the game waits. You turn the mod off, allow it once, or allow it until
-   it is updated.
+   it can do something new.
 
 A flag says what a mod can do, and nothing about its author. Harmony gets one too, because changing
 other code is its job. Of 525 Workshop mods, 20 were flagged, and we found nothing harmful in the code

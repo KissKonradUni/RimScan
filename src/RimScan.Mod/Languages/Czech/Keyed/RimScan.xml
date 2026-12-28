@@ -170,6 +170,7 @@
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>Může spustit program, který vytváří portréty pomocí AI. Spouští jen ten, který zadáš v nastavení modu, a jen když požádáš o portrét.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.achtung>Ukazuje další mody svého autora a může je začít odebírat, když na to klikneš. Tato část je DLL uvnitř jiné DLL. Má také kopii tlačítka pro nahrávání ze hry, určenou autorům. Přístup k síti je jen v souborech pro staré verze hry. Skrytá data jsou malý obrázek, v souboru pro starou verzi.</RimScan.Note.brrainz.achtung>
   <RimScan.Note.brrainz.cameraplus>Ukazuje další mody svého autora a může je začít odebírat, když na to klikneš. Tato část je DLL uvnitř jiné DLL. Má také kopii tlačítka pro nahrávání ze hry, určenou autorům. Přístup k síti je jen v souborech pro staré verze hry.</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>Načítá další DLL ze svých složek a z jiných modů, které jsou pro něj připravené. Jeho editor má chat s AI, který komunikuje jen se serverem, který zadáš. Nenašli jsme žádnou cestu od chatu k načítání.</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>Může otevřít dnSpy, nástroj na čtení kódu. Spouští jen program, který zadáš v nastavení modu, a jen když na to klikneš.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
@@ -183,6 +184,7 @@
   <RimScan.Note.zetrith.prepatcher>Mění v paměti kód hry a jiných modů a pak načte upravenou verzi. K tomu právě slouží. Když vložíš odkaz, může také stáhnout seznam modů z rentry.co, a ten se čte jen jako seznam.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>Mění v paměti kód hry a jiných modů a pak načte upravenou verzi. K tomu právě slouží. Když vložíš odkaz, může také stáhnout seznam modů z rentry.co, a ten se čte jen jako seznam.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>Mění v paměti kód hry a jiných modů. K tomu právě slouží.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.brrainz.rangefinder>Ukazuje další mody svého autora a může je začít odebírat, když na to klikneš. Tato část je DLL uvnitř jiné DLL. Má také kopii tlačítka pro nahrávání ze hry, určenou autorům. Přístup k síti je jen v souborech pro staré verze hry.</RimScan.Note.brrainz.rangefinder>
   <RimScan.Note.krkr.rocketman>Při spuštění hry načítá vlastní pluginy jako DLL ze své složky Plugins.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>Po kliknutí na tlačítko otevírá své složky s portréty a zvuky.</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>Obsahuje kopie jiných knihoven, například NAudio a Steamworks, které používají nativní kód. Sám mod je nevyužívá. Tato kopie NAudio není žádný z oficiálních souborů, které známe.</RimScan.Note.ruyu.skillmaster>

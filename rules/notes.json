@@ -1,5 +1,13 @@
 [
   {
+    "packageId": "brrainz.achtung",
+    "name": "Achtung!",
+    "date": "2026-12-28",
+    "codeKey": "21fbbbc12209d3924f0d79ac2ab12ae9c4e610479990c97dc8e8032dbf5e984a",
+    "text": "Shows other mods of its author, and can subscribe to them when you click on it. That part is a DLL inside of another DLL. It also has a copy of the game's upload button, for authors. The network access is only in the files for old versions of the game. The hidden data is a small picture, in a file for an old version.",
+    "findings": ["combo.download-load", "combo.hidden-code", "combo.worm", "workshop.publish", "workshop.subscribe", "code.load-bytes"]
+  },
+  {
     "packageId": "bolphen.avatar",
     "name": "Avatar",
     "date": "2026-12-27",
@@ -110,6 +118,14 @@
     "codeKey": "be4b2ea1a771bb31222f198f6c39b638ca3f99494e9f518d2437bec8362fcc1e",
     "text": "Changes the code of the game and of other mods in memory. This is its purpose.",
     "findings": ["code.load-bytes", "code.replace"]
+  },
+  {
+    "packageId": "brrainz.rangefinder",
+    "name": "Range Finder",
+    "date": "2026-12-28",
+    "codeKey": "26fdf52acb165c8a5aee7ab019fc1b4ffc16fe43620c7a04e972d5cf7f2fb23b",
+    "text": "Shows other mods of its author, and can subscribe to them when you click on it. That part is a DLL inside of another DLL. It also has a copy of the game's upload button, for authors. The network access is only in the files for old versions of the game.",
+    "findings": ["combo.download-load", "workshop.publish", "workshop.subscribe", "code.load-bytes"]
   },
   {
     "packageId": "krkr.rocketman",

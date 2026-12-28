@@ -170,6 +170,7 @@
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>AIで肖像画を作るプログラムを起動できます。起動するのはこのMODの設定であなたが指定したものだけで、肖像画を要求したときに限られます。</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.achtung>作者のほかのMODを表示し、クリックするとサブスクライブできます。この部分は、DLLの中に入っている別のDLLです。また、作者向けに、ゲームのアップロードボタンのコピーもあります。ネットへのアクセスは、ゲームの旧バージョン用のファイルにしかありません。隠されたデータは小さな画像で、旧バージョン用のファイルにあります。</RimScan.Note.brrainz.achtung>
   <RimScan.Note.brrainz.cameraplus>作者のほかのMODを表示し、クリックするとサブスクライブできます。この部分は、DLLの中に入っている別のDLLです。また、作者向けに、ゲームのアップロードボタンのコピーもあります。ネットへのアクセスは、ゲームの旧バージョン用のファイルにしかありません。</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>自分のフォルダーと、このMOD向けに作られたほかのMODから、追加のDLLを読み込みます。エディターにはAIチャットがあり、あなたが指定したサーバーとだけ通信します。チャットから読み込みにつながる経路は見つかりませんでした。</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>コードを読むためのツールdnSpyを開くことができます。起動するのはこのMODの設定であなたが指定したプログラムだけで、クリックしたときに限られます。</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
@@ -183,6 +184,7 @@
   <RimScan.Note.zetrith.prepatcher>ゲームやほかのMODのコードをメモリ上で変更し、変更後のものを読み込みます。これがこのMODの目的です。リンクを貼り付けると、rentry.coからMODリストをダウンロードすることもできますが、リストとして読むだけです。</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>ゲームやほかのMODのコードをメモリ上で変更し、変更後のものを読み込みます。これがこのMODの目的です。リンクを貼り付けると、rentry.coからMODリストをダウンロードすることもできますが、リストとして読むだけです。</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>ゲームやほかのMODのコードをメモリ上で変更します。これがこのMODの目的です。</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.brrainz.rangefinder>作者のほかのMODを表示し、クリックするとサブスクライブできます。この部分は、DLLの中に入っている別のDLLです。また、作者向けに、ゲームのアップロードボタンのコピーもあります。ネットへのアクセスは、ゲームの旧バージョン用のファイルにしかありません。</RimScan.Note.brrainz.rangefinder>
   <RimScan.Note.krkr.rocketman>ゲームの起動時に、Pluginsフォルダーから独自のプラグインをDLLとして読み込みます。</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>ボタンをクリックすると、肖像画や音声のフォルダーを開きます。</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>NAudioやSteamworksなど、ネイティブコードを使うほかのライブラリのコピーが同梱されています。MOD自体はそれらを使っていません。NAudioのコピーは、私たちが知っている公式ファイルのどれとも一致しません。</RimScan.Note.ruyu.skillmaster>

@@ -170,6 +170,7 @@
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>AI로 초상화를 만드는 프로그램을 실행할 수 있습니다. 모드 설정에 입력한 프로그램만, 초상화를 요청할 때만 실행합니다.</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.achtung>같은 제작자의 다른 모드를 보여 주며, 클릭하면 구독할 수 있습니다. 이 부분은 DLL 안에 들어 있는 또 다른 DLL입니다. 또한 제작자를 위해 게임의 업로드 버튼 복사본도 들어 있습니다. 네트워크 접속은 구버전 게임용 파일에만 있습니다. 숨겨진 데이터는 구버전용 파일에 있는 작은 그림입니다.</RimScan.Note.brrainz.achtung>
   <RimScan.Note.brrainz.cameraplus>같은 제작자의 다른 모드를 보여 주며, 클릭하면 구독할 수 있습니다. 이 부분은 DLL 안에 들어 있는 또 다른 DLL입니다. 또한 제작자를 위해 게임의 업로드 버튼 복사본도 들어 있습니다. 네트워크 접속은 구버전 게임용 파일에만 있습니다.</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>자체 폴더와, 이 모드에 맞춰 만든 다른 모드에서 추가 DLL을 불러옵니다. 편집기에는 AI 채팅이 있으며, 직접 입력한 서버하고만 통신합니다. 채팅에서 불러오기 기능으로 이어지는 경로는 발견하지 못했습니다.</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>코드를 읽는 도구인 dnSpy를 열 수 있습니다. 모드 설정에 입력한 프로그램만, 클릭할 때만 실행합니다.</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
@@ -183,6 +184,7 @@
   <RimScan.Note.zetrith.prepatcher>게임과 다른 모드의 코드를 메모리에서 변경한 뒤, 변경된 버전을 불러옵니다. 이것이 이 모드의 목적입니다. 링크를 붙여 넣으면 rentry.co에서 모드 목록을 내려받을 수도 있으며, 목록으로만 읽습니다.</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>게임과 다른 모드의 코드를 메모리에서 변경한 뒤, 변경된 버전을 불러옵니다. 이것이 이 모드의 목적입니다. 링크를 붙여 넣으면 rentry.co에서 모드 목록을 내려받을 수도 있으며, 목록으로만 읽습니다.</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>게임과 다른 모드의 코드를 메모리에서 변경합니다. 이것이 이 모드의 목적입니다.</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.brrainz.rangefinder>같은 제작자의 다른 모드를 보여 주며, 클릭하면 구독할 수 있습니다. 이 부분은 DLL 안에 들어 있는 또 다른 DLL입니다. 또한 제작자를 위해 게임의 업로드 버튼 복사본도 들어 있습니다. 네트워크 접속은 구버전 게임용 파일에만 있습니다.</RimScan.Note.brrainz.rangefinder>
   <RimScan.Note.krkr.rocketman>게임이 시작될 때 Plugins 폴더에서 자체 플러그인을 DLL로 불러옵니다.</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>버튼을 클릭하면 초상화와 효과음 폴더를 엽니다.</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>NAudio, Steamworks처럼 네이티브 코드를 쓰는 다른 라이브러리의 복사본이 함께 들어 있습니다. 모드 자체는 이것들을 사용하지 않습니다. NAudio 복사본은 우리가 아는 공식 파일이 아닙니다.</RimScan.Note.ruyu.skillmaster>

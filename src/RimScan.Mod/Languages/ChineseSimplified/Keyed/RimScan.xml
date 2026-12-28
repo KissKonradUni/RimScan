@@ -170,6 +170,7 @@
 
   <!-- Our comments about single mods. They come after "Our comment:". Names of mods, programs and websites stay as they are. -->
   <RimScan.Note.bolphen.avatar>能启动一个用 AI 制作肖像的程序。它只启动你在其设置中填写的那个程序，而且只在你要求生成肖像时启动。</RimScan.Note.bolphen.avatar>
+  <RimScan.Note.brrainz.achtung>会展示作者的其他 Mod，并且能在你点击时订阅它们。这部分是一个嵌在另一个 DLL 里的 DLL。它还带有一份游戏上传按钮的副本，供 Mod 作者使用。联网功能只存在于旧版游戏所用的文件中。隐藏的数据是一张小图片，位于旧版本所用的文件中。</RimScan.Note.brrainz.achtung>
   <RimScan.Note.brrainz.cameraplus>会展示作者的其他 Mod，并且能在你点击时订阅它们。这部分是一个嵌在另一个 DLL 里的 DLL。它还带有一份游戏上传按钮的副本，供 Mod 作者使用。联网功能只存在于旧版游戏所用的文件中。</RimScan.Note.brrainz.cameraplus>
   <RimScan.Note.hailuan.customquestframework>会从自己的文件夹以及专为它制作的其他 Mod 中载入额外的 DLL。它的编辑器带有 AI 聊天功能，该功能只与你填写的服务器通信。我们没有发现从聊天到载入功能的途径。</RimScan.Note.hailuan.customquestframework>
   <RimScan.Note.dubwise.dubsperformanceanalyzer.steam>能打开代码阅读工具 dnSpy。它只启动你在其设置中填写的程序，而且只在你点击时启动。</RimScan.Note.dubwise.dubsperformanceanalyzer.steam>
@@ -183,6 +184,7 @@
   <RimScan.Note.zetrith.prepatcher>在内存中修改游戏和其他 Mod 的代码，然后载入修改后的版本。这正是它的用途。当你粘贴链接时，它还能从 rentry.co 下载 Mod 列表，下载的内容只会当作列表读取。</RimScan.Note.zetrith.prepatcher>
   <RimScan.Note.jikulopo.prepatcher>在内存中修改游戏和其他 Mod 的代码，然后载入修改后的版本。这正是它的用途。当你粘贴链接时，它还能从 rentry.co 下载 Mod 列表，下载的内容只会当作列表读取。</RimScan.Note.jikulopo.prepatcher>
   <RimScan.Note.vortex.purepatcher>在内存中修改游戏和其他 Mod 的代码。这正是它的用途。</RimScan.Note.vortex.purepatcher>
+  <RimScan.Note.brrainz.rangefinder>会展示作者的其他 Mod，并且能在你点击时订阅它们。这部分是一个嵌在另一个 DLL 里的 DLL。它还带有一份游戏上传按钮的副本，供 Mod 作者使用。联网功能只存在于旧版游戏所用的文件中。</RimScan.Note.brrainz.rangefinder>
   <RimScan.Note.krkr.rocketman>游戏启动时，从自己的 Plugins 文件夹以 DLL 形式载入自带插件。</RimScan.Note.krkr.rocketman>
   <RimScan.Note.esvn.rpgdialog>当你点击按钮时，打开它存放肖像和声音的文件夹。</RimScan.Note.esvn.rpgdialog>
   <RimScan.Note.ruyu.skillmaster>附带其他库的副本，例如使用原生代码的 NAudio 和 Steamworks。Mod 本身并不使用它们。其中的 NAudio 副本不是我们已知的任何官方文件。</RimScan.Note.ruyu.skillmaster>

@@ -173,7 +173,8 @@ internal static class Startup
         question ??= Question.None(report);
         return new Decision(packageId, name, folder, question, Description.Of(question, rules), Explanation.Of(report, reviews, folder), neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
         {
-            Choice = isAllowed ? Choice.Allow : isAllowedOnce ? Choice.AllowOnce : Choice.None,
+            // The same version can be asked about again, after a change of the rules. An older answer must not count as the new one.
+            Choice = question.NeedsAnswer ? Choice.None : isAllowed ? Choice.Allow : isAllowedOnce ? Choice.AllowOnce : Choice.None,
         };
     }
 

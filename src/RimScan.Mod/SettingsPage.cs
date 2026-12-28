@@ -10,7 +10,7 @@ namespace RimScan;
 /// <summary>Lists all mods that were checked, with what was found and what the player decided. In the mod settings of the game.</summary>
 internal sealed class SettingsPage
 {
-    private const float RowHeight = 40f, HeadHeight = 30f, ScrollBar = 18f, Indent = 40f;
+    private const float RowHeight = 40f, HeadHeight = 30f, Indent = 40f;
 
     private static readonly Tier[][] filters = { new[] { Tier.Critical, Tier.Suspicious }, new[] { Tier.Notable }, new[] { Tier.Clean } };
     private static readonly string[] filterTexts = { "Settings.Flagged", "Settings.Notable", "Settings.Clean" };
@@ -59,7 +59,7 @@ internal sealed class SettingsPage
 
     private void List(Rect rect, List<Decision> mods)
     {
-        float width = rect.width - ScrollBar;
+        float width = rect.width - Draw.ScrollBar;
         float[] columns = { 0f, width * 0.36f, width * 0.55f, width * 0.84f, width };
         var head = new Rect(rect.x, rect.y, rect.width, HeadHeight);
         Draw.Fill(head, Draw.Bar);
@@ -103,10 +103,10 @@ internal sealed class SettingsPage
         }
 
         if (tier >= Tier.Suspicious)
-            Draw.Picture(new Rect(row.x + 11f, row.center.y - 9f, 18f, 18f), mod.IsDangerous ? "Dangerous" : mod.IsChecked ? "Checked" : "WorthALook");
+            Draw.Picture(new Rect(row.x + 11f, row.center.y - 9f, 18f, 18f), mod.Picture);
         Cell(0, Draw.Plain(mod.Name), Draw.Ink, Indent);
         if (tier >= Tier.Suspicious)
-            Cell(1, Texts[mod.IsDangerous ? "Settings.Dangerous" : mod.IsChecked ? "Settings.Checked" : "Settings.WorthALook"], mod.IsDangerous ? Draw.Red : mod.IsChecked ? Draw.Blue : Draw.Yellow);
+            Cell(1, Texts["Settings." + mod.Picture], mod.IsKnownDanger || mod.IsChecked ? Draw.Blue : mod.IsDangerous ? Draw.Red : Draw.Yellow);
         IEnumerable<string> why = mod.Description.All.Any() ? mod.Description.All : mod.Question.Report.Findings.Select(f => f.Id);
         Cell(2, string.Join(" · ", why.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"])), Draw.InkSoft);
         if (tier >= Tier.Suspicious && mod.Choice is Choice.Allow or Choice.AllowOnce)

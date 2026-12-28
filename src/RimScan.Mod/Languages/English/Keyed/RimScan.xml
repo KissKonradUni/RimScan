@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>A mod that you allow stays allowed until it can do something new.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Allow low-risk mods</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Close the game</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Show details</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Show less</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Continue loading</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Restart without the mods you turned off</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Your mod list is saved first: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Other mods need this one: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan is not the first mod in your list. Mods above RimScan can start before it checks them: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Mods that need your decision: {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>None of these has started yet. Click a mod to see more.</RimScan.Simple.About>
+  <RimScan.Simple.New>New abilities: {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Checked. It can do more than most mods, so please confirm.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>We have not looked at this mod.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Checked, so they stay on: {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Show them</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Hide them</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Looks dangerous. Turn it off, unless you know why it does this.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Worth a look. If you are not sure, turn it off. Nothing gets deleted.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so "Allow" is already selected. If it gains new abilities, RimScan tells you.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It has changed since then, but RimScan found no new abilities in it, so "Allow" is already selected.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so it can start without a question. If it gains new abilities, RimScan tells you.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It has changed since then, but RimScan found no new abilities in it, so it can start without a question.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Checked: this mod can do more than most mods, and RimScan would normally warn you about it. We looked at its flagged code and found nothing harmful. Please read our comment, and decide if you trust it.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>We looked at the version from {0}. Since then, this mod gained new abilities: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>New since the last time:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>You added this mod since the last time.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan had to restart the game</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} starts earlier than other mods, so closing the game was the only way to stop it in time. It did not run. The game is open again without it, so that you can decide.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Some mods start earlier than others, and closing the game was the only way to stop these in time: {0}. They did not run. The game is open again without them, so that you can decide.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Restart with my mods</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Looks dangerous</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Worth a look</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Checked</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Checked, can do a lot</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>New abilities</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Allowed</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>This time only</RimScan.Settings.AllowedOnce>

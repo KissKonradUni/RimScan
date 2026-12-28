@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>选择“允许”后会一直有效，直到该 Mod 获得新的能力。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>允许低风险 Mod</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>关闭游戏</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>显示详情</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>显示更少</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>继续载入</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>重启游戏，不载入已停用的 Mod</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>会先保存你的 Mod 列表：{0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>其他 Mod 需要这个 Mod：{0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan 不是你列表中的第一个 Mod。排在它上面的 Mod 可能在它检查之前就已启动：{0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>需要你决定的 Mod：{0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>这些 Mod 都还没有启动。点击某个 Mod 可以了解详情。</RimScan.Simple.About>
+  <RimScan.Simple.New>新的能力：{0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>已查看。它能做的事比大多数 Mod 多，所以请你确认。</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>我们还没有看过这个 Mod。</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>已查看，因此保持启用：{0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>显示</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>隐藏</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>看起来有危险。除非你知道它为什么这样做，否则请停用它。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>值得留意。如果不确定，就停用它。不会删除任何东西。</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>已查看：我们看过这个版本中被标记的代码，没有发现有害内容，所以已预先选中“允许”。如果它获得新的能力，RimScan 会告诉你。</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>已查看：我们看过 {0} 的版本，在被标记的代码中没有发现有害内容。它在那之后有变化，但 RimScan 没有发现新的能力，所以已预先选中“允许”。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>已查看：我们看过这个版本中被标记的代码，没有发现有害内容，所以它可以直接启动，不再询问。如果它获得新的能力，RimScan 会告诉你。</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>已查看：我们看过 {0} 的版本，在被标记的代码中没有发现有害内容。它在那之后有变化，但 RimScan 没有发现新的能力，所以它可以直接启动，不再询问。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>已查看：这个 Mod 能做的事比大多数 Mod 多，通常 RimScan 会就此警告你。我们看过它被标记的代码，没有发现有害内容。请阅读我们的说明，再决定是否信任它。</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>我们看过 {0} 的版本。从那以后，这个 Mod 获得了新的能力：{1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>相比上次新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>这个 Mod 是你上次之后添加的。</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan 不得不重启游戏</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} 比其他 Mod 启动得更早，只有关闭游戏才能及时阻止它。它没有运行。现在游戏在不载入它的情况下重新打开了，方便你做决定。</RimScan.Restarted.About>
+  <RimScan.Restarted.About>有些 Mod 比其他 Mod 更早启动，只有关闭游戏才能及时阻止以下 Mod：{0}。它们没有运行。游戏已在不加载它们的情况下重新打开，由你来决定。</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>带上我的 Mod 重启</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>看起来有危险</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>值得留意</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>已查看</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>已查看，能做很多事</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>新的能力</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>已允许</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>仅本次</RimScan.Settings.AllowedOnce>

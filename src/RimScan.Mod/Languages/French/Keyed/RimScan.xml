@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>Une autorisation reste valable jusqu'à ce que le mod puisse faire quelque chose de nouveau.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Autoriser les mods peu risqués</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Quitter le jeu</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Afficher les détails</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Afficher moins</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Continuer le chargement</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Redémarrer sans les mods désactivés</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Votre liste de mods est d'abord sauvegardée : {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>D'autres mods ont besoin de celui-ci : {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan n'est pas le premier mod de votre liste. Les mods placés au-dessus peuvent démarrer avant que RimScan les vérifie : {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Mods qui attendent votre décision : {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>Aucun d'eux n'a encore démarré. Cliquez sur un mod pour en voir plus.</RimScan.Simple.About>
+  <RimScan.Simple.New>Nouvelles capacités : {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Vérifié. Il peut faire plus que la plupart des mods, merci donc de confirmer.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>Nous n'avons pas regardé ce mod.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Vérifiés, ils restent donc activés : {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Les afficher</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Les masquer</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Semble dangereux. Désactivez-le, sauf si vous savez pourquoi il fait cela.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>À vérifier. En cas de doute, désactivez-le. Rien ne sera supprimé.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, donc « Autoriser » est déjà sélectionné. S'il gagne de nouvelles capacités, RimScan vous le dira.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Vérifié : nous avons regardé la version du {0} et n'avons rien trouvé de nuisible dans son code signalé. Il a changé depuis, mais RimScan n'y a trouvé aucune nouvelle capacité, donc « Autoriser » est déjà sélectionné.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, il peut donc démarrer sans question. S'il gagne de nouvelles capacités, RimScan vous le dira.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Vérifié : nous avons regardé la version du {0} et n'avons rien trouvé de nuisible dans son code signalé. Il a changé depuis, mais RimScan n'y a trouvé aucune nouvelle capacité, il peut donc démarrer sans question.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Vérifié : ce mod peut faire plus que la plupart des mods, et RimScan vous mettrait normalement en garde. Nous avons regardé son code signalé et n'y avons rien trouvé de nuisible. Veuillez lire notre commentaire et décider si vous lui faites confiance.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Nous avons regardé la version du {0}. Depuis, ce mod a gagné de nouvelles capacités : {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Nouveau depuis la dernière fois :</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Vous avez ajouté ce mod depuis la dernière fois.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan a dû redémarrer le jeu</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} démarre plus tôt que les autres mods : fermer le jeu était donc le seul moyen de l'arrêter à temps. Son code n'a pas été exécuté. Le jeu est de nouveau ouvert, sans lui, pour que vous puissiez décider.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Certains mods démarrent plus tôt que les autres, et fermer le jeu était le seul moyen d'arrêter ceux-ci à temps : {0}. Ils ne se sont pas exécutés. Le jeu est de nouveau ouvert sans eux, pour que vous puissiez décider.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Redémarrer avec mes mods</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Semble dangereux</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>À vérifier</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Vérifié</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Vérifié, peut faire beaucoup</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Nouvelles capacités</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Autorisé</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Cette fois seulement</RimScan.Settings.AllowedOnce>

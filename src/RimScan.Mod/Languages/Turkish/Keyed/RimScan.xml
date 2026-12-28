@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>Verdiğin izin, mod yeni bir şey yapabilene kadar geçerli kalır.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Az riskli modlara izin ver</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Oyunu kapat</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Ayrıntıları göster</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Daha az göster</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Yüklemeye devam et</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Devre dışı bıraktığın modlar olmadan yeniden başlat</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Önce mod listen kaydedilir: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Buna ihtiyaç duyan başka modlar var: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan listendeki ilk mod değil. Üstündeki modlar, RimScan onları kontrol etmeden önce başlayabilir: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Kararını bekleyen modlar: {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>Bunların hiçbiri henüz başlamadı. Daha fazlası için bir moda tıkla.</RimScan.Simple.About>
+  <RimScan.Simple.New>Yeni yetenekler: {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Kontrol edildi. Çoğu moddan daha fazlasını yapabiliyor, bu yüzden lütfen onayla.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>Bu moda bakmadık.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Kontrol edildi, bu yüzden açık kalıyorlar: {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Göster</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Gizle</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Tehlikeli görünüyor. Bunu neden yaptığını bilmiyorsan devre dışı bırak.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Bir göz atmaya değer. Emin değilsen devre dışı bırak. Hiçbir şey silinmez.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Kontrol edildi: Tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden "İzin ver" zaten seçili. Yeni yetenekler kazanırsa RimScan sana söyler.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Kontrol edildi: {0} tarihli sürüme baktık ve işaretlenen kodunda zararlı bir şey bulmadık. O zamandan beri değişti, ama RimScan içinde yeni bir yetenek bulmadı, bu yüzden "İzin ver" zaten seçili.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Kontrol edildi: Tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden sormadan başlayabilir. Yeni yetenekler kazanırsa RimScan sana söyler.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Kontrol edildi: {0} tarihli sürüme baktık ve işaretlenen kodunda zararlı bir şey bulmadık. O zamandan beri değişti, ama RimScan içinde yeni bir yetenek bulmadı, bu yüzden sormadan başlayabilir.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Kontrol edildi: Bu mod çoğu moddan daha fazlasını yapabiliyor ve RimScan normalde seni bu mod hakkında uyarırdı. İşaretlenen koduna baktık ve zararlı bir şey bulmadık. Lütfen yorumumuzu oku ve ona güvenip güvenmediğine karar ver.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>{0} tarihli sürüme baktık. O zamandan beri bu mod yeni yetenekler kazandı: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bu modu geçen seferden sonra ekledin.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan oyunu yeniden başlatmak zorunda kaldı</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} diğer modlardan önce başlıyor, bu yüzden onu zamanında durdurmanın tek yolu oyunu kapatmaktı. Mod çalıştırılmadı. Karar verebilmen için oyun, o mod olmadan yeniden açıldı.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Bazı modlar diğerlerinden daha erken başlar ve bunları zamanında durdurmanın tek yolu oyunu kapatmaktı: {0}. Çalışmadılar. Karar verebilmen için oyun onlar olmadan yeniden açıldı.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Modlarımla yeniden başlat</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Tehlikeli görünüyor</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Göz atmaya değer</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Kontrol edildi</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Kontrol edildi, çok şey yapabilir</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Yeni yetenekler</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>İzinli</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Yalnızca bu sefer</RimScan.Settings.AllowedOnce>

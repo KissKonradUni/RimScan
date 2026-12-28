@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>Разрешение действует, пока у мода не появятся новые возможности.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Разрешить моды с низким риском</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Закрыть игру</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Показать подробности</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Показать меньше</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Продолжить загрузку</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Перезапустить без отключённых модов</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Сначала ваш список модов будет сохранён: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Этот мод нужен другим модам: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan стоит не первым в вашем списке модов. Моды выше него могут запуститься раньше, чем он их проверит: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Моды, которые ждут вашего решения: {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>Ни один из них ещё не запустился. Нажмите на мод, чтобы узнать больше.</RimScan.Simple.About>
+  <RimScan.Simple.New>Новые возможности: {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Проверено. Этот мод может больше, чем большинство модов, поэтому подтвердите его, пожалуйста.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>Мы не смотрели этот мод.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Проверены, поэтому остаются включёнными: {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Показать их</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Скрыть их</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Выглядит опасно. Отключите этот мод, если не знаете, зачем он это делает.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Стоит присмотреться. Если не уверены, отключите. Ничего не удалится.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Проверено: мы посмотрели отмеченный код именно этой версии и не нашли ничего вредного, поэтому «Разрешить» уже выбрано. Если у него появятся новые возможности, RimScan сообщит об этом.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Проверено: мы посмотрели версию от {0} и не нашли ничего вредного в её отмеченном коде. С тех пор мод изменился, но RimScan не нашёл в нём новых возможностей, поэтому «Разрешить» уже выбрано.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Проверено: мы посмотрели отмеченный код именно этой версии и не нашли ничего вредного, поэтому он может запускаться без вопроса. Если у него появятся новые возможности, RimScan сообщит об этом.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Проверено: мы посмотрели версию от {0} и не нашли ничего вредного в её отмеченном коде. С тех пор мод изменился, но RimScan не нашёл в нём новых возможностей, поэтому он может запускаться без вопроса.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Проверено: этот мод может больше, чем большинство модов, и обычно RimScan предупредил бы вас о нём. Мы посмотрели его отмеченный код и не нашли ничего вредного. Прочитайте наш комментарий и решите, доверяете ли вы ему.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Мы посмотрели версию от {0}. С тех пор у этого мода появились новые возможности: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Новое с прошлого раза:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Вы добавили этот мод после прошлого раза.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan пришлось перезапустить игру</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>Мод «{0}» запускается раньше других, поэтому вовремя остановить его можно было, только закрыв игру. Он не запустился. Игра снова открыта без него, чтобы вы могли принять решение.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Некоторые моды запускаются раньше других, и вовремя остановить эти можно было, только закрыв игру: {0}. Они не запустились. Игра снова открыта без них, чтобы вы могли решить.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Перезапустить с моими модами</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Выглядит опасно</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Стоит присмотреться</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Проверено</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Проверено, многое может</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Новые возможности</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Разрешён</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Только в этот раз</RimScan.Settings.AllowedOnce>

@@ -36,10 +36,18 @@ internal sealed class ModDetails
         Description description = mod.Description;
         if (mod.IsChecked)
             yield return new Line(mod.Explanation.IsSameVersion ? Texts["Details.Checked"] : Texts["Details.CheckedBefore", mod.Explanation.Review!.Date], Draw.Blue);
+        else if (mod.IsKnownDanger)
+            yield return new Line(Texts["Details.KnownDanger"], Draw.Blue);
         else if (mod.Question.Report.Tier >= Tier.Suspicious)
             yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
         else
             yield return new Line(Texts["Settings.NothingHarmful"], Draw.InkSoft);
+
+        // The text above asks the player to read it, so it cannot be below a long list.
+        bool isLookedAt = mod.Explanation.IsLookedAt;
+        if (isLookedAt)
+            foreach (Line line in OurComment(mod))
+                yield return line;
 
         if (description.New.Count > 0)
             yield return new Line(Texts["Details.NewAbilities"], Draw.Ink);
@@ -53,27 +61,30 @@ internal sealed class ModDetails
             yield return new Line(Texts[$"Rule.{id}.Long"], Draw.Ink, IsBullet: true);
 
         foreach ((string id, bool isConnected) in description.Together)
-            yield return new Line(Join(Texts["Details.Together", Texts[$"Rule.{id}.Long"]], isConnected ? "" : Texts["Details.NotConnected"]), Draw.Ink);
+            yield return new Line(Draw.Join(Texts["Details.Together", Texts[$"Rule.{id}.Long"]], isConnected ? "" : Texts["Details.NotConnected"]), Draw.Ink);
 
         if (mod.NeededBy.Count > 0)
             yield return new Line(Texts["Warning.NeedsMod", Names(mod.NeededBy)], Draw.Ink);
-        if (mod.Explanation.Review is { } review)
-        {
-            string note = "Note." + review.PackageId, comment = Texts["Details.OurComment", Texts.Has(note) ? Texts[note] : review.Text];
-            // Combos have no short name. They are made of abilities, so there is nearly always one with a name.
-            List<string> gained = mod.Explanation.Gained.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"]).ToList();
-            if (gained.Count > 0)
-                yield return new Line(Texts["Details.Gained", review.Date, string.Join(" · ", gained)], Draw.Yellow);
-            else if (!mod.IsChecked)
-                comment = Join(mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date], comment);
-            yield return new Line(comment, Draw.InkSoft);
-        }
+        if (!isLookedAt)
+            foreach (Line line in OurComment(mod))
+                yield return line;
         foreach (AuthorNote author in mod.Explanation.AuthorNotes)
-            yield return new Line(Join(Texts["Details.AuthorComment", Draw.Plain(author.Text)], Texts["Details.AuthorUnchecked"]), Draw.InkSoft);
+            yield return new Line(Draw.Join(Texts["Details.AuthorComment", Draw.Plain(author.Text)], Texts["Details.AuthorUnchecked"]), Draw.InkSoft);
     }
 
-    /// <summary>Two sentences in one line. Chinese and Japanese have no space between them, and the game would even start a new line there.</summary>
-    private static string Join(string first, string second) => first + (second == "" || first.EndsWith('。') ? "" : " ") + second;
+    private static IEnumerable<Line> OurComment(Decision mod)
+    {
+        if (mod.Explanation.Review is not { } review)
+            yield break;
+        string note = "Note." + review.PackageId, comment = Texts["Details.OurComment", Texts.Has(note) ? Texts[note] : review.Text];
+        // Combos have no short name. They are made of abilities, so there is nearly always one with a name.
+        List<string> gained = mod.Explanation.Gained.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"]).ToList();
+        if (gained.Count > 0)
+            yield return new Line(Texts["Details.Gained", review.Date, string.Join(" · ", gained)], Draw.Yellow);
+        else if (!mod.IsChecked)
+            comment = Draw.Join(mod.Explanation.IsSameVersion ? Texts["Details.SameVersion"] : Texts["Details.OtherVersion", review.Date], comment);
+        yield return new Line(comment, mod.Explanation.IsLookedAt ? Draw.Ink : Draw.InkSoft);
+    }
 
     /// <summary>Harmony is needed by nearly everything, so only the first few are named.</summary>
     private static string Names(IReadOnlyList<string> mods)

@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>Az engedély addig érvényes, amíg a mod nem kap új képességet.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Kis kockázatúak engedélyezése</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Játék bezárása</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Részletek megjelenítése</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Kevesebb megjelenítése</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Betöltés folytatása</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Újraindítás a kikapcsolt modok nélkül</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>A modlistádat előbb elmentjük: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Más modoknak szükségük van erre: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>A RimScan nem az első mod a listádon. A fölötte lévő modok még azelőtt elindulhatnak, hogy ellenőrizné őket: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Ennyi mod vár a döntésedre: {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>Ezek közül még egyik sem indult el. Kattints egy modra a részletekért.</RimScan.Simple.About>
+  <RimScan.Simple.New>Új képességek: {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Átnézve. Többre képes, mint a legtöbb mod, ezért kérjük, erősítsd meg.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>Ezt a modot még nem néztük át.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Átnézve, ezért bekapcsolva maradnak: {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Megjelenítés</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Elrejtés</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Veszélyesnek tűnik. Kapcsold ki, hacsak nem tudod, miért csinálja ezt.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Érdemes megnézni. Ha nem vagy biztos benne, kapcsold ki. Semmi sem törlődik.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért az „Engedélyezés” már ki van választva. Ha új képességet kap, a RimScan szólni fog.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Átnézve: a következő dátumú verziót néztük meg: {0}, és a megjelölt kódjában nem találtunk semmi károsat. Azóta változott, de a RimScan nem talált benne új képességet, ezért az „Engedélyezés” már ki van választva.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért kérdés nélkül elindulhat. Ha új képességet kap, a RimScan szólni fog.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Átnézve: a következő dátumú verziót néztük meg: {0}, és a megjelölt kódjában nem találtunk semmi károsat. Azóta változott, de a RimScan nem talált benne új képességet, ezért kérdés nélkül elindulhat.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Átnézve: ez a mod többre képes, mint a legtöbb, és a RimScan alapesetben figyelmeztetne rá. Megnéztük a megjelölt kódját, és nem találtunk benne semmi károsat. Kérjük, olvasd el a megjegyzésünket, és döntsd el, megbízol-e benne.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>A következő dátumú verziót néztük meg: {0}. Azóta a mod új képességeket kapott: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Ezt a modot a legutóbbi alkalom óta adtad hozzá.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>A RimScannek újra kellett indítania a játékot</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} korábban indul, mint a többi mod, ezért csak a játék bezárásával lehetett időben megállítani. Nem futott le. A játék most nélküle nyílt meg újra, hogy dönthess.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Egyes modok korábban indulnak a többinél, és ezeket csak a játék bezárásával lehetett időben megállítani: {0}. Nem futottak le. A játék most nélkülük nyílt meg újra, hogy dönthess róluk.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Újraindítás a modjaimmal</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Veszélyesnek tűnik</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Érdemes megnézni</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Átnézve</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Átnézve, sok mindenre képes</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Új képességek</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Engedélyezve</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Csak most</RimScan.Settings.AllowedOnce>

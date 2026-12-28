@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>一度許可すると、そのMODに新しい機能が増えるまで有効です。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>低リスクのMODを許可</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>ゲームを終了</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>詳細を表示</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>表示を減らす</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>読み込みを続ける</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>無効にしたMODを外して再起動</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>先にMODリストを保存します: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>このMODを必要とするMODがあります: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScanがMODリストの一番上にありません。上にあるMODは、RimScanがチェックする前に起動できてしまいます: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>あなたの判断が必要なMOD：{0}件</RimScan.Simple.Title>
+  <RimScan.Simple.About>どれもまだ起動していません。クリックすると詳しく表示します。</RimScan.Simple.About>
+  <RimScan.Simple.New>新しい機能：{0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>確認済みです。ほとんどのMODより多くのことができるため、許可するかどうかを選んでください。</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>このMODはまだ調べていません。</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>確認済みのため、有効のままのMOD：{0}件</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>表示する</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>隠す</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>危険に見えます。この動作の理由がわからなければ、無効にしてください。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>確認しておいたほうがよいMODです。迷う場合は無効にしてください。何も削除されません。</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>確認済み：まさにこのバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。そのため「許可する」がすでに選ばれています。新しい機能が増えると、RimScanがお知らせします。</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>確認済み：{0}のバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。その後変更されていますが、RimScanは新しい機能を見つけなかったため、「許可する」がすでに選ばれています。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>確認済み：まさにこのバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。そのため、確認なしで起動できます。新しい機能が増えると、RimScanがお知らせします。</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>確認済み：{0}のバージョンの、検出されたコードを調べましたが、有害なものは見つかりませんでした。その後変更されていますが、RimScanは新しい機能を見つけなかったため、確認なしで起動できます。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>確認済み：このMODはほとんどのMODより多くのことができ、RimScanは通常なら警告します。検出されたコードを調べましたが、有害なものは見つかりませんでした。私たちのコメントを読んで、信頼するかどうかを決めてください。</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>{0}のバージョンを調べました。その後、このMODには新しい機能が増えています: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>前回から新しく増えたもの:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>前回のあとに追加されたMODです。</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScanがゲームを再起動する必要がありました</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0}はほかのMODより先に起動するため、間に合うように止めるにはゲームを終了するしかありませんでした。このMODは実行されていません。どうするか決められるように、このMODを外した状態でゲームを開き直しました。</RimScan.Restarted.About>
+  <RimScan.Restarted.About>一部のMODはほかのMODより早く起動するため、次のMODを間に合うように止めるにはゲームを終了するしかありませんでした：{0}。これらは実行されていません。あなたが判断できるように、これらを外した状態でゲームをもう一度開きました。</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>自分のMODで再起動</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>危険そう</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>確認推奨</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>確認済み</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>確認済み・多機能</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>新しい機能</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>許可済み</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>今回のみ</RimScan.Settings.AllowedOnce>

@@ -45,11 +45,25 @@ internal static class Startup
         var watch = Stopwatch.StartNew();
         Prepare();
         List<ModContentPack> early = OtherMods().Where(mod => EarlyCode.MayBeIn(mod.RootDir, game)).ToList();
-        List<ModContentPack> stopped = early.Where(mod => Ask(mod.PackageId, Scan(mod.PackageId, mod.RootDir)) != null).ToList();
+        List<ModContentPack> stopped = early.Where(NeedsStop).ToList();
         Log.Message($"[RimScan] {early.Count} mods can start early, {stopped.Count} of them need a decision. {watch.Elapsed.TotalSeconds:0.0} s.");
         if (stopped.Count > 0)
             HoldBack(stopped);
     });
+
+    /// <returns>False also for a mod that we have checked. It is remembered here, as it runs now, so it cannot be asked about later.</returns>
+    private static bool NeedsStop(ModContentPack mod)
+    {
+        ModReport report = Scan(mod.PackageId, mod.RootDir);
+        if (Ask(mod.PackageId, report) == null)
+            return false;
+        if (!CanStart(mod.PackageId, Explanation.Of(report, reviews, mod.RootDir)))
+            return true;
+        state.Remember(mod.PackageId, report, Question.Accept(report));
+        return false;
+    }
+
+    private static bool CanStart(string packageId, Explanation explanation) => explanation.IsChecked && !state.AskAnyway.Contains(packageId);
 
     private static void HoldBack(List<ModContentPack> mods)
     {
@@ -77,13 +91,13 @@ internal static class Startup
         var watch = Stopwatch.StartNew();
         ScanAll(mods);
         List<Decision> decisions = HeldBackMods().Concat(Checked.Where(d => d.Question.NeedsAnswer))
-            .OrderBy(d => d.IsChecked).ThenByDescending(d => d.IsHeldBack).ThenByDescending(d => d.Question.Report.Tier).ThenBy(d => d.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
+            .OrderBy(d => d.IsSettled).ThenByDescending(d => d.IsHeldBack).ThenByDescending(d => d.Question.Report.Tier).ThenBy(d => d.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
         // Only a suggestion: nothing is saved until the player goes on.
-        foreach (Decision known in decisions.Where(d => d.IsChecked))
+        foreach (Decision known in decisions.Where(d => d.IsSettled))
             known.Choice = Choice.Allow;
         state.AllowedOnce.Clear();
         state.Save(StateFile);
-        Log.Message($"[RimScan] Checked {mods.Count} mods in {watch.Elapsed.TotalSeconds:0.0} s. {decisions.Count} need a decision.");
+        Log.Message($"[RimScan] Checked {mods.Count} mods in {watch.Elapsed.TotalSeconds:0.0} s. {decisions.Count(d => !d.IsSettled)} need a decision.");
 
         if (!wasFirstStep)
             WarnAboutEarly(decisions);
@@ -93,8 +107,14 @@ internal static class Startup
 #if SELFTEST
         MainThread.Show<TestPilot>(_ => { });
 #endif
-        if (decisions.Count == 0)
+        // Nobody would read a window that is there after every update and only needs a click on "Continue". They are in the settings.
+        if (decisions.All(d => d.IsSettled))
+        {
+            if (decisions.Count > 0)
+                Log.Message("[RimScan] Started without a question, as they were checked: " + string.Join(", ", decisions.Select(d => $"{d.Name} ({d.PackageId})")));
+            Apply(decisions);
             return;
+        }
 
         var window = MainThread.Show<WarningWindow>(w => w.Open(decisions, above));
         window.WaitForAnswer();
@@ -113,8 +133,20 @@ internal static class Startup
     public static void Forget(Decision mod)
     {
         state.Mods[mod.PackageId] = state.Mods[mod.PackageId] with { Accepted = null };
+        state.AskAnyway.Add(mod.PackageId);
         mod.Choice = Choice.None;
         state.Save(StateFile);
+    }
+
+    /// <summary>For the window. It is on the main thread, but the other one waits for it.</summary>
+    public static bool ShowDetails
+    {
+        get => state.ShowDetails;
+        set
+        {
+            state.ShowDetails = value;
+            state.Save(StateFile);
+        }
     }
 
     private static void Prepare()
@@ -170,8 +202,11 @@ internal static class Startup
         // Nothing to ask means that this version is fine from now on, except if it was only allowed once.
         state.Remember(packageId, report, question == null && !isAllowedOnce ? Question.Accept(report) : null);
         question ??= Question.None(report);
-        return new Decision(packageId, name, folder, question, Description.Of(question, rules), Explanation.Of(report, reviews, folder), neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
+        Explanation explanation = Explanation.Of(report, reviews, folder);
+        return new Decision(packageId, name, folder, question, Description.Of(question, rules), explanation, neededBy[packageId.ToLowerInvariant()].ToList(), isHeldBack)
         {
+            // A mod that was held back needs a restart to run, and that is for the player to decide.
+            IsSettled = question.NeedsAnswer && !isHeldBack && CanStart(packageId, explanation),
             // Also for a new version, if there is nothing to ask about it.
             Choice = question.NeedsAnswer ? Choice.None : isAllowedOnce ? Choice.AllowOnce : Choice.Allow,
         };
@@ -203,6 +238,9 @@ internal static class Startup
     {
         foreach (Decision allowed in decisions.Where(d => d.Choice == Choice.Allow))
             state.Remember(allowed.PackageId, allowed.Question.Report, Question.Accept(allowed.Question.Report));
+        // "Allow this time" has to ask again, also for a mod that would not need it.
+        foreach (Decision mod in decisions)
+            _ = mod.Choice == Choice.AllowOnce ? state.AskAnyway.Add(mod.PackageId) : state.AskAnyway.Remove(mod.PackageId);
 
         var back = new Dictionary<string, IReadOnlyList<string>>();
         foreach (Decision mod in decisions.Where(d => d.IsHeldBack))

@@ -7,9 +7,9 @@ Thank you for wanting to help! This is a security mod, so there are a few more r
 - **Wrong flag:** a good mod is flagged, and you think that the rule is too strict.
 - **Bug:** something does not work, looks wrong or is badly explained.
 - **Translations:** English and Hungarian were read by a person, the other 16 languages are machine
-  translations. Corrections from native speakers are very welcome, also for a single sentence. The texts
-  are in `src/RimScan.Mod/Languages/<language>/Keyed/RimScan.xml`. Keep `{0}` and `{1}`, and do not make a
-  text sound safer or more certain than the English one.
+  translations. Corrections from native speakers are very welcome, also for a single sentence, and also as a
+  pull request. The texts are in `src/RimScan.Mod/Languages/<language>/Keyed/RimScan.xml`. Keep `{0}` and
+  `{1}`, and do not make a text sound safer or more certain than the English one.
 - **Windows and macOS:** nobody has tested them yet. "It works" is a useful report, too.
 
 A way around RimScan, or a malicious mod, goes to the [private report](SECURITY.md).

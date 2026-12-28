@@ -89,12 +89,13 @@ public sealed record AuthorNote(string Finding, string Text)
 /// <param name="NotReviewed">Serious findings that our text does not explain.</param>
 /// <param name="AuthorNotes">Empty for a critical mod. Nobody should be talked into that.</param>
 /// <param name="Gained">What RimScan finds in this version, but did not find in the one that we looked at. Only known for the same Workshop item.</param>
-/// <param name="IsChecked">
-/// We looked at the mod, and it gained nothing since then, so "Allow" is already selected. This is about abilities: nobody has read the
-/// code of a newer version. Never true for a critical mod.
+/// <param name="IsLookedAt">
+/// We looked at the mod and explained all serious findings, and it gained nothing since then. This is about abilities: nobody has read the
+/// code of a newer version.
 /// </param>
+/// <param name="IsChecked">The same, and it is not critical. Only such a mod starts without a question.</param>
 public sealed record Explanation(Review? Review, bool IsSameVersion, IReadOnlyList<string> NotReviewed, IReadOnlyList<AuthorNote> AuthorNotes,
-    IReadOnlyList<string> Gained, bool IsChecked)
+    IReadOnlyList<string> Gained, bool IsLookedAt, bool IsChecked)
 {
     /// <param name="folder">Of the mod.</param>
     public static Explanation Of(ModReport report, IReadOnlyList<Review> reviews, string folder)
@@ -106,9 +107,10 @@ public sealed record Explanation(Review? Review, bool IsSameVersion, IReadOnlyLi
         bool isNewer = !isSame && review is { WorkshopId: not null, Abilities: not null } && review.WorkshopId == WorkshopIdOf(folder);
         List<string> gained = isNewer ? report.Findings.Select(f => f.Id).Except(review!.Abilities!).ToList() : new List<string>();
         List<string> notReviewed = serious.Except(review?.Findings ?? Array.Empty<string>()).ToList();
+        bool isLookedAt = (isSame || isNewer) && gained.Count == 0 && notReviewed.Count == 0 && serious.Count > 0;
         return new Explanation(review, isSame, notReviewed,
             report.Tier == Tier.Critical ? Array.Empty<AuthorNote>() : report.AuthorNotes.Where(n => serious.Contains(n.Finding)).ToList(),
-            gained, IsChecked: (isSame || isNewer) && gained.Count == 0 && notReviewed.Count == 0 && report.Tier == Tier.Suspicious);
+            gained, isLookedAt, IsChecked: isLookedAt && report.Tier < Tier.Critical);
     }
 
     /// <summary>Steam puts each item into a folder that is called like its number: "workshop/content/294100/(number)". Null for any other folder.</summary>

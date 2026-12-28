@@ -55,7 +55,8 @@ internal static class NoteTests
         Test("a mod that only took the package ID is not", () => new[] { item + "4", "/home/a/RimWorld/Mods/123", "/home/a/content/294100/123" }.All(folder => In(folder, "other", "process.start") is { IsChecked: false, Gained.Count: 0 }));
         Test("nor one that can do more than we explained", () => !In(item, "key", "process.start", "net.webhook").IsChecked);
         Test("nor one that we never looked at", () => !Explanation.Of(Report("key", Tier.Suspicious, Array.Empty<AuthorNote>(), "process.start"), Array.Empty<Review>(), item).IsChecked);
-        Test("nor a critical one", () => !Explanation.Of(Report("key", Tier.Critical, Array.Empty<AuthorNote>(), "process.start"), new[] { review }, item).IsChecked);
+        Test("nor a critical one, but it is known that we looked at it", () => Explanation.Of(Report("key", Tier.Critical, Array.Empty<AuthorNote>(), "process.start"), new[] { review }, item) is { IsChecked: false, IsLookedAt: true }
+            && Explanation.Of(Report("other", Tier.Critical, Array.Empty<AuthorNote>(), "net.any"), new[] { review }, item) is { IsLookedAt: false });
         Test("a note without a Workshop number is only for its version", () => !Explanation.Of(Report("other", Tier.Suspicious, Array.Empty<AuthorNote>(), "process.start"), new[] { review with { WorkshopId = null } }, item).IsChecked);
         Test("the Workshop number is read on all systems", () => Explanation.WorkshopIdOf(@"C:\Steam\steamapps\workshop\content\294100\123\") == "123" && Explanation.WorkshopIdOf(item) == "123" && Explanation.WorkshopIdOf("123") == null);
     }

@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>選擇「允許」後會一直有效，直到該模組獲得新的能力為止。</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>允許低風險模組</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>關閉遊戲</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>顯示詳情</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>顯示較少</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>繼續載入</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>重新啟動，不載入已停用的模組</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>會先儲存你的模組清單：{0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>其他模組需要這個模組：{0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan 不是你清單中的第一個模組。排在它上面的模組可能在它檢查之前就啟動了：{0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>需要你決定的模組：{0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>這些模組都還沒有啟動。點一下模組可以查看詳情。</RimScan.Simple.About>
+  <RimScan.Simple.New>新的能力：{0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>已查看。它能做的事比大多數模組多，所以請你確認。</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>我們還沒有看過這個模組。</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>已查看，因此保持啟用：{0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>顯示</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>隱藏</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>看起來有危險。除非你知道它為什麼這樣做，否則請停用它。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>值得留意。如果不確定，就停用它。不會刪除任何東西。</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>已查看：我們看過這個版本中被標記的程式碼，沒有發現有害內容，所以已預先選取「允許」。如果它獲得新的能力，RimScan 會告訴你。</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>已查看：我們看過 {0} 的版本，在被標記的程式碼中沒有發現有害內容。它在那之後有變化，但 RimScan 沒有發現新的能力，所以已預先選取「允許」。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>已查看：我們看過這個版本中被標記的程式碼，沒有發現有害內容，所以它可以直接啟動，不再詢問。如果它獲得新的能力，RimScan 會告訴你。</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>已查看：我們看過 {0} 的版本，在被標記的程式碼中沒有發現有害內容。它在那之後有變化，但 RimScan 沒有發現新的能力，所以它可以直接啟動，不再詢問。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>已查看：這個模組能做的事比大多數模組多，通常 RimScan 會就此警告你。我們看過它被標記的程式碼，沒有發現有害內容。請閱讀我們的說明，再決定是否信任它。</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>我們看過 {0} 的版本。從那以後，這個模組獲得了新的能力：{1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>自上次以來新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>這個模組是你在上次之後加入的。</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan 不得不重新啟動遊戲</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} 比其他模組更早啟動，只有關閉遊戲才能及時阻止它。它沒有執行。遊戲現在以不載入它的狀態重新開啟，讓你做決定。</RimScan.Restarted.About>
+  <RimScan.Restarted.About>有些模組比其他模組更早啟動，只有關閉遊戲才能及時阻止以下模組：{0}。它們沒有執行。遊戲已在不載入它們的情況下重新開啟，由你來決定。</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>載入我的模組並重新啟動</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>看起來有危險</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>值得留意</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>已查看</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>已查看，能做很多事</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>新的能力</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>已允許</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>僅限這次</RimScan.Settings.AllowedOnce>

@@ -137,8 +137,8 @@ internal static class StartupTests
         Test("a mod that was held back is remembered", () => WithFolder(folder =>
         {
             string file = Path.Combine(folder, "state.json");
-            new SavedState { HeldBack = { ["a.b"] = new HeldBackMod("A", folder, new[] { "x.y", "a.b" }) }, AllowedOnce = { ["c.d"] = "key" } }.Save(file);
-            return SavedState.Load(file) is { } state && state.HeldBack["a.b"].OldOrder.SequenceEqual(new[] { "x.y", "a.b" }) && state.AllowedOnce["c.d"] == "key";
+            new SavedState { HeldBack = { ["a.b"] = new HeldBackMod("A", folder, new[] { "x.y", "a.b" }) }, AllowedOnce = { ["c.d"] = "key" }, AskAnyway = { "e.f" }, ShowDetails = true }.Save(file);
+            return SavedState.Load(file) is { } state && state.HeldBack["a.b"].OldOrder.SequenceEqual(new[] { "x.y", "a.b" }) && state.AllowedOnce["c.d"] == "key" && state.AskAnyway.Single() == "e.f" && state.ShowDetails;
         }));
         Test("reports from older rules are not used, but what was allowed stays", () =>
         {

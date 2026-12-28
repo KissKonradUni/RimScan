@@ -56,6 +56,12 @@ public sealed class SavedState
     /// <summary>Versions that may start once without a question, by package ID. Only for mods that were held back, as those need a restart to run.</summary>
     public Dictionary<string, string> AllowedOnce { get; set; } = new();
 
+    /// <summary>Package IDs of checked mods that the player wants to be asked about, although they would start without a question.</summary>
+    public HashSet<string> AskAnyway { get; set; } = new();
+
+    /// <summary>The player wants to see everything in the window, and not only what needs a decision.</summary>
+    public bool ShowDetails { get; set; }
+
     /// <summary>A hash instead of a version number, as nobody can forget to raise it.</summary>
     /// <param name="parts">The files that decide what is found: the rules, and the DLL of the scanner.</param>
     public static string KeyOf(params byte[][] parts) =>

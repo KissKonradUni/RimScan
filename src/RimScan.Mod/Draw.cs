@@ -21,6 +21,8 @@ internal static class Draw
     /// <summary>For what we looked at. Not green, as that would say that it is safe.</summary>
     public static readonly Color Blue = new(0.62f, 0.72f, 0.84f);
 
+    public const float ScrollBar = 18f;
+
     private static readonly Dictionary<string, Texture2D> pictures = new();
 
     /// <summary>The mouse only counts inside of this. A button that is scrolled out of sight must not be clicked. In the current coordinates.</summary>
@@ -64,6 +66,9 @@ internal static class Draw
         Text.Anchor = TextAnchor.UpperLeft;
         Text.Font = GameFont.Small;
     }
+
+    /// <summary>Two sentences in one line. Chinese and Japanese have no space between them, and the game would even start a new line there.</summary>
+    public static string Join(string first, string second) => first + (second == "" || first.EndsWith('。') ? "" : " ") + second;
 
     public static float HeightOf(string text, float width)
     {
@@ -143,7 +148,7 @@ internal static class Draw
     /// <returns>The new position. Everything until EndScroll is drawn inside of it, from 0.</returns>
     public static Vector2 BeginScroll(Rect outside, Vector2 position, float height)
     {
-        position = GUI.BeginScrollView(outside, position, new Rect(0f, 0f, outside.width - 18f, height));
+        position = GUI.BeginScrollView(outside, position, new Rect(0f, 0f, outside.width - ScrollBar, height));
         clip = new Rect(position.x, position.y, outside.width, outside.height);
         return position;
     }

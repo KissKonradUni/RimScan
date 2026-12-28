@@ -219,7 +219,11 @@ Combinations are evaluated over all files of one mod that count, not per DLL. Ot
 
 ### 9.1 Dialog
 
-One line for each mod, with what it can do in a few words and three buttons. A click on the line opens the details: full sentences, our comment, the comment of the author, and the technical evidence behind another button. Critical mods come first, and checked ones last.
+At first, the window only shows what needs a decision: the name of the mod, one reason, and the buttons "Turn off" and "Allow". Checked mods (Section 9.3) are one line that can be unfolded. "Show details" shows all flagged mods with everything that they can do, and "Allow this time". RimScan remembers this choice, and never asks which of the two the player wants, as that would be one more question before the game starts.
+
+In both, a click on a mod opens its details: full sentences, our comment, the comment of the author, and the technical evidence behind another button. Critical mods come first, and checked ones last.
+
+**There is no window if all flagged mods are checked.** A window that comes after every update and only needs a click on "Continue" teaches the player not to read it. The log and the settings page name these mods.
 
 The mock-ups are the target for the look. The background of the game stays visible behind all windows. Every sentence comes from a rule, from comparing with the last scan, or from a comment. RimScan never guesses why a mod does something.
 
@@ -235,7 +239,8 @@ The mock-ups are the target for the look. The background of the game stays visib
 - Before writing `ModsConfig.xml`, create a backup and replace the file atomically. This is also done before a restart with fewer mods. Show the player where the backup is.
 - List the mods that depend on a disabled mod before confirming.
 - Closing the window quits without changing anything.
-- Only **checked** mods are preselected (Section 9.3). They are at the bottom of the list, with "Allow". Nothing is preselected for all others.
+- Only **checked** mods have "Allow" selected from the start (Section 9.3). Nothing is preselected for all others.
+- "Ask me again" in the settings, and "Allow this time", also work for checked mods. They are remembered until the player allows the mod or turns it off.
 
 ### 9.2 In-game report
 
@@ -247,10 +252,12 @@ Neither kind changes a tier or the code key.
 
 **Ours**, in `notes.json`, by package ID. Anyone can use the ID of another mod, so each note has the code key of the version that we looked at. The user sees if theirs is a different one, and which findings the note does not explain.
 
-A mod is **checked** if we looked at it, and it gained nothing since then. It gets a magnifying glass in a neutral colour, as a green tick would say that it is safe. It goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. For this,
+A mod is **checked** if we looked at it, and it gained nothing since then. It gets a magnifying glass in a neutral colour, as a green tick would say that it is safe, and it starts without a question. For this,
 
 - the code is exactly the one in the note, or it comes from the same Workshop page and RimScan finds nothing that is not in the list of abilities of the note. Any mod can take a package ID, but not the number of a Workshop page.
 - the note explains all serious findings, and the mod is not Critical.
+
+A **Critical mod that we looked at** always needs a decision. But red mostly says "turn it off", which is the wrong advice for a mod that we found nothing harmful in. So its octagon is grey, with the magnifying glass on it, and the text asks to confirm it.
 
 If the mod gained something, however harmless, it is a normal question, and says what is new since the version that we looked at. This is weaker than reading each version: an update can use the same abilities for something else, and nobody notices before we look again. The text says so by naming the date, and by not claiming that anyone read the new code. So a note must only be written after reading the flagged code. `rimscan explain` prints the code key and the abilities for it. New rules can find more in an unchanged mod, so the lists have to be made again after a change of the rules.
 

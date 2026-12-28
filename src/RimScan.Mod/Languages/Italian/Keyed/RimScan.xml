@@ -13,17 +13,30 @@
   <RimScan.Warning.AllowStays>Se consenti una mod, la scelta vale finché la mod non può fare qualcosa di nuovo.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Consenti le mod a basso rischio</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Chiudi il gioco</RimScan.Warning.CloseGame>
+  <RimScan.Warning.ShowDetails>Mostra dettagli</RimScan.Warning.ShowDetails>
+  <RimScan.Warning.ShowLess>Mostra meno</RimScan.Warning.ShowLess>
   <RimScan.Warning.Continue>Continua a caricare</RimScan.Warning.Continue>
   <RimScan.Warning.Restart>Riavvia senza le mod disattivate</RimScan.Warning.Restart>
   <RimScan.Warning.Backup>Prima viene salvata la tua lista delle mod: {0}</RimScan.Warning.Backup>
   <RimScan.Warning.NeedsMod>Questa mod serve ad altre mod: {0}</RimScan.Warning.NeedsMod>
   <RimScan.Warning.NotFirst>RimScan non è la prima mod della tua lista. Le mod che stanno sopra possono avviarsi prima che RimScan le controlli: {0}</RimScan.Warning.NotFirst>
 
+  <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
+  <RimScan.Simple.Title>Mod che richiedono una tua decisione: {0}</RimScan.Simple.Title>
+  <RimScan.Simple.About>Nessuna di queste è ancora partita. Clicca su una mod per vedere di più.</RimScan.Simple.About>
+  <RimScan.Simple.New>Nuove capacità: {0}</RimScan.Simple.New>
+  <RimScan.Simple.KnownDanger>Controllata. Può fare più della maggior parte delle mod, quindi conferma, per favore.</RimScan.Simple.KnownDanger>
+  <RimScan.Simple.NotLookedAt>Non abbiamo guardato questa mod.</RimScan.Simple.NotLookedAt>
+  <RimScan.Simple.Others>Controllate, quindi restano attive: {0}</RimScan.Simple.Others>
+  <RimScan.Simple.ShowThem>Mostrale</RimScan.Simple.ShowThem>
+  <RimScan.Simple.HideThem>Nascondile</RimScan.Simple.HideThem>
+
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Sembra pericolosa. Disattivala, a meno che tu non sappia perché lo fa.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Da controllare. Se hai dubbi, disattivala. Non viene cancellato nulla.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Controllata: abbiamo guardato il codice segnalato di questa esatta versione e non abbiamo trovato nulla di dannoso, quindi "Consenti" è già selezionato. Se ottiene nuove capacità, RimScan te lo dirà.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Controllata: abbiamo guardato la versione del {0} e non abbiamo trovato nulla di dannoso nel suo codice segnalato. Da allora è cambiata, ma RimScan non vi ha trovato nuove capacità, quindi "Consenti" è già selezionato.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Controllata: abbiamo guardato il codice segnalato di questa esatta versione e non abbiamo trovato nulla di dannoso, quindi può partire senza chiedere. Se ottiene nuove capacità, RimScan te lo dirà.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Controllata: abbiamo guardato la versione del {0} e non abbiamo trovato nulla di dannoso nel suo codice segnalato. Da allora è cambiata, ma RimScan non vi ha trovato nuove capacità, quindi può partire senza chiedere.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.KnownDanger>Controllata: questa mod può fare più della maggior parte delle mod, e di norma RimScan ti avviserebbe. Abbiamo guardato il suo codice segnalato e non abbiamo trovato nulla di dannoso. Leggi il nostro commento e decidi se ti fidi.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Abbiamo guardato la versione del {0}. Da allora, questa mod ha ottenuto nuove capacità: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Novità dall'ultima volta:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Hai aggiunto questa mod dopo l'ultima volta.</RimScan.Details.NewMod>
@@ -43,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan ha dovuto riavviare il gioco</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>{0} si avvia prima delle altre mod, quindi chiudere il gioco era l'unico modo per fermarla in tempo. Il suo codice non è stato eseguito. Il gioco è di nuovo aperto senza di essa, così puoi decidere.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Alcune mod partono prima delle altre, e chiudere il gioco era l'unico modo per fermare queste in tempo: {0}. Non sono state eseguite. Il gioco è di nuovo aperto senza di loro, così puoi decidere.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Riavvia con le mie mod</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -65,6 +78,7 @@
   <RimScan.Settings.Dangerous>Sembra pericolosa</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>Da controllare</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Controllata</RimScan.Settings.Checked>
+  <RimScan.Settings.KnownDanger>Controllata, può fare molto</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Nuove capacità</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Consentita</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Solo questa volta</RimScan.Settings.AllowedOnce>

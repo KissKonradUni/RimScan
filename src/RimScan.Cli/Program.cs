@@ -160,7 +160,7 @@ rimscan order <file>        Check in a ModsConfig.xml that RimScan is the first 
             Console.WriteLine($"What we know about {review.Name}: {review.Text}");
             Console.WriteLine(notes.IsSameVersion ? $"  We looked at exactly this version on {review.Date}." : $"  We looked at a DIFFERENT version on {review.Date}.");
             if (notes.IsChecked)
-                Console.WriteLine("  Checked: the game selects \"Allow\" for it from the start.");
+                Console.WriteLine("  Checked: it starts without a question.");
             if (notes.Gained.Count > 0)
                 Console.WriteLine($"  New since then: {string.Join(", ", notes.Gained)}");
             if (notes.NotReviewed.Count > 0)

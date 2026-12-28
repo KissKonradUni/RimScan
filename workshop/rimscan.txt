@@ -48,7 +48,7 @@ Yes, both. It adds nothing to your saves.
 
 [b]Does it work on Windows and macOS?[/b]
 On Windows it should, but I have only tested it on Linux so far. Please tell me if something is wrong.
-On macOS, the first version broke other mods, such as Vanilla Expanded Framework. This is fixed, but I do not have a Mac: I tested it on Linux, with the same limit that the game has on macOS. If a mod acts up on your Mac, turn RimScan off and please tell me.
+On macOS, the first version broke other mods, such as Vanilla Expanded Framework. I did some fixing there, but I do not have a Mac to try it on. So if your game crashes or other mods act up, RimScan might still be the culprit: turn it off, and please tell me.
 
 [b]The game closes at the start. What now?[/b]
 If RimScan itself fails, it closes the game, so that you never play unchecked without knowing. The reason is in Config/RimScan/stopped.txt. Please send it to me. You can turn RimScan off in your mod list, or set the environment variable RIMSCAN_SKIP to 1.

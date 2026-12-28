@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>実際に動く内容が、RimScanで読み取れる内容と違う可能性があります。</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>読めないファイルの存在</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>ファイルの1つを読み取れませんでした。偶然の場合もあれば、意図的な場合もあります。</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>リンク切れの存在</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>ファイルの1つは、どこにもつながらないリンクです。ゲームも読み込めないため、たいていは作者のミスです。</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>偽装したプログラムの同梱</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>画像など、別の種類のファイルに見せかけたプログラムが含まれています。</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>スクリプトの同梱</RimScan.Rule.file.script.Short>

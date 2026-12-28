@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>To, co uruchamia, może różnić się od tego, co RimScan potrafi odczytać.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Nieczytelny plik</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Jednego z jego plików nie udało się odczytać. To może być przypadek albo celowe działanie.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Martwe dowiązanie</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Jeden z jego plików to tylko dowiązanie, które prowadzi donikąd. Gra też nie może go wczytać, więc zwykle jest to pomyłka autora.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Zamaskowany program</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Zawiera program, który udaje inny rodzaj pliku, na przykład obrazek.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Dołączony skrypt</RimScan.Rule.file.script.Short>

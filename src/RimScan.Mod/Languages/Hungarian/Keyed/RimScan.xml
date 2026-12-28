@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Amit futtat, eltérhet attól, amit a RimScan el tud olvasni.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Olvashatatlan fájl</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Az egyik fájlját nem sikerült elolvasni. Ez lehet véletlen, de szándékos is.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Halott hivatkozás</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Az egyik fájlja csak egy hivatkozás, amely nem vezet sehova. A játék sem tudja betölteni, ezért ez általában a készítő tévedése.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Álcázott program</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Van benne egy program, amely másfajta fájlnak, például képnek adja ki magát.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Szkriptfájl</RimScan.Rule.file.script.Short>

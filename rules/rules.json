@@ -1,5 +1,5 @@
 {
-  "rulesetVersion": 3,
+  "rulesetVersion": 4,
   "capabilities": [
     {
       "id": "process.start",
@@ -318,6 +318,14 @@
       "title": "Could not be analysed",
       "match": {
         "flags": ["unreadable"]
+      }
+    },
+    {
+      "id": "file.dead-link",
+      "tier": "suspicious",
+      "title": "Has a link that leads nowhere",
+      "match": {
+        "flags": ["dead-link"]
       }
     },
     {

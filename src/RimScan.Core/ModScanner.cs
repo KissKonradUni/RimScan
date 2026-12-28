@@ -31,7 +31,8 @@ public sealed class ModScanner
 
     /// <summary>A runnable file that was read and hashed, but not looked into yet.</summary>
     /// <param name="Bytes">Null if it is no PE file, or if it is too large.</param>
-    private sealed record RunnableFile(HashedFile File, FileKind Kind, byte[]? Bytes);
+    /// <param name="Closed">Why the file could not be opened. It may not be runnable at all, but nobody knows.</param>
+    private sealed record RunnableFile(HashedFile File, FileKind Kind, byte[]? Bytes, Fact? Closed = null);
 
     /// <param name="mod">Folder of the mod.</param>
     /// <param name="last">The report of an earlier scan with the same rules. It is used again if no runnable file has changed.</param>
@@ -40,7 +41,8 @@ public sealed class ModScanner
         List<string> paths = ModFiles.All(mod);
         LoadFolders folders = LoadFolders.Of(mod, game);
         List<RunnableFile> runnable = paths.Select(path => Open(mod, path, canRun: !folders.CannotRun(path))).OfType<RunnableFile>().ToList();
-        List<Fact> settings = OutsideFolders.Find(mod).Concat(SelfDefense.FindInAbout(mod)).ToList();
+        List<Fact> settings = OutsideFolders.Find(mod).Concat(SelfDefense.FindInAbout(mod))
+            .Concat(ModFiles.ClosedFolders(mod).Select(folder => new Fact(FactKind.Flag, Flags.Unreadable, folder + " cannot be opened"))).ToList();
         List<HashedFile> hashed = runnable.Select(f => f.File).ToList();
         if (settings.Count > 0)
             hashed.Add(ModFolder(settings).File);
@@ -95,6 +97,22 @@ public sealed class ModScanner
     /// <returns>Null if the file cannot run.</returns>
     private static RunnableFile? Open(string mod, string path, bool canRun)
     {
+        try
+        {
+            return OpenFile(mod, path, canRun);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            // The game only writes such a file into its log and goes on, so RimScan must not fail either.
+            Fact why = ModFiles.IsDeadLink(Path.Combine(mod, path), out string target)
+                ? new Fact(FactKind.Flag, Flags.DeadLink, "leads to " + target) : new Fact(FactKind.Flag, Flags.Unreadable, "cannot be opened");
+            // The hash changes as soon as the file is there.
+            return new RunnableFile(new HashedFile(path, Hex(SHA256.HashData(Encoding.UTF8.GetBytes(why.Target + " " + why.Where))), canRun), FileKind.NotRunnable, null, why);
+        }
+    }
+
+    private static RunnableFile? OpenFile(string mod, string path, bool canRun)
+    {
         using FileStream stream = File.OpenRead(Path.Combine(mod, path));
         byte[] bytes = ReadUpTo(stream, StartSize);
         bool startsLikePe = bytes.Length >= 2 && bytes[0] == 'M' && bytes[1] == 'Z';
@@ -121,6 +139,8 @@ public sealed class ModScanner
 
     private ScannedFile Look(RunnableFile file)
     {
+        if (file.Closed != null)
+            return new ScannedFile(file.File, new AssemblyFacts("", new[] { file.Closed }, Array.Empty<EmbeddedData>()));
         // An official copy of a library. There is nothing to find in it, also not in the files inside of it.
         if (known.Contains(file.File.Sha256))
             return new ScannedFile(file.File, new AssemblyFacts("", Array.Empty<Fact>(), Array.Empty<EmbeddedData>()));

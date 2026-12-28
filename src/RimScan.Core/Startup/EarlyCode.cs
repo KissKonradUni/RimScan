@@ -17,6 +17,19 @@ public static class EarlyCode
 
     /// <param name="mod">Folder of the mod.</param>
     /// <param name="game">For example 1.7.</param>
-    public static bool MayBeIn(string mod, Version game) =>
-        LoadFolders.Of(mod, game).Assemblies(mod).Any(file => names.Any(name => File.ReadAllBytes(file).AsSpan().IndexOf(name) >= 0));
+    public static bool MayBeIn(string mod, Version game) => LoadFolders.Of(mod, game).Assemblies(mod).Any(HasName);
+
+    private static bool HasName(string file)
+    {
+        try
+        {
+            byte[] bytes = File.ReadAllBytes(file);
+            return names.Any(name => bytes.AsSpan().IndexOf(name) >= 0);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            // Nothing can run from a dead link. Anything else is unknown, so the mod is scanned now, which reports the file.
+            return !ModFiles.IsDeadLink(file, out _);
+        }
+    }
 }

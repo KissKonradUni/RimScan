@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Was sie ausführt, kann sich von dem unterscheiden, was RimScan lesen kann.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Unlesbare Datei enthalten</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Eine ihrer Dateien konnte nicht gelesen werden. Das kann ein Versehen sein oder Absicht.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Tote Verknüpfung enthalten</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Eine ihrer Dateien ist nur eine Verknüpfung, die ins Leere führt. Auch das Spiel kann sie nicht laden, daher ist das meist ein Versehen des Autors.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Getarntes Programm enthalten</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Sie enthält ein Programm, das sich als eine andere Art von Datei ausgibt, zum Beispiel als Bild.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Skript mitbringen</RimScan.Rule.file.script.Short>

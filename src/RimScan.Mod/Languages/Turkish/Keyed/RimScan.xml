@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Çalıştırdığı şey, RimScan'ın okuyabildiğinden farklı olabilir.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Okunamayan dosya içerme</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Dosyalarından biri okunamadı. Bu bir kaza olabileceği gibi kasıtlı da olabilir.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Kırık bağlantı içerme</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Dosyalarından biri yalnızca hiçbir yere gitmeyen bir bağlantı. Oyun da onu yükleyemez, bu yüzden bu genellikle yapımcının hatasıdır.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Kılık değiştirmiş program içerme</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>İçinde, resim gibi başka türde bir dosyaymış gibi görünen bir program var.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Betik içerme</RimScan.Rule.file.script.Short>

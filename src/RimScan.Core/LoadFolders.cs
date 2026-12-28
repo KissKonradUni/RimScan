@@ -15,6 +15,9 @@ internal sealed class LoadFolders
     /// <summary>What building a mod leaves behind.</summary>
     private static readonly HashSet<string> leftovers = new(StringComparer.OrdinalIgnoreCase) { "Source", "obj" };
 
+    /// <summary>Goes into links, as the game does. What cannot be opened is left out here, and found by ModFiles.</summary>
+    private static readonly EnumerationOptions gameFiles = new() { RecurseSubdirectories = true, AttributesToSkip = 0, IgnoreInaccessible = true };
+
     private readonly List<string> active, inactive;
     private readonly HashSet<string> replaced;
 
@@ -131,7 +134,7 @@ internal sealed class LoadFolders
 
     /// <summary>Full paths of the DLLs that the game loads by itself. Also those that another one replaces, to be on the safe side.</summary>
     public IEnumerable<string> Assemblies(string mod) => active.Select(folder => Path.Combine(mod, folder, "Assemblies")).Where(Directory.Exists)
-        .SelectMany(folder => Directory.GetFiles(folder, "*", SearchOption.AllDirectories)).Where(file => file.EndsWith(".dll", StringComparison.OrdinalIgnoreCase));
+        .SelectMany(folder => Directory.GetFiles(folder, "*", gameFiles)).Where(file => file.EndsWith(".dll", StringComparison.OrdinalIgnoreCase));
 
     private static bool IsIn(string path, string folder) => path.StartsWith(folder, StringComparison.OrdinalIgnoreCase);
 

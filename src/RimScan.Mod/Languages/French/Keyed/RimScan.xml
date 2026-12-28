@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Ce qu'il exécute peut être différent de ce que RimScan peut lire.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Contenir un fichier illisible</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Un de ses fichiers n'a pas pu être lu. Cela peut être un accident, ou voulu.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Contenir un lien mort</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Un de ses fichiers n'est qu'un lien qui ne mène nulle part. Le jeu ne peut pas le charger non plus, c'est donc en général une erreur de l'auteur.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Contenir un programme déguisé</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Il contient un programme qui se fait passer pour un autre type de fichier, par exemple une image.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Contenir un script</RimScan.Rule.file.script.Short>

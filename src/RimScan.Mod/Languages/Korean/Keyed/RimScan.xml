@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>실제로 실행되는 내용이 RimScan이 읽을 수 있는 내용과 다를 수 있습니다.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>읽을 수 없는 파일 포함</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>파일 하나를 읽지 못했습니다. 우연일 수도 있고 일부러 그런 것일 수도 있습니다.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>끊어진 링크 포함</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>파일 하나가 어디로도 이어지지 않는 링크입니다. 게임도 이 파일을 불러올 수 없으므로 보통은 제작자의 실수입니다.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>위장한 프로그램 포함</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>그림 파일처럼 다른 종류의 파일인 척하는 프로그램이 들어 있습니다.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>스크립트 포함</RimScan.Rule.file.script.Short>

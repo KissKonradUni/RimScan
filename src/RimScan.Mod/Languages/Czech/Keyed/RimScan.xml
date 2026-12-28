@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>To, co spouští, se může lišit od toho, co RimScan umí přečíst.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Obsahovat nečitelný soubor</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Jeden z jeho souborů se nepodařilo přečíst. Může to být náhoda, nebo záměr.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Obsahovat neplatný odkaz</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Jeden z jeho souborů je jen odkaz, který nikam nevede. Ani hra ho nemůže načíst, takže jde obvykle o chybu autora.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Obsahovat maskovaný program</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Obsahuje program, který se vydává za jiný druh souboru, třeba za obrázek.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Obsahovat skript</RimScan.Rule.file.script.Short>

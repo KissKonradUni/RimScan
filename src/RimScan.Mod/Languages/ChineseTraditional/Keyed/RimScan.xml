@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>它實際執行的內容可能和 RimScan 讀得到的不一樣。</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>有無法讀取的檔案</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>它有一個檔案無法讀取。這可能是意外，也可能是故意的。</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>有失效的連結</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>它的一個檔案只是一個連結，而且指向的檔案不存在。遊戲也無法載入它，所以這通常是作者的失誤。</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>附有偽裝的程式</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>它含有一個假裝成其他類型檔案（例如圖片）的程式。</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>附有指令碼</RimScan.Rule.file.script.Short>

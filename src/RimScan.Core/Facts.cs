@@ -50,6 +50,8 @@ public static class Flags
 {
     /// <summary>The file, or one method in it, could not be read. Never means that it is fine.</summary>
     public const string Unreadable = "unreadable";
+    /// <summary>A link to a file that is not there. The game cannot load it either.</summary>
+    public const string DeadLink = "dead-link";
     /// <summary>A program or library without any .NET code. Nothing more is known about it.</summary>
     public const string NativeBinary = "native-binary";
     /// <summary>ReadyToRun code next to the IL. The two can differ, and the scanner only sees the IL.</summary>
@@ -76,7 +78,7 @@ public static class Flags
 
     public static readonly IReadOnlyList<string> All = new[]
     {
-        Unreadable, NativeBinary, PrecompiledCode, MixedCode, OverlappingCode, PointerCall, NativeCall, UnknownReflection, Script, MisleadingName, OutsideFolder,
+        Unreadable, DeadLink, NativeBinary, PrecompiledCode, MixedCode, OverlappingCode, PointerCall, NativeCall, UnknownReflection, Script, MisleadingName, OutsideFolder,
         TouchesRimScan,
     };
 }

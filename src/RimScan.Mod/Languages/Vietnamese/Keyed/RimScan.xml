@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Thứ mà mod này chạy có thể khác với thứ RimScan đọc được.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Có tệp không đọc được</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Một tệp của mod này không đọc được. Có thể do sơ suất, cũng có thể là cố ý.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Có liên kết hỏng</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Một tệp của mod này chỉ là liên kết không dẫn đến đâu cả. Trò chơi cũng không tải được tệp đó, nên đây thường là lỗi của tác giả.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Có chương trình ngụy trang</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Mod này chứa một chương trình giả làm loại tệp khác, chẳng hạn hình ảnh.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Có tập lệnh</RimScan.Rule.file.script.Short>

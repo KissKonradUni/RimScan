@@ -34,5 +34,15 @@ internal sealed class FakeMod : IDisposable
 
     public FakeMod WithDll(string path, string fixture) => With(path, Fixtures.Dll(fixture));
 
+    /// <param name="target">From the folder of the link. It does not have to be there.</param>
+    public FakeMod WithLink(string path, string target)
+    {
+        string full = Path.Combine(Folder, path);
+        Directory.CreateDirectory(Path.GetDirectoryName(full)!);
+        File.Delete(full);
+        File.CreateSymbolicLink(full, target);
+        return this;
+    }
+
     public void Dispose() => Directory.Delete(Folder, recursive: true);
 }

@@ -119,7 +119,7 @@ For each managed assembly:
 
 The last item matters because a ReadyToRun DLL contains precompiled native code beside its IL. The two can differ, so an IL scanner could read harmless code while the runtime executes something else. A mod DLL with a non-empty `ManagedNativeHeader`, or without `ILOnly`, is therefore Critical.
 
-A file that cannot be parsed is Suspicious, with the reason "could not be analysed". It is never silently skipped.
+A file that cannot be parsed is Suspicious, with the reason "could not be analysed". It is never silently skipped. The same goes for a file or folder that cannot be opened. A link to a file that is not there has a finding of its own, as this is nearly always a mistake. The game goes on without such files, so RimScan does not fail because of them.
 
 ### 6.2 Reflection
 

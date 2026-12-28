@@ -115,6 +115,8 @@
   <RimScan.Rule.native.hidden.Long>Те, що він запускає, може відрізнятися від того, що може прочитати RimScan.</RimScan.Rule.native.hidden.Long>
   <RimScan.Rule.file.unreadable.Short>Файл, який не читається</RimScan.Rule.file.unreadable.Short>
   <RimScan.Rule.file.unreadable.Long>Один із його файлів не вдалося прочитати. Це може бути випадковість, а може бути зроблено навмисно.</RimScan.Rule.file.unreadable.Long>
+  <RimScan.Rule.file.dead-link.Short>Недійсне посилання</RimScan.Rule.file.dead-link.Short>
+  <RimScan.Rule.file.dead-link.Long>Один із його файлів — це лише посилання, яке нікуди не веде. Гра теж не може його завантажити, тому зазвичай це помилка автора.</RimScan.Rule.file.dead-link.Long>
   <RimScan.Rule.file.disguised.Short>Замаскована програма</RimScan.Rule.file.disguised.Short>
   <RimScan.Rule.file.disguised.Long>Він містить програму, яка вдає із себе файл іншого типу, наприклад зображення.</RimScan.Rule.file.disguised.Long>
   <RimScan.Rule.file.script.Short>Скрипт</RimScan.Rule.file.script.Short>

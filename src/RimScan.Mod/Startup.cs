@@ -70,8 +70,9 @@ internal static class Startup
     /// <summary>The second step: scans the other mods, and asks the player if it has to. Returns when the game may go on.</summary>
     public static void CheckAllMods() => Guard(() =>
     {
-        if (rules == null)
-            Prepare(); // The first step did not run, so the game must have changed.
+        bool wasFirstStep = rules != null;
+        if (!wasFirstStep)
+            Prepare(); // The game must have changed.
         List<ModContentPack> mods = OtherMods().ToList();
         var watch = Stopwatch.StartNew();
         ScanAll(mods);
@@ -81,6 +82,8 @@ internal static class Startup
         state.Save(StateFile);
         Log.Message($"[RimScan] Checked {mods.Count} mods in {watch.Elapsed.TotalSeconds:0.0} s. {decisions.Count} need a decision.");
 
+        if (!wasFirstStep)
+            WarnAboutEarly(decisions);
         IReadOnlyList<string> above = SelfDefense.ModsAbove(RunningIds()) ?? Array.Empty<string>();
         if (above.Count > 0)
             Log.Warning("[RimScan] These mods are above RimScan in the list, so they can start before they are checked: " + string.Join(", ", above));
@@ -94,6 +97,14 @@ internal static class Startup
         window.WaitForAnswer();
         Apply(decisions);
     });
+
+    /// <summary>Without the first step, nothing stopped the mods that start early. The player should know which ones to look at.</summary>
+    private static void WarnAboutEarly(List<Decision> decisions)
+    {
+        List<string> early = decisions.Where(d => !d.IsHeldBack && EarlyCode.MayBeIn(d.Folder, game)).Select(d => $"{d.Name} ({d.PackageId})").ToList();
+        Log.Warning("[RimScan] The early check did not run. Please report this to RimScan. " + (early.Count == 0 ? "No mod that needs a decision can start this early."
+            : "These mods need a decision, but may have started already: " + string.Join(", ", early)));
+    }
 
     /// <summary>For the settings page: the mod is asked about again at the next start.</summary>
     public static void Forget(Decision mod)

@@ -331,6 +331,8 @@ Searching for the names took 0.29 s for 532 mods, and found 7 mods. Scanning the
 - **Turn off:** it stays out of the list. No second restart is needed.
 - **Allow** or **Allow this time:** it goes back to its old place in the list, and the game starts once more.
 
+**If the first step did not run**, for example after an update of the game, the second one writes a warning to the log and names the flagged mods that may have started already.
+
 **If RimScan itself fails**, it writes the reason to the log and to `Config/RimScan/stopped.txt`, and ends the game. With the environment variable `RIMSCAN_SKIP=1`, it does nothing. Going on would defeat the purpose, as nobody would know that nothing was checked.
 
 ## 11. Milestones

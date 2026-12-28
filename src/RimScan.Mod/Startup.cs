@@ -120,12 +120,13 @@ internal static class Startup
     private static void Prepare()
     {
         OwnFolder = LoadedModManager.RunningModsListForReading.First(mod => mod.assemblies.loadedAssemblies.Contains(Assembly.GetExecutingAssembly())).RootDir;
-        rules = RuleSet.Load(File.ReadAllText(Path.Combine(OwnFolder, "Rules", "rules.json")));
+        string rulesFile = Path.Combine(OwnFolder, "Rules", "rules.json");
+        rules = RuleSet.Load(File.ReadAllText(rulesFile));
         reviews = Review.Load(File.ReadAllText(Path.Combine(OwnFolder, "Rules", "notes.json")));
         Texts = Texts.Load(Path.Combine(OwnFolder, "Languages"), Prefs.LangFolderName);
         scanner = new ModScanner(rules, game);
         state = SavedState.Load(StateFile);
-        state.Use(rules);
+        state.Use(SavedState.KeyOf(File.ReadAllBytes(rulesFile), File.ReadAllBytes(typeof(ModScanner).Assembly.Location)));
     }
 
     private static IEnumerable<ModContentPack> OtherMods() =>

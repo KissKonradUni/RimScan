@@ -12,7 +12,7 @@ namespace RimScan;
 public enum Tier { Clean, Notable, Suspicious, Critical }
 
 /// <summary>What is in rules.json.</summary>
-public sealed record RuleSet(int RulesetVersion, IReadOnlyList<Capability> Capabilities, IReadOnlyList<Combo> Combos, IReadOnlyList<KnownLibrary> KnownLibraries)
+public sealed record RuleSet(IReadOnlyList<Capability> Capabilities, IReadOnlyList<Combo> Combos, IReadOnlyList<KnownLibrary> KnownLibraries)
 {
     private static readonly JsonSerializerOptions options = new()
     {

@@ -59,7 +59,7 @@ internal static class StartupTests
         {
             string file = Path.Combine(folder, "state.json");
             new SavedState { Mods = { ["a.b"] = new ModState(Rated(Tier.Suspicious), new Accepted("v1", new[] { "process.start" })) } }.Save(file);
-            File.WriteAllText(file, File.ReadAllText(file).Replace(",\"tiers\":null", ""));
+            File.WriteAllText(file, File.ReadAllText(file).Replace(",\"tiers\":null", "").Replace("\"scannerKey\":\"\"", "\"rulesetVersion\":3"));
             return !File.ReadAllText(file).Contains("tiers") && SavedState.Load(file).Mods["a.b"] is { } old
                 && Question.For(Rated(Tier.Suspicious), old, rules) == null && Question.For(Rated(Tier.Critical), old, rules) is { IsStricter: true };
         }));
@@ -107,7 +107,7 @@ internal static class StartupTests
         {
             string file = Path.Combine(folder, "RimScan", "state.json");
             ModReport report = new ModScanner(rules, game).Scan(folder) with { Findings = Report("v1", "process.start").Findings };
-            var state = new SavedState { RulesetVersion = rules.RulesetVersion };
+            var state = new SavedState { ScannerKey = "now" };
             state.Remember("a.b", report, Question.Accept(report));
             state.Save(file);
             SavedState loaded = SavedState.Load(file);
@@ -128,10 +128,16 @@ internal static class StartupTests
         }));
         Test("reports from older rules are not used, but what was allowed stays", () =>
         {
-            SavedState old = new() { RulesetVersion = -1, Mods = { ["a.b"] = Allowed(Report("v1")) } }, current = new() { RulesetVersion = rules.RulesetVersion, Mods = { ["a.b"] = Allowed(Report("v1")) } };
-            old.Use(rules);
-            current.Use(rules);
-            return old.Mods["a.b"] is { Report.FilesKey: "", Accepted.CodeKey: "v1" } && old.RulesetVersion == rules.RulesetVersion && current.Mods["a.b"].Report.FilesKey == "v1";
+            SavedState old = new() { ScannerKey = "before", Mods = { ["a.b"] = Allowed(Report("v1")) } }, current = new() { ScannerKey = "now", Mods = { ["a.b"] = Allowed(Report("v1")) } };
+            old.Use("now");
+            current.Use("now");
+            return old.Mods["a.b"] is { Report.FilesKey: "", Accepted.CodeKey: "v1" } && old.ScannerKey == "now" && current.Mods["a.b"].Report.FilesKey == "v1";
+        });
+        Test("each change of the rules or the scanner gives another key", () =>
+        {
+            byte[] a = { 1 }, b = { 2 }, both = { 1, 2 };
+            return new[] { SavedState.KeyOf(a, b), SavedState.KeyOf(b, a), SavedState.KeyOf(a, a), SavedState.KeyOf(both), SavedState.KeyOf(both, Array.Empty<byte>()) }.Distinct().Count() == 5
+                && SavedState.KeyOf(a, b) == SavedState.KeyOf(a, b);
         });
         Test("a broken state is an empty one", () => WithFolder(folder =>
         {

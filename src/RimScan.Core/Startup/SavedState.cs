@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
@@ -42,7 +43,8 @@ public sealed class SavedState
         RespectRequiredConstructorParameters = true,
     };
 
-    public int RulesetVersion { get; set; }
+    /// <summary>Hash of the rules and the scanner that made the reports. Empty in a state from the first version of RimScan.</summary>
+    public string ScannerKey { get; set; } = "";
 
     /// <summary>By package ID, in lowercase.</summary>
     public Dictionary<string, ModState> Mods { get; set; } = new();
@@ -53,12 +55,18 @@ public sealed class SavedState
     /// <summary>Versions that may start once without a question, by package ID. Only for mods that were held back, as those need a restart to run.</summary>
     public Dictionary<string, string> AllowedOnce { get; set; } = new();
 
-    /// <summary>With other rules than the last time, all mods are scanned again. What the player accepted stays.</summary>
-    public void Use(RuleSet rules)
+    /// <summary>A hash instead of a version number, as nobody can forget to raise it.</summary>
+    /// <param name="parts">The files that decide what is found: the rules, and the DLL of the scanner.</param>
+    public static string KeyOf(params byte[][] parts) =>
+        Convert.ToHexString(SHA256.HashData(parts.SelectMany(SHA256.HashData).ToArray())).ToLowerInvariant();
+
+    /// <summary>With other rules or another scanner than the last time, all mods are scanned again. What the player accepted stays.</summary>
+    /// <param name="scannerKey">From <see cref="KeyOf"/>.</param>
+    public void Use(string scannerKey)
     {
-        if (RulesetVersion == rules.RulesetVersion)
+        if (ScannerKey == scannerKey)
             return;
-        RulesetVersion = rules.RulesetVersion;
+        ScannerKey = scannerKey;
         // No mod has an empty key, so the scanner never takes such a report for a current one.
         foreach ((string packageId, ModState mod) in Mods.ToList())
             Mods[packageId] = mod with { Report = mod.Report with { FilesKey = "" } };

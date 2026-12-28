@@ -65,6 +65,8 @@ RimScan never goes online: no telemetry, no downloads, no accounts.
 
 More about this is in [DESIGN.md](DESIGN.md), Section 13.
 
+What changed between the versions is in [CHANGELOG.md](CHANGELOG.md).
+
 ## Installation
 
 Get it from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864542313), and

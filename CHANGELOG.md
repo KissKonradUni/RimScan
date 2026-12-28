@@ -2,7 +2,7 @@
 
 What changed for players, newest first. The details are in the commits.
 
-## Not on the Workshop yet
+## 2026-12-28, second update
 
 **Fixed**
 
@@ -35,7 +35,7 @@ What changed for players, newest first. The details are in the commits.
   are.
 - RimScan checks all mods again by itself when its rules or its scanner change.
 
-## 2026-12-28
+## 2026-12-28, first update
 
 - Sockets that only reach programs on the same computer do not count as network use any more.
 

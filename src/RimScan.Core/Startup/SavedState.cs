@@ -9,7 +9,14 @@ namespace RimScan;
 
 /// <summary>A version of a mod that needs no question any more: the player allowed it, or there was nothing to ask about.</summary>
 /// <param name="Abilities">IDs of everything that was found in it.</param>
-public sealed record Accepted(string CodeKey, IReadOnlyList<string> Abilities);
+/// <param name="Tiers">How serious each of them was. Null if it was saved by the first version of RimScan.</param>
+public sealed record Accepted(string CodeKey, IReadOnlyList<string> Abilities, IReadOnlyDictionary<string, Tier>? Tiers = null)
+{
+    /// <summary>The worst tier if it is not known, as then nothing can be said to be worse now.</summary>
+    public Tier TierOf(string id) => Tiers != null && Tiers.TryGetValue(id, out Tier tier) ? tier : Tier.Critical;
+
+    public static IReadOnlyDictionary<string, Tier> TiersOf(ModReport report) => report.Findings.ToDictionary(f => f.Id, f => f.Tier);
+}
 
 /// <param name="Report">Of the last scan, so that a mod that did not change is not scanned again.</param>
 /// <param name="Accepted">Null if the player never allowed any version.</param>
@@ -70,12 +77,22 @@ public sealed class SavedState
     {
         try
         {
-            return File.Exists(file) ? JsonSerializer.Deserialize<SavedState>(File.ReadAllText(file), options) ?? new SavedState() : new SavedState();
+            SavedState state = File.Exists(file) ? JsonSerializer.Deserialize<SavedState>(File.ReadAllText(file), options) ?? new SavedState() : new SavedState();
+            state.AddMissingTiers();
+            return state;
         }
         catch (Exception e) when (e is JsonException or IOException or UnauthorizedAccessException)
         {
             return new SavedState();
         }
+    }
+
+    /// <summary>The first version of RimScan only saved the IDs. The report next to them still has the tiers, if it is of the same version.</summary>
+    private void AddMissingTiers()
+    {
+        foreach ((string packageId, ModState mod) in Mods.ToList())
+            if (mod.Accepted is { Tiers: null } accepted && accepted.CodeKey == mod.Report.CodeKey)
+                Mods[packageId] = mod with { Accepted = accepted with { Tiers = Accepted.TiersOf(mod.Report) } };
     }
 
     public void Save(string file) => SafeFile.Write(file, JsonSerializer.Serialize(this, options));

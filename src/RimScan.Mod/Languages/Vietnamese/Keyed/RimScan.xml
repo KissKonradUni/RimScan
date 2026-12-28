@@ -25,6 +25,7 @@
   <RimScan.Details.NewAbilities>Mới so với lần trước:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Bạn đã thêm mod này sau lần trước.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Mod này đã được cập nhật sau lần trước.</RimScan.Details.Updated>
+  <RimScan.Details.Stricter>Bạn đã cho phép phiên bản này trước đây. Nó không thay đổi, nhưng giờ RimScan xem những điều này nghiêm trọng hơn.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Khi kết hợp: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan không tìm thấy mối liên hệ nào giữa những việc này trong mã của mod.</RimScan.Details.NotConnected>
   <RimScan.Details.OurComment>Nhận xét của chúng tôi: {0}</RimScan.Details.OurComment>

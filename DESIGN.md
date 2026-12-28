@@ -271,7 +271,7 @@ The texts are in `src/RimScan.Mod/Languages/<language>/Keyed/RimScan.xml`, in th
 
 State is stored as JSON in a separate RimScan folder in the RimWorld user data directory: code key, tier, capabilities, accepted findings and ruleset version.
 
-When `rulesetVersion` changes, everything is scanned again. A trusted mod asks again only if the new rules produce a finding that the user has not accepted yet.
+When `rulesetVersion` changes, everything is scanned again. A trusted mod asks again only if the new rules produce a finding that the user has not accepted yet, or if they rate an accepted one as worse than before. That is why the tier of each accepted finding is saved as well.
 
 ### 9.6 CLI
 

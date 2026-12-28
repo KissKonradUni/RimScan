@@ -25,6 +25,7 @@
   <RimScan.Details.NewAbilities>Novidades desde a última vez:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Você adicionou este mod desde a última vez.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Este mod foi atualizado desde a última vez.</RimScan.Details.Updated>
+  <RimScan.Details.Stricter>Você já permitiu esta versão. Ela não mudou, mas agora o RimScan leva estas coisas mais a sério.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Em conjunto: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>O RimScan não encontrou no código dele nenhuma ligação entre essas coisas.</RimScan.Details.NotConnected>
   <RimScan.Details.OurComment>Nosso comentário: {0}</RimScan.Details.OurComment>

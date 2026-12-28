@@ -15,6 +15,7 @@ internal static class StartupTests
     public static void Run()
     {
         Questions();
+        Stricter();
         Descriptions();
         Cache();
         State();
@@ -44,6 +45,24 @@ internal static class StartupTests
         Test("a mod that suddenly goes online is one", () => Question.For(online, Allowed(clean), rules)?.NewAbilities.Single() == "net.any");
         Test("a mod that suddenly writes files is not", () => Question.For(Report("v2", "file.write"), Allowed(clean), rules) == null);
         Test("new rules that find more in an allowed version are one", () => Question.For(Report("v1", "process.start", "native.call"), Allowed(starts), rules)?.NewAbilities.Single() == "native.call");
+    }
+
+    /// <summary>The rules changed, and take something in the same version of a mod more seriously than when it was allowed.</summary>
+    private static void Stricter()
+    {
+        ModReport Rated(Tier tier) => Report("v1", "process.start") with { Findings = new[] { new Finding("process.start", tier, "", Array.Empty<Evidence>()) } };
+        Test("a finding that is worse now is a question again", () => Question.For(Rated(Tier.Critical), Allowed(Rated(Tier.Suspicious)), rules) is { IsStricter: true, IsUpdate: false, NewAbilities.Count: 0 });
+        Test("also one that was not worth a question before", () => Question.For(Rated(Tier.Suspicious), Allowed(Rated(Tier.Notable)), rules) is { IsStricter: true });
+        Test("a finding that is less serious now is not", () => Question.For(Rated(Tier.Suspicious), Allowed(Rated(Tier.Critical)), rules) == null);
+        Test("an update is an update, and not a stricter rule", () => Question.For(Rated(Tier.Critical) with { CodeKey = "v2" }, Allowed(Rated(Tier.Suspicious)), rules) is { IsStricter: false, IsUpdate: true });
+        Test("tiers are added to a state from the first version of RimScan", () => WithFolder(folder =>
+        {
+            string file = Path.Combine(folder, "state.json");
+            new SavedState { Mods = { ["a.b"] = new ModState(Rated(Tier.Suspicious), new Accepted("v1", new[] { "process.start" })) } }.Save(file);
+            File.WriteAllText(file, File.ReadAllText(file).Replace(",\"tiers\":null", ""));
+            return !File.ReadAllText(file).Contains("tiers") && SavedState.Load(file).Mods["a.b"] is { } old
+                && Question.For(Rated(Tier.Suspicious), old, rules) == null && Question.For(Rated(Tier.Critical), old, rules) is { IsStricter: true };
+        }));
     }
 
     private static void Descriptions()

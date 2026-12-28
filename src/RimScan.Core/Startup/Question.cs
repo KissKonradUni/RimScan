@@ -12,6 +12,9 @@ public sealed record Question(ModReport Report, bool IsNewMod, bool IsUpdate, IR
     /// <summary>False for a mod that is only listed.</summary>
     public bool NeedsAnswer { get; private init; } = true;
 
+    /// <summary>The same version as before, but the rules now take something in it more seriously.</summary>
+    public bool IsStricter { get; private init; }
+
     /// <summary>For a mod that there is nothing to ask about, to show it in a list.</summary>
     public static Question None(ModReport report) => new(report, false, false, new List<string>()) { NeedsAnswer = false };
 
@@ -19,17 +22,18 @@ public sealed record Question(ModReport Report, bool IsNewMod, bool IsUpdate, IR
     public static Question? For(ModReport now, ModState? before, RuleSet rules)
     {
         Accepted? accepted = before?.Accepted;
-        List<string> serious = now.Findings.Where(f => f.Tier >= Tier.Suspicious).Select(f => f.Id).ToList();
-        // Each new version is asked about again. With new rules, the same version can have new findings as well.
-        if (accepted?.CodeKey == now.CodeKey && serious.All(accepted.Abilities.Contains))
+        List<Finding> serious = now.Findings.Where(f => f.Tier >= Tier.Suspicious).ToList();
+        bool isSame = accepted?.CodeKey == now.CodeKey, isStricter = isSame && serious.Any(f => f.Tier > accepted!.TierOf(f.Id));
+        // Each new version is asked about again. With new rules, the same version can have new or worse findings as well.
+        if (isSame && !isStricter && serious.All(f => accepted!.Abilities.Contains(f.Id)))
             return null;
 
         List<string> added = accepted == null ? new List<string>() : now.Findings.Select(f => f.Id).Except(accepted.Abilities).ToList();
         // Some abilities are only worth a question if a mod suddenly has them. A chair that goes online is odd, a multiplayer mod is not.
         bool isSudden = rules.Capabilities.Any(c => c.AskWhenNew && added.Contains(c.Id));
-        return serious.Count > 0 || isSudden ? new Question(now, before == null, accepted != null && accepted.CodeKey != now.CodeKey, added) : null;
+        return serious.Count > 0 || isSudden ? new Question(now, before == null, accepted != null && !isSame, added) { IsStricter = isStricter } : null;
     }
 
     /// <summary>What is remembered when the player allows this version, or when there was nothing to ask.</summary>
-    public static Accepted Accept(ModReport report) => new(report.CodeKey, report.Findings.Select(f => f.Id).ToList());
+    public static Accepted Accept(ModReport report) => new(report.CodeKey, report.Findings.Select(f => f.Id).ToList(), Accepted.TiersOf(report));
 }

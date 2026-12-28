@@ -25,6 +25,7 @@
   <RimScan.Details.NewAbilities>相比上次新增的能力：</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>这个 Mod 是你上次之后添加的。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>这个 Mod 在上次之后更新过。</RimScan.Details.Updated>
+  <RimScan.Details.Stricter>你之前允许过这个版本。它没有变化，但 RimScan 现在对这些事情看得更严重。</RimScan.Details.Stricter>
   <RimScan.Details.Together>组合起来：{0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan 在它的代码中没有发现这几项之间的关联。</RimScan.Details.NotConnected>
   <RimScan.Details.OurComment>我们的说明：{0}</RimScan.Details.OurComment>

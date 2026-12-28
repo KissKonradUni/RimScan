@@ -25,6 +25,7 @@
   <RimScan.Details.NewAbilities>Nové od minula:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>Tento mod od minula přibyl.</RimScan.Details.NewMod>
   <RimScan.Details.Updated>Tento mod se od minula aktualizoval.</RimScan.Details.Updated>
+  <RimScan.Details.Stricter>Tuto verzi už máš povolenou. Nezměnila se, ale RimScan teď bere tyto věci vážněji.</RimScan.Details.Stricter>
   <RimScan.Details.Together>Dohromady: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScan nenašel v kódu modu mezi těmito věcmi žádné propojení.</RimScan.Details.NotConnected>
   <RimScan.Details.OurComment>Náš komentář: {0}</RimScan.Details.OurComment>

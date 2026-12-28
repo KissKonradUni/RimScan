@@ -25,6 +25,7 @@
   <RimScan.Details.NewAbilities>前回から新しく増えたもの:</RimScan.Details.NewAbilities>
   <RimScan.Details.NewMod>前回のあとに追加されたMODです。</RimScan.Details.NewMod>
   <RimScan.Details.Updated>このMODは前回のあとに更新されました。</RimScan.Details.Updated>
+  <RimScan.Details.Stricter>このバージョンは以前に許可されています。内容は変わっていませんが、RimScanは現在、これらをより重く見ています。</RimScan.Details.Stricter>
   <RimScan.Details.Together>組み合わせると: {0}</RimScan.Details.Together>
   <RimScan.Details.NotConnected>RimScanが調べた範囲では、コード内でこれらの動作のつながりは見つかりませんでした。</RimScan.Details.NotConnected>
   <RimScan.Details.OurComment>私たちのコメント: {0}</RimScan.Details.OurComment>

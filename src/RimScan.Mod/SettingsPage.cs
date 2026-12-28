@@ -106,7 +106,7 @@ internal sealed class SettingsPage
             Draw.Picture(new Rect(row.x + 11f, row.center.y - 9f, 18f, 18f), mod.IsDangerous ? "Dangerous" : mod.IsChecked ? "Checked" : "WorthALook");
         Cell(0, Draw.Plain(mod.Name), Draw.Ink, Indent);
         if (tier >= Tier.Suspicious)
-            Cell(1, Texts[mod.IsDangerous ? "Settings.Dangerous" : mod.IsChecked ? "Settings.Checked" : "Settings.WorthALook"], mod.IsDangerous ? Draw.Red : mod.IsChecked ? Draw.Green : Draw.Yellow);
+            Cell(1, Texts[mod.IsDangerous ? "Settings.Dangerous" : mod.IsChecked ? "Settings.Checked" : "Settings.WorthALook"], mod.IsDangerous ? Draw.Red : mod.IsChecked ? Draw.Blue : Draw.Yellow);
         IEnumerable<string> why = mod.Description.All.Any() ? mod.Description.All : mod.Question.Report.Findings.Select(f => f.Id);
         Cell(2, string.Join(" · ", why.Where(id => Texts.Has($"Rule.{id}.Short")).Select(id => Texts[$"Rule.{id}.Short"])), Draw.InkSoft);
         if (tier >= Tier.Suspicious && mod.Choice is Choice.Allow or Choice.AllowOnce)

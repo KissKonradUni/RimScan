@@ -109,7 +109,7 @@ internal sealed class WarningWindow : MonoBehaviour
         if (decision.IsChecked)
         {
             float wide = Draw.WidthOf(Texts["Settings.Checked"]) + 14f;
-            Draw.Label(rest, Texts["Settings.Checked"], Draw.Green);
+            Draw.Label(rest, Texts["Settings.Checked"], Draw.Blue);
             rest.xMin += wide;
         }
         Draw.Label(rest, Draw.Cut(string.Join(" · ", decision.Description.All.Select(id => Texts[$"Rule.{id}.Short"])), rest.width), Draw.InkSoft);

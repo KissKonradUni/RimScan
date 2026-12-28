@@ -248,7 +248,7 @@ Neither kind changes a tier or the code key.
 
 **Ours**, in `notes.json`, by package ID. Anyone can use the ID of another mod, so each note has the code key of the version that we looked at. The user sees if theirs is a different one, and which findings the note does not explain.
 
-A mod is **checked** if its code key is the one in the note, the note explains all serious findings, and it is not Critical. It gets a green mark, goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. The same abilities are not enough: another mod could take the package ID, and an update could use the same abilities for something else. So after an update, the mod is a normal question again until we have looked at it. This also means that a note must only be written after reading the flagged code.
+A mod is **checked** if its code key is the one in the note, the note explains all serious findings, and it is not Critical. It gets a magnifying glass in a neutral colour, as a green tick would say that it is safe. It goes to the bottom of the list, and "Allow" is selected from the start. The player still has to continue. The same abilities are not enough: another mod could take the package ID, and an update could use the same abilities for something else. So after an update, the mod is a normal question again until we have looked at it. This also means that a note must only be written after reading the flagged code.
 
 **From the author**, in `About/RimScan.xml`:
 

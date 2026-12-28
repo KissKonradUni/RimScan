@@ -35,7 +35,7 @@ internal sealed class ModDetails
     {
         Description description = mod.Description;
         if (mod.IsChecked)
-            yield return new Line(Texts["Details.Checked"], Draw.Green);
+            yield return new Line(Texts["Details.Checked"], Draw.Blue);
         else if (mod.Question.Report.Tier >= Tier.Suspicious)
             yield return new Line(Texts[mod.IsDangerous ? "Details.Dangerous" : "Details.WorthALook"], mod.IsDangerous ? Draw.Red : Draw.Yellow);
         else

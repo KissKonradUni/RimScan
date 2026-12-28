@@ -1,6 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <RootNamespace>RimScan</RootNamespace>
+    <!-- RimScan scans all mods again if this DLL changes. The number of the commit would change it every time,
+         and it is in two places: the version, and the link from the debug information to the source. -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="RimScan.Tests" />

@@ -181,7 +181,7 @@ internal static class Startup
             List<(ModContentPack Mod, ModReport Report)> reports = mods.AsParallel().AsOrdered().WithDegreeOfParallelism(Math.Max(1, Environment.ProcessorCount - 1)).Select(mod =>
             {
                 ModReport report = Scan(mod.PackageId, mod.RootDir);
-                bar.Advance(mod.Name, needsDecision: Ask(mod.PackageId, report) != null);
+                bar.Advance(mod.Name, needsDecision: Ask(mod.PackageId, report) != null && !CanStart(mod.PackageId, Explanation.Of(report, reviews, mod.RootDir)));
                 return (mod, report);
             }).ToList();
 

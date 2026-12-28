@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>看起來有危險。除非你知道它為什麼這樣做，否則請停用它。</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>值得留意。如果不確定，就停用它。不會刪除任何東西。</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>已查看：我們看過這個版本中被標記的程式碼，沒有發現有害內容，所以它可以直接啟動，不再詢問。如果它獲得新的能力，RimScan 會告訴你。</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>已查看：我們看過 {0} 的版本，在被標記的程式碼中沒有發現有害內容。它在那之後有變化，但 RimScan 沒有發現新的能力，所以它可以直接啟動，不再詢問。</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>已查看：我們看過這個版本中被標記的程式碼，沒有發現有害內容，所以 RimScan 不詢問你就讓它啟動。如果它獲得新的能力，RimScan 會告訴你。</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>已查看：我們看過 {0} 的版本，在被標記的程式碼中沒有發現有害內容。它在那之後有變化，但 RimScan 沒有發現新的能力，所以不詢問你就讓它啟動。</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>已查看：這個模組能做的事比大多數模組多，通常 RimScan 會就此警告你。我們看過它被標記的程式碼，沒有發現有害內容。請閱讀我們的說明，再決定是否信任它。</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>我們看過 {0} 的版本。從那以後，這個模組獲得了新的能力：{1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>自上次以來新增的能力：</RimScan.Details.NewAbilities>

@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Vypadá nebezpečně. Vypni ho, pokud nevíš, proč tohle dělá.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Stojí za prověření. Pokud váháš, vypni ho. Nic se nesmaže.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Zkontrolováno: prohlédli jsme si označený kód přesně této verze a nenašli jsme nic škodlivého, proto se může spustit bez ptaní. Pokud získá nové schopnosti, RimScan ti to řekne.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Zkontrolováno: prohlédli jsme si verzi z {0} a v jejím označeném kódu jsme nenašli nic škodlivého. Od té doby se mod změnil, ale RimScan v něm nenašel žádné nové schopnosti, proto se může spustit bez ptaní.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Zkontrolováno: prohlédli jsme si označený kód přesně této verze a nenašli jsme nic škodlivého, proto RimScan nechá tento mod spustit, aniž by se tě ptal. Pokud získá nové schopnosti, RimScan ti to řekne.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Zkontrolováno: prohlédli jsme si verzi z {0} a v jejím označeném kódu jsme nenašli nic škodlivého. Od té doby se mod změnil, ale RimScan v něm nenašel žádné nové schopnosti, proto nechá tento mod spustit, aniž by se tě ptal.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Zkontrolováno: tento mod umí víc než většina modů a RimScan by před ním normálně varoval. Prohlédli jsme si jeho označený kód a nenašli jsme nic škodlivého. Přečti si prosím náš komentář a rozhodni se, jestli mu věříš.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Prohlédli jsme si verzi z {0}. Od té doby tento mod získal nové schopnosti: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Nové od minula:</RimScan.Details.NewAbilities>
@@ -56,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan musel restartovat hru</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>Některé mody se spouštějí dřív než ostatní a jen zavřením hry šlo tyto zastavit včas: {0}. Nespustily se. Hra je znovu otevřená bez nich, aby ses o nich mohl(a) rozhodnout.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Některé mody se spouštějí dřív než ostatní a tyto mody šlo zastavit včas jen zavřením hry: {0}. Nespustily se. Hra je znovu otevřená bez nich, abys o nich mohl(a) rozhodnout.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Restartovat s mými mody</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->
@@ -154,7 +154,7 @@
   <RimScan.Rule.file.write.Long>Může v tvém počítači vytvářet nebo měnit soubory.</RimScan.Rule.file.write.Long>
   <RimScan.Rule.registry.write.Short>Měnit nastavení Windows</RimScan.Rule.registry.write.Short>
   <RimScan.Rule.registry.write.Long>Může měnit nastavení v registru Windows.</RimScan.Rule.registry.write.Long>
-  <RimScan.Rule.data.credentials.Short>Znát, kde jsou uložená hesla</RimScan.Rule.data.credentials.Short>
+  <RimScan.Rule.data.credentials.Short>Vědět, kde jsou uložená hesla</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Ví, kde jsou ve tvém počítači uložená hesla a přihlašovací údaje.</RimScan.Rule.data.credentials.Long>
   <RimScan.Rule.startup.system.Short>Umět se spustit s počítačem</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Ví, jak zařídit, aby se něco spouštělo spolu s tvým počítačem.</RimScan.Rule.startup.system.Long>

@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Veszélyesnek tűnik. Kapcsold ki, hacsak nem tudod, miért csinálja ezt.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Érdemes megnézni. Ha nem vagy biztos benne, kapcsold ki. Semmi sem törlődik.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért kérdés nélkül elindulhat. Ha új képességet kap, a RimScan szólni fog.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Átnézve: a következő dátumú verziót néztük meg: {0}, és a megjelölt kódjában nem találtunk semmi károsat. Azóta változott, de a RimScan nem talált benne új képességet, ezért kérdés nélkül elindulhat.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Átnézve: pontosan ennek a verziónak a megjelölt kódját néztük meg, és nem találtunk benne semmi károsat, ezért a RimScan rákérdezés nélkül hagyja elindulni a modot. Ha új képességet kap, a RimScan szólni fog.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Átnézve: a következő dátumú verziót néztük meg: {0}, és a megjelölt kódjában nem találtunk semmi károsat. Azóta változott, de a RimScan nem talált benne új képességet, ezért rákérdezés nélkül hagyja elindulni a modot.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Átnézve: ez a mod többre képes, mint a legtöbb, és a RimScan alapesetben figyelmeztetne rá. Megnéztük a megjelölt kódját, és nem találtunk benne semmi károsat. Kérjük, olvasd el a megjegyzésünket, és döntsd el, megbízol-e benne.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>A következő dátumú verziót néztük meg: {0}. Azóta a mod új képességeket kapott: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Újdonság a legutóbbi alkalom óta:</RimScan.Details.NewAbilities>
@@ -156,9 +156,9 @@
   <RimScan.Rule.registry.write.Long>Módosíthat beállításokat a Windows beállításjegyzékében.</RimScan.Rule.registry.write.Long>
   <RimScan.Rule.data.credentials.Short>A jelszavak helyének ismerete</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Tudja, hol tárolja a számítógéped a jelszavakat és a bejelentkezési adatokat.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Indulás módja a számítógéppel együtt</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>A számítógéppel együtt indulás módjának ismerete</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Tudja, hogyan érheti el, hogy valami a számítógéppel együtt induljon.</RimScan.Rule.startup.system.Long>
-  <RimScan.Rule.startup.game.Short>Indulás módja a játék előtt</RimScan.Rule.startup.game.Short>
+  <RimScan.Rule.startup.game.Short>A játék előtti indulás módjának ismerete</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Tudja, hogyan lehet valamit még a játék és a RimScan indulása előtt lefuttatni.</RimScan.Rule.startup.game.Long>
   <RimScan.Rule.text.shell.Short>Rendszerparancsok használata</RimScan.Rule.text.shell.Short>
   <RimScan.Rule.text.shell.Long>A rendszer parancssorának szóló parancsok vannak benne, a parancssorral pedig bármit meg lehet tenni a számítógépeden.</RimScan.Rule.text.shell.Long>

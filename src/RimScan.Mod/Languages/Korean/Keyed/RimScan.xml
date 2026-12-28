@@ -3,9 +3,9 @@
 
   <!-- The warning window, while the game is loading. Nothing else is loaded at that point. -->
   <RimScan.Warning.Title>일부 모드는 평범하지 않은 일을 할 수 있습니다</RimScan.Warning.Title>
-  <RimScan.Warning.About>일부 모드에는 흔한 일이지만, 해로운 모드도 같은 기능이 필요합니다. 아직 시작된 모드는 없습니다. 모드를 클릭하면 자세히 볼 수 있습니다.</RimScan.Warning.About>
+  <RimScan.Warning.About>일부 모드에는 흔한 일이지만, 해로운 모드도 같은 기능이 필요합니다. 이 모드들은 아직 하나도 시작되지 않았습니다. 모드를 클릭하면 자세히 볼 수 있습니다.</RimScan.Warning.About>
   <RimScan.Warning.TitleChanged>새로 추가되었거나 업데이트된 모드가 있습니다</RimScan.Warning.TitleChanged>
-  <RimScan.Warning.AboutChanged>아직 시작된 모드는 없습니다. 다른 선택은 그대로 유지됩니다.</RimScan.Warning.AboutChanged>
+  <RimScan.Warning.AboutChanged>이 모드들은 아직 하나도 시작되지 않았습니다. 다른 선택은 그대로 유지됩니다.</RimScan.Warning.AboutChanged>
   <RimScan.Warning.Decided>결정 완료: {1}개 중 {0}개</RimScan.Warning.Decided>
   <RimScan.Warning.TurnOff>비활성화</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>이번만 허용</RimScan.Warning.AllowOnce>
@@ -23,7 +23,7 @@
 
   <!-- The same window, before a click on "Show details": only what needs a decision, with one reason for each mod -->
   <RimScan.Simple.Title>결정이 필요한 모드: {0}개</RimScan.Simple.Title>
-  <RimScan.Simple.About>아직 시작된 모드는 없습니다. 모드를 클릭하면 자세히 볼 수 있습니다.</RimScan.Simple.About>
+  <RimScan.Simple.About>이 모드들은 아직 하나도 시작되지 않았습니다. 모드를 클릭하면 자세히 볼 수 있습니다.</RimScan.Simple.About>
   <RimScan.Simple.New>새로운 기능: {0}</RimScan.Simple.New>
   <RimScan.Simple.KnownDanger>확인함. 대부분의 모드보다 많은 일을 할 수 있으니 직접 허용 여부를 선택해 주세요.</RimScan.Simple.KnownDanger>
   <RimScan.Simple.NotLookedAt>이 모드는 아직 살펴보지 않았습니다.</RimScan.Simple.NotLookedAt>
@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>위험해 보입니다. 이런 동작을 하는 이유를 모른다면 비활성화하세요.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>한번 살펴보는 것이 좋습니다. 잘 모르겠다면 비활성화하세요. 아무것도 삭제되지 않습니다.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>확인함: 바로 이 버전에서 표시된 코드를 살펴봤고 해로운 것을 찾지 못해, 묻지 않고 시작할 수 있습니다. 새로운 기능이 생기면 RimScan이 알려 줍니다.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>확인함: {0} 버전에서 표시된 코드를 살펴봤고 해로운 것을 찾지 못했습니다. 그 뒤로 바뀌었지만 RimScan이 새로운 기능을 찾지 못해, 묻지 않고 시작할 수 있습니다.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>확인함: 바로 이 버전에서 표시된 코드를 살펴봤고 해로운 것을 찾지 못해, RimScan은 묻지 않고 이 모드가 시작되게 합니다. 새로운 기능이 생기면 RimScan이 알려 줍니다.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>확인함: {0} 버전에서 표시된 코드를 살펴봤고 해로운 것을 찾지 못했습니다. 그 뒤로 바뀌었지만 RimScan이 새로운 기능을 찾지 못해, 묻지 않고 이 모드가 시작되게 합니다.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>확인함: 이 모드는 대부분의 모드보다 많은 일을 할 수 있어서, 보통이라면 RimScan이 경고합니다. 표시된 코드를 살펴봤고 해로운 것을 찾지 못했습니다. 우리의 의견을 읽고 이 모드를 믿을지 결정해 주세요.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>{0} 버전을 살펴봤습니다. 그 뒤로 이 모드에 새로운 기능이 생겼습니다: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>지난번 이후 새로 생긴 항목:</RimScan.Details.NewAbilities>

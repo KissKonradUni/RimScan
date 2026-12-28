@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Wygląda groźnie. Wyłącz ten mod, chyba że wiesz, dlaczego to robi.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Warto się przyjrzeć. Jeśli nie masz pewności, wyłącz ten mod. Nic nie zostanie usunięte.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Sprawdzone: obejrzeliśmy oznaczony kod dokładnie tej wersji i nie znaleźliśmy nic szkodliwego, więc może uruchomić się bez pytania. Jeśli zyska nowe możliwości, RimScan ci o tym powie.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Sprawdzone: obejrzeliśmy wersję z {0} i nie znaleźliśmy nic szkodliwego w jej oznaczonym kodzie. Od tego czasu mod się zmienił, ale RimScan nie znalazł w nim nowych możliwości, więc może uruchomić się bez pytania.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Sprawdzone: obejrzeliśmy oznaczony kod dokładnie tej wersji i nie znaleźliśmy nic szkodliwego, więc RimScan pozwala temu modowi uruchomić się bez pytania cię o zgodę. Jeśli zyska nowe możliwości, RimScan ci o tym powie.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Sprawdzone: obejrzeliśmy wersję z {0} i nie znaleźliśmy nic szkodliwego w jej oznaczonym kodzie. Od tego czasu mod się zmienił, ale RimScan nie znalazł w nim nowych możliwości, więc pozwala temu modowi uruchomić się bez pytania cię o zgodę.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Sprawdzone: ten mod potrafi więcej niż większość modów i RimScan normalnie by przed nim ostrzegł. Obejrzeliśmy jego oznaczony kod i nie znaleźliśmy nic szkodliwego. Przeczytaj nasz komentarz i zdecyduj, czy mu ufasz.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Obejrzeliśmy wersję z {0}. Od tego czasu mod zyskał nowe możliwości: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Nowe od ostatniego razu:</RimScan.Details.NewAbilities>
@@ -56,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan musiał ponownie uruchomić grę</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>Niektóre mody uruchamiają się wcześniej niż inne i tylko zamknięcie gry pozwoliło zatrzymać te na czas: {0}. Nie uruchomiły się. Gra jest znów otwarta bez nich, żeby decyzja należała do ciebie.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Niektóre mody uruchamiają się wcześniej niż inne i tylko zamknięcie gry pozwoliło zatrzymać na czas te mody: {0}. Nie uruchomiły się. Gra jest znów otwarta bez nich, żeby decyzja należała do ciebie.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Uruchom ponownie z moimi modami</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->

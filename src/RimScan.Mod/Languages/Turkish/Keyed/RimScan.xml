@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Tehlikeli görünüyor. Bunu neden yaptığını bilmiyorsan devre dışı bırak.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Bir göz atmaya değer. Emin değilsen devre dışı bırak. Hiçbir şey silinmez.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Kontrol edildi: Tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden sormadan başlayabilir. Yeni yetenekler kazanırsa RimScan sana söyler.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Kontrol edildi: {0} tarihli sürüme baktık ve işaretlenen kodunda zararlı bir şey bulmadık. O zamandan beri değişti, ama RimScan içinde yeni bir yetenek bulmadı, bu yüzden sormadan başlayabilir.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Kontrol edildi: Tam olarak bu sürümün işaretlenen koduna baktık ve zararlı bir şey bulmadık, bu yüzden RimScan sana sormadan bu modun başlamasına izin verir. Yeni yetenekler kazanırsa RimScan sana söyler.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Kontrol edildi: {0} tarihli sürüme baktık ve işaretlenen kodunda zararlı bir şey bulmadık. O zamandan beri değişti, ama RimScan içinde yeni bir yetenek bulmadı, bu yüzden sana sormadan bu modun başlamasına izin verir.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Kontrol edildi: Bu mod çoğu moddan daha fazlasını yapabiliyor ve RimScan normalde seni bu mod hakkında uyarırdı. İşaretlenen koduna baktık ve zararlı bir şey bulmadık. Lütfen yorumumuzu oku ve ona güvenip güvenmediğine karar ver.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>{0} tarihli sürüme baktık. O zamandan beri bu mod yeni yetenekler kazandı: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Geçen seferden bu yana yeni olanlar:</RimScan.Details.NewAbilities>

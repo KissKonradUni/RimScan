@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Semble dangereux. Désactivez-le, sauf si vous savez pourquoi il fait cela.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>À vérifier. En cas de doute, désactivez-le. Rien ne sera supprimé.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, il peut donc démarrer sans question. S'il gagne de nouvelles capacités, RimScan vous le dira.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Vérifié : nous avons regardé la version du {0} et n'avons rien trouvé de nuisible dans son code signalé. Il a changé depuis, mais RimScan n'y a trouvé aucune nouvelle capacité, il peut donc démarrer sans question.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Vérifié : nous avons regardé le code signalé de cette version précise et n'y avons rien trouvé de nuisible, RimScan laisse donc ce mod démarrer sans vous poser de question. S'il gagne de nouvelles capacités, RimScan vous le dira.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Vérifié : nous avons regardé la version du {0} et n'avons rien trouvé de nuisible dans son code signalé. Il a changé depuis, mais RimScan n'y a trouvé aucune nouvelle capacité et laisse donc ce mod démarrer sans vous poser de question.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Vérifié : ce mod peut faire plus que la plupart des mods, et RimScan vous mettrait normalement en garde. Nous avons regardé son code signalé et n'y avons rien trouvé de nuisible. Veuillez lire notre commentaire et décider si vous lui faites confiance.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Nous avons regardé la version du {0}. Depuis, ce mod a gagné de nouvelles capacités : {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Nouveau depuis la dernière fois :</RimScan.Details.NewAbilities>
@@ -78,7 +78,7 @@
   <RimScan.Settings.Dangerous>Semble dangereux</RimScan.Settings.Dangerous>
   <RimScan.Settings.WorthALook>À vérifier</RimScan.Settings.WorthALook>
   <RimScan.Settings.Checked>Vérifié</RimScan.Settings.Checked>
-  <RimScan.Settings.KnownDanger>Vérifié, peut faire beaucoup</RimScan.Settings.KnownDanger>
+  <RimScan.Settings.KnownDanger>Vérifié, peut faire beaucoup de choses</RimScan.Settings.KnownDanger>
   <RimScan.Settings.Gained>Nouvelles capacités</RimScan.Settings.Gained>
   <RimScan.Settings.Allowed>Autorisé</RimScan.Settings.Allowed>
   <RimScan.Settings.AllowedOnce>Cette fois seulement</RimScan.Settings.AllowedOnce>

@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Looks dangerous. Turn it off, unless you know why it does this.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Worth a look. If you are not sure, turn it off. Nothing gets deleted.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so it can start without a question. If it gains new abilities, RimScan tells you.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It has changed since then, but RimScan found no new abilities in it, so it can start without a question.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Checked: we looked at the flagged code of exactly this version and found nothing harmful, so RimScan lets it start without asking you. If it gains new abilities, RimScan tells you.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Checked: we looked at the version from {0} and found nothing harmful in its flagged code. It has changed since then, but RimScan found no new abilities in it, and lets it start without asking you.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Checked: this mod can do more than most mods, and RimScan would normally warn you about it. We looked at its flagged code and found nothing harmful. Please read our comment, and decide if you trust it.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>We looked at the version from {0}. Since then, this mod gained new abilities: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>New since the last time:</RimScan.Details.NewAbilities>

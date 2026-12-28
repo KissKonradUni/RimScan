@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Parece perigoso. Desative-o, a não ser que você saiba por que ele faz isso.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Vale conferir. Se não tiver certeza, desative-o. Nada é apagado.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Verificado: olhamos o código sinalizado exatamente desta versão e não encontramos nada prejudicial, então ele pode iniciar sem perguntar. Se ele ganhar novas capacidades, o RimScan avisa.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Verificado: olhamos a versão de {0} e não encontramos nada prejudicial no código sinalizado. Ele mudou desde então, mas o RimScan não encontrou novas capacidades nele, então ele pode iniciar sem perguntar.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Verificado: olhamos o código sinalizado exatamente desta versão e não encontramos nada prejudicial, então o RimScan deixa este mod iniciar sem perguntar a você. Se ele ganhar novas capacidades, o RimScan avisa.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Verificado: olhamos a versão de {0} e não encontramos nada prejudicial no código sinalizado. Ele mudou desde então, mas o RimScan não encontrou novas capacidades nele, então deixa este mod iniciar sem perguntar a você.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Verificado: este mod pode fazer mais que a maioria, e normalmente o RimScan avisaria você sobre ele. Olhamos o código sinalizado dele e não encontramos nada prejudicial. Leia nosso comentário e decida se você confia nele.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Olhamos a versão de {0}. Desde então, este mod ganhou novas capacidades: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Novidades desde a última vez:</RimScan.Details.NewAbilities>

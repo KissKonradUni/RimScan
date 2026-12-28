@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Có vẻ nguy hiểm. Hãy tắt mod này, trừ khi bạn biết vì sao nó làm vậy.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Nên xem qua. Nếu không chắc, hãy tắt mod này. Sẽ không có gì bị xóa.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Đã xem xét: chúng tôi đã xem phần mã bị đánh dấu của đúng phiên bản này và không thấy gì gây hại, nên mod có thể chạy mà không cần hỏi. Nếu nó có thêm khả năng mới, RimScan sẽ báo cho bạn.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Đã xem xét: chúng tôi đã xem phiên bản ngày {0} và không thấy gì gây hại trong phần mã bị đánh dấu. Mod đã thay đổi kể từ đó, nhưng RimScan không tìm thấy khả năng mới nào, nên mod có thể chạy mà không cần hỏi.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Đã xem xét: chúng tôi đã xem phần mã bị đánh dấu của đúng phiên bản này và không thấy gì gây hại, nên RimScan sẽ cho mod chạy mà không hỏi bạn. Nếu nó có thêm khả năng mới, RimScan sẽ báo cho bạn.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Đã xem xét: chúng tôi đã xem phiên bản ngày {0} và không thấy gì gây hại trong phần mã bị đánh dấu. Mod đã thay đổi kể từ đó, nhưng RimScan không tìm thấy khả năng mới nào, nên sẽ cho mod chạy mà không hỏi bạn.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Đã xem xét: mod này làm được nhiều hơn hầu hết các mod khác, và thông thường RimScan sẽ cảnh báo bạn về nó. Chúng tôi đã xem phần mã bị đánh dấu của nó và không thấy gì gây hại. Vui lòng đọc nhận xét của chúng tôi và quyết định xem bạn có tin mod này không.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Chúng tôi đã xem phiên bản ngày {0}. Kể từ đó, mod này có thêm khả năng mới: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Mới so với lần trước:</RimScan.Details.NewAbilities>

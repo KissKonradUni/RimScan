@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Схоже, це небезпечно. Вимкніть цей мод, якщо не знаєте, навіщо він це робить.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Варто придивитися. Якщо не впевнені, вимкніть. Нічого не видалиться.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Перевірено: ми переглянули позначений код саме цієї версії й не знайшли нічого шкідливого, тому він може запускатися без запитання. Якщо в нього з'являться нові можливості, RimScan повідомить про це.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Перевірено: ми переглянули версію від {0} й не знайшли нічого шкідливого в її позначеному коді. Відтоді мод змінився, але RimScan не знайшов у ньому нових можливостей, тому він може запускатися без запитання.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Перевірено: ми переглянули позначений код саме цієї версії й не знайшли нічого шкідливого, тому RimScan дає цьому моду запускатися, не запитуючи вас. Якщо в нього з'являться нові можливості, RimScan повідомить про це.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Перевірено: ми переглянули версію від {0} й не знайшли нічого шкідливого в її позначеному коді. Відтоді мод змінився, але RimScan не знайшов у ньому нових можливостей, тому дає цьому моду запускатися, не запитуючи вас.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Перевірено: цей мод може більше, ніж більшість модів, і зазвичай RimScan попередив би вас про нього. Ми переглянули його позначений код і не знайшли нічого шкідливого. Прочитайте наш коментар і вирішіть, чи довіряєте ви йому.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Ми переглянули версію від {0}. Відтоді в цього мода з'явилися нові можливості: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Нове з минулого разу:</RimScan.Details.NewAbilities>
@@ -56,7 +56,7 @@
 
   <!-- After RimScan had to restart the game -->
   <RimScan.Restarted.Title>RimScan довелося перезапустити гру</RimScan.Restarted.Title>
-  <RimScan.Restarted.About>Деякі моди запускаються раніше за інші, і вчасно зупинити ці можна було, лише закривши гру: {0}. Вони не запустилися. Гра знову відкрита без них, щоб ви могли вирішити.</RimScan.Restarted.About>
+  <RimScan.Restarted.About>Деякі моди запускаються раніше за інші, і наведені далі моди можна було вчасно зупинити, лише закривши гру: {0}. Вони не запустилися. Гра знову відкрита без них, щоб ви могли вирішити.</RimScan.Restarted.About>
   <RimScan.Restarted.WithMods>Перезапустити з моїми модами</RimScan.Restarted.WithMods>
 
   <!-- While RimScan checks the mods -->

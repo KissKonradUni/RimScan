@@ -10,7 +10,7 @@
   <RimScan.Warning.TurnOff>Deaktivieren</RimScan.Warning.TurnOff>
   <RimScan.Warning.AllowOnce>Diesmal erlauben</RimScan.Warning.AllowOnce>
   <RimScan.Warning.Allow>Erlauben</RimScan.Warning.Allow>
-  <RimScan.Warning.AllowStays>Eine Erlaubnis gilt, bis die Mod etwas Neues kann.</RimScan.Warning.AllowStays>
+  <RimScan.Warning.AllowStays>Wenn du eine Mod erlaubst, gilt das, bis sie etwas Neues kann.</RimScan.Warning.AllowStays>
   <RimScan.Warning.AllowLowRisk>Risikoarme Mods erlauben</RimScan.Warning.AllowLowRisk>
   <RimScan.Warning.CloseGame>Spiel beenden</RimScan.Warning.CloseGame>
   <RimScan.Warning.ShowDetails>Details anzeigen</RimScan.Warning.ShowDetails>
@@ -34,8 +34,8 @@
   <!-- The details of one mod, after a click on it -->
   <RimScan.Details.Dangerous>Wirkt gefährlich. Deaktiviere die Mod, außer du weißt, warum sie das tut.</RimScan.Details.Dangerous>
   <RimScan.Details.WorthALook>Einen Blick wert. Wenn du nicht sicher bist, deaktiviere die Mod. Es wird nichts gelöscht.</RimScan.Details.WorthALook>
-  <RimScan.Details.Checked>Geprüft: Wir haben uns den gemeldeten Code genau dieser Version angesehen und nichts Schädliches gefunden, daher darf sie ohne Nachfrage starten. Wenn die Mod neue Fähigkeiten bekommt, sagt RimScan es dir.</RimScan.Details.Checked>
-  <RimScan.Details.CheckedBefore>Geprüft: Wir haben uns die Version vom {0} angesehen und in ihrem gemeldeten Code nichts Schädliches gefunden. Die Mod wurde seitdem geändert, aber RimScan hat keine neuen Fähigkeiten darin gefunden, daher darf sie ohne Nachfrage starten.</RimScan.Details.CheckedBefore>
+  <RimScan.Details.Checked>Geprüft: Wir haben uns den gemeldeten Code genau dieser Version angesehen und nichts Schädliches gefunden, daher lässt RimScan sie ohne Nachfrage starten. Wenn die Mod neue Fähigkeiten bekommt, sagt RimScan es dir.</RimScan.Details.Checked>
+  <RimScan.Details.CheckedBefore>Geprüft: Wir haben uns die Version vom {0} angesehen und in ihrem gemeldeten Code nichts Schädliches gefunden. Die Mod wurde seitdem geändert, aber RimScan hat keine neuen Fähigkeiten darin gefunden, daher lässt RimScan sie ohne Nachfrage starten.</RimScan.Details.CheckedBefore>
   <RimScan.Details.KnownDanger>Geprüft: Diese Mod kann mehr als die meisten Mods, und RimScan würde normalerweise vor ihr warnen. Wir haben uns ihren gemeldeten Code angesehen und nichts Schädliches gefunden. Bitte lies unseren Kommentar und entscheide, ob du ihr vertraust.</RimScan.Details.KnownDanger>
   <RimScan.Details.Gained>Wir haben uns die Version vom {0} angesehen. Seitdem hat diese Mod neue Fähigkeiten bekommen: {1}</RimScan.Details.Gained>
   <RimScan.Details.NewAbilities>Neu seit dem letzten Mal:</RimScan.Details.NewAbilities>
@@ -156,7 +156,7 @@
   <RimScan.Rule.registry.write.Long>Sie kann Einstellungen in der Windows-Registrierung ändern.</RimScan.Rule.registry.write.Long>
   <RimScan.Rule.data.credentials.Short>Speicherort von Passwörtern kennen</RimScan.Rule.data.credentials.Short>
   <RimScan.Rule.data.credentials.Long>Sie weiß, wo Passwörter und Anmeldedaten auf deinem Computer gespeichert sind.</RimScan.Rule.data.credentials.Long>
-  <RimScan.Rule.startup.system.Short>Wissen, wie man mit dem Computer startet</RimScan.Rule.startup.system.Short>
+  <RimScan.Rule.startup.system.Short>Wissen, wie man beim Hochfahren des Computers mitstartet</RimScan.Rule.startup.system.Short>
   <RimScan.Rule.startup.system.Long>Sie weiß, wie man etwas zusammen mit deinem Computer starten lässt.</RimScan.Rule.startup.system.Long>
   <RimScan.Rule.startup.game.Short>Wissen, wie man vor dem Spiel startet</RimScan.Rule.startup.game.Short>
   <RimScan.Rule.startup.game.Long>Sie weiß, wie man etwas ausführt, bevor das Spiel und RimScan starten.</RimScan.Rule.startup.game.Long>
